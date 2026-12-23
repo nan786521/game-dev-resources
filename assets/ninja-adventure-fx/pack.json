@@ -1,0 +1,414 @@
+{
+  "name": "Ninja Adventure：特效",
+  "title": "忍者冒險：攻擊與魔法特效動畫",
+  "category": "vfx",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "48 組小型像素風特效動畫（斬擊、爪擊、爆炸、火、冰、雷、水、岩石、魔法陣、護盾、煙霧、飛行道具），每格約 16 到 60 像素，透明底。",
+  "student": "小型的攻擊和魔法特效，下面看到的是實際播放的樣子。有刀光、爪痕、爆炸、火焰、冰、閃電、水柱、護盾、煙霧，還有會飛的火球和手裏劍。跟「魔法與火焰特效動畫」那包比起來，這包比較小、比較簡單，和忍者冒險的角色怪物最搭。「忍者冒險」開頭的七個素材包是同一套畫風（16x16 俯視角像素風），可以放心混用。",
+  "hint": "全部是單列橫排的動畫合圖，由左到右依序播放，每個檔案的每格尺寸與總格數見各檔說明，建議每秒 10 到 15 格。標示循環的可重複播放，其餘播一次就消失。這是像素圖，放大時請用整數倍（建議 3 到 4 倍），並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "fx",
+      "label": "特效動畫",
+      "about": "檔名開頭是類別：Attack 近戰攻擊（Slash 斬、Claw 爪、Cut 切）、Elemental 元素（Explosion 爆炸、Flam 火、Ice 冰、Thunder 雷、Water 水、WaterPillar 水柱、Rock 岩石、RockSpike 地刺、Plant 藤蔓）、Magic 魔法（Circle 魔法圈、Shield 護盾、Aura 氣場、Spark 閃光、Spirit 靈魂）、Slash 大型刀光、Smoke 煙霧、Projectile 飛行道具（Fireball 火球、EnergyBall 能量球、Shuriken 手裏劍、CanonBall 砲彈、Rock 石頭、IceSpike 冰刺、PlantSpike 藤刺）。",
+      "anim": {
+        "Attack_CircularSlash.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：CircularSlash"
+        },
+        "Attack_Claw.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：Claw"
+        },
+        "Attack_ClawDouble.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：ClawDouble"
+        },
+        "Attack_Cut.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：Cut"
+        },
+        "Attack_CutDouble.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "攻擊：CutDouble"
+        },
+        "Attack_CutX.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：CutX"
+        },
+        "Attack_SlashCurved.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：SlashCurved"
+        },
+        "Attack_SlashDoubleCurved.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊：SlashDoubleCurved"
+        },
+        "Elemental_Explosion.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 9,
+          "count": 9,
+          "loop": false,
+          "desc": "元素：Explosion"
+        },
+        "Elemental_Flam.png": {
+          "fw": 25,
+          "fh": 30,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "元素：Flam"
+        },
+        "Elemental_Ice.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 10,
+          "count": 10,
+          "loop": false,
+          "desc": "元素：Ice"
+        },
+        "Elemental_IceB.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 9,
+          "count": 9,
+          "loop": false,
+          "desc": "元素：IceB"
+        },
+        "Elemental_IceFlake.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 9,
+          "count": 9,
+          "loop": false,
+          "desc": "元素：IceFlake"
+        },
+        "Elemental_Plant.png": {
+          "fw": 30,
+          "fh": 28,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "元素：Plant"
+        },
+        "Elemental_PlantB.png": {
+          "fw": 30,
+          "fh": 26,
+          "cols": 7,
+          "count": 7,
+          "loop": false,
+          "desc": "元素：PlantB"
+        },
+        "Elemental_Rock.png": {
+          "fw": 30,
+          "fh": 30,
+          "cols": 14,
+          "count": 14,
+          "loop": false,
+          "desc": "元素：Rock"
+        },
+        "Elemental_RockB.png": {
+          "fw": 30,
+          "fh": 30,
+          "cols": 14,
+          "count": 14,
+          "loop": false,
+          "desc": "元素：RockB"
+        },
+        "Elemental_RockSpike.png": {
+          "fw": 54,
+          "fh": 48,
+          "cols": 10,
+          "count": 10,
+          "loop": false,
+          "desc": "元素：RockSpike"
+        },
+        "Elemental_Thunder.png": {
+          "fw": 20,
+          "fh": 28,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "元素：Thunder"
+        },
+        "Elemental_Water.png": {
+          "fw": 40,
+          "fh": 33,
+          "cols": 11,
+          "count": 11,
+          "loop": false,
+          "desc": "元素：Water"
+        },
+        "Elemental_WaterPillar.png": {
+          "fw": 30,
+          "fh": 41,
+          "cols": 9,
+          "count": 9,
+          "loop": false,
+          "desc": "元素：WaterPillar"
+        },
+        "Magic_Aura.png": {
+          "fw": 25,
+          "fh": 24,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "魔法：Aura"
+        },
+        "Magic_CircleOrange.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "魔法：CircleOrange"
+        },
+        "Magic_CircleSpark.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "魔法：CircleSpark"
+        },
+        "Magic_CircleSpark2.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "魔法：CircleSpark2"
+        },
+        "Magic_CircleWhite.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "魔法：CircleWhite"
+        },
+        "Magic_ShieldBlue.png": {
+          "fw": 24,
+          "fh": 26,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "魔法：ShieldBlue"
+        },
+        "Magic_ShieldYellow.png": {
+          "fw": 24,
+          "fh": 26,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "魔法：ShieldYellow"
+        },
+        "Magic_Spark.png": {
+          "fw": 27,
+          "fh": 35,
+          "cols": 10,
+          "count": 10,
+          "loop": false,
+          "desc": "魔法：Spark"
+        },
+        "Magic_Spirit.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "魔法：Spirit"
+        },
+        "Magic_SpiritBlue.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "魔法：SpiritBlue"
+        },
+        "Magic_SpiritDouble.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "魔法：SpiritDouble"
+        },
+        "Smoke_Smoke.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "煙霧：Smoke"
+        },
+        "Smoke_SmokeCircular.png": {
+          "fw": 30,
+          "fh": 14,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "煙霧：SmokeCircular"
+        },
+        "Slash_Arc.png": {
+          "fw": 38,
+          "fh": 34,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "斬擊：Arc"
+        },
+        "Slash_Slash02.png": {
+          "fw": 66,
+          "fh": 50,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "斬擊：Slash02"
+        },
+        "Projectile_KunaiThrow.png": {
+          "fw": 65,
+          "fh": 59,
+          "cols": 10,
+          "count": 10,
+          "loop": false,
+          "desc": "投射物：Kunai 丟出"
+        },
+        "Projectile_ShurikenThrow.png": {
+          "fw": 69,
+          "fh": 54,
+          "cols": 10,
+          "count": 10,
+          "loop": false,
+          "desc": "投射物：Shuriken 丟出"
+        },
+        "Projectile_BigEnergyBall.png": {
+          "fw": 24,
+          "fh": 24,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "投射物：BigEnergyBall"
+        },
+        "Projectile_BigShuriken.png": {
+          "fw": 23,
+          "fh": 23,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "投射物：BigShuriken"
+        },
+        "Projectile_CanonBall.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "投射物：CanonBall"
+        },
+        "Projectile_EnergyBall.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "投射物：EnergyBall"
+        },
+        "Projectile_Fireball.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "投射物：Fireball"
+        },
+        "Projectile_IceSpike.png": {
+          "fw": 18,
+          "fh": 10,
+          "cols": 8,
+          "count": 8,
+          "loop": true,
+          "desc": "投射物：IceSpike"
+        },
+        "Projectile_PlantSpike.png": {
+          "fw": 24,
+          "fh": 20,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "投射物：PlantSpike"
+        },
+        "Projectile_Shuriken.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "投射物：Shuriken"
+        },
+        "Projectile_ShurikenMagic.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "投射物：ShurikenMagic"
+        },
+        "Projectile_Rock.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "投射物：Rock"
+        }
+      }
+    },
+    {
+      "dir": "projectile_static",
+      "label": "飛行道具（單張）",
+      "about": "不會動的飛行道具：Arrow 箭、Kunai 苦無、BigKunai 大苦無。圖是朝右的，要往其他方向飛請用程式旋轉。"
+    },
+    {
+      "dir": "environment",
+      "label": "環境效果",
+      "about": "Fog 是 320x180 的霧氣，Raylight 是 216x102 的斜射光束，都是半透明的大圖，疊在畫面最上層用。"
+    }
+  ]
+}

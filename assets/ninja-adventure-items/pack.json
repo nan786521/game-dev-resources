@@ -1,0 +1,33 @@
+{
+  "name": "Ninja Adventure：道具與技能圖示",
+  "title": "忍者冒險：道具、裝備、技能圖示",
+  "category": "icon",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "513 個小型像素風圖示：裝備 261 個（帽子、盔甲、鞋子、戒指、飾品）、道具 109 個（食物、寶箱、金幣、寶石、卷軸、藥水）、武器 23 個、技能圖示 120 個。多數是 16x16 或 24x24。",
+  "student": "背包、商店、技能列用的小圖示。「道具」有食物、金幣、寶箱、寶石、鑰匙、藥水；「裝備」有帽子、盔甲、鞋子、戒指；「技能圖示」有攻擊、魔法、天氣，每個都附一張灰色的「不能用」版本（檔名有 Disabled）。圖很小，遊戲裡要放大。「忍者冒險」開頭的七個素材包是同一套畫風（16x16 俯視角像素風），可以放心混用。",
+  "hint": "圖示尺寸不一，多數是 16x16 或 24x24，透明底。技能圖示檔名有 Disabled 的是灰色的不可用狀態。這是像素圖，放大時請用整數倍（建議 3 到 4 倍），並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "items",
+      "label": "道具",
+      "about": "檔名開頭是類別：Food 食物（壽司、飯糰、肉、魚、麵）、Treasure 寶物（寶箱、金幣、銀幣、金杯、鑰匙）、Resource 資源（各種金屬錠、寶石、木頭、石頭）、Object 物品（卷軸、書、骰子、沙漏、袋子、骷髏頭）、Potion 藥水與愛心、Projectile 投擲物（箭、炸彈、苦無、手裏劍）、Symbol 符號（升級、降級、治療）、Magic 魔法、Action 動作提示、Other 其他。"
+    },
+    {
+      "dir": "equipment",
+      "label": "裝備",
+      "about": "檔名開頭是類別：Hat 帽子、Helmet 頭盔、Armor 盔甲、Cloth 衣服與披風、Shoes 鞋子、Hand 手部（手套、手環、繃帶）、Belt 腰帶、Ring 戒指、Jewelry 首飾、Accessories 配件（眼鏡、圍巾）、Book 魔法書、Tool 工具（斧、鎬、鐵鎚）、Weapon 武器。檔名結尾的 Copper、Iron、Gold、Dark 是材質或顏色。"
+    },
+    {
+      "dir": "weapon",
+      "label": "武器",
+      "about": "角色拿在手上的武器小圖，尺寸很小（寬約 6 到 15 像素）：Sword 劍、BigSword 大劍、Katana 武士刀、Axe 斧、Hammer 鎚、Lance 長槍、Bow 弓、MagicWand 魔杖、Club 棍棒、Whip 鞭、Sai 釵、Rapier 細劍、Stick 木棍、Pickaxe 鎬、Fork 草叉、Bone 骨頭、Book 書。"
+    },
+    {
+      "dir": "skill",
+      "label": "技能圖示",
+      "about": "24x24 的技能圖示，每個都有一般版和檔名結尾是 Disabled 的灰色版。開頭 Spell 是法術與戰鬥技能，Item 是裝備欄位圖示，Job 是職業與動作（烹飪、採集、互動），Weather 是天氣（太陽、月亮、雨、雪）。"
+    }
+  ]
+}

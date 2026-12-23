@@ -25,3 +25,30 @@
 共 10 個檔案，尺寸全部是 1104x621。檔名：
 
 battleback01_forest.png、battleback02_snow.png、battleback03_desert.png、battleback04_desert_market.png、battleback05_cave.png、battleback06_autumn_yellow.png、battleback07_autumn_red.png、battleback08_dungeon.png、battleback09_arena.png、battleback10_meadow.png
+
+## Pixel-boy Battlebacks
+
+- 作者：Pixel-boy（出自 Superpowers Asset Packs，由 tale 裁切整理）
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://tale.itch.io/pixel-boy-battlebacks-pack
+- 風格與用法：12 個色塊風格的戰鬥背景，640x480，每個場景都有白天與夜晚兩個版本：荒地、沙漠、海灘、雪原、磚牆、森林、草原、石板廣場、峽谷、丘陵、城堡、神殿。畫面下半部是空曠的地面，適合站角色。
+
+### day
+
+白天版本，640x480：wasteland 乾裂的荒地、desert 沙漠、beach 海灘、snow 雪原、brick_wall 磚牆前的紅土地、forest 森林、meadow 草原上的沙地、stone_plaza 夕陽下的石板廣場、canyon 岩石峽谷、hills 綠色丘陵、castle_field 城堡外的空地、temple 神殿中庭。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/pixelboy-battlebacks/day/`（後面接檔名）
+
+共 12 個檔案，尺寸全部是 640x480。檔名：
+
+beach.png、brick_wall.png、canyon.png、castle_field.png、desert.png、forest.png、hills.png、meadow.png、snow.png、stone_plaza.png、temple.png、wasteland.png
+
+### night
+
+夜晚版本，640x480，檔名與白天相同：wasteland 乾裂的荒地、desert 沙漠、beach 海灘、snow 雪原、brick_wall 磚牆前的紅土地、forest 森林、meadow 草原上的沙地、stone_plaza 夕陽下的石板廣場、canyon 岩石峽谷、hills 綠色丘陵、castle_field 城堡外的空地、temple 神殿中庭。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/pixelboy-battlebacks/night/`（後面接檔名）
+
+共 12 個檔案，尺寸全部是 640x480。檔名：
+
+beach.png、brick_wall.png、canyon.png、castle_field.png、desert.png、forest.png、hills.png、meadow.png、snow.png、stone_plaza.png、temple.png、wasteland.png

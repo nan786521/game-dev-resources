@@ -52,3 +52,440 @@ arrowDown.png、arrowLeft.png、arrowRight.png、arrowUp.png、audioOff.png、au
 共 105 個檔案，尺寸全部是 100x100。檔名：
 
 arrowDown.png、arrowLeft.png、arrowRight.png、arrowUp.png、audioOff.png、audioOn.png、barsHorizontal.png、barsVertical.png、button1.png、button2.png、button3.png、buttonA.png、buttonB.png、buttonL.png、buttonL1.png、buttonL2.png、buttonR.png、buttonR1.png、buttonR2.png、buttonSelect.png、buttonStart.png、buttonX.png、buttonY.png、checkmark.png、contrast.png、cross.png、down.png、downLeft.png、downRight.png、exclamation.png、exit.png、exitLeft.png、exitRight.png、export.png、fastForward.png、gamepad.png、gamepad1.png、gamepad2.png、gamepad3.png、gamepad4.png、gear.png、home.png、import.png、information.png、joystick.png、joystickLeft.png、joystickRight.png、joystickUp.png、larger.png、leaderboardsComplex.png、leaderboardsSimple.png、left.png、locked.png、massiveMultiplayer.png、medal1.png、medal2.png、menuGrid.png、menuList.png、minus.png、mouse.png、movie.png、multiplayer.png、musicOff.png、musicOn.png、next.png、open.png、pause.png、phone.png、plus.png、power.png、previous.png、question.png、return.png、rewind.png、right.png、save.png、scrollHorizontal.png、scrollVertical.png、share1.png、share2.png、shoppingBasket.png、shoppingCart.png、siganl1.png、signal2.png、signal3.png、singleplayer.png、smaller.png、star.png、stop.png、tablet.png、target.png、trashcan.png、trashcanOpen.png、trophy.png、unlocked.png、up.png、upLeft.png、upRight.png、video.png、warning.png、wrench.png、zoom.png、zoomDefault.png、zoomIn.png、zoomOut.png
+
+## Ninja Adventure：道具與技能圖示
+
+- 作者：Pixel-boy 與 AAA
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- 風格與用法：513 個小型像素風圖示：裝備 261 個（帽子、盔甲、鞋子、戒指、飾品）、道具 109 個（食物、寶箱、金幣、寶石、卷軸、藥水）、武器 23 個、技能圖示 120 個。多數是 16x16 或 24x24。
+
+### items
+
+檔名開頭是類別：Food 食物（壽司、飯糰、肉、魚、麵）、Treasure 寶物（寶箱、金幣、銀幣、金杯、鑰匙）、Resource 資源（各種金屬錠、寶石、木頭、石頭）、Object 物品（卷軸、書、骰子、沙漏、袋子、骷髏頭）、Potion 藥水與愛心、Projectile 投擲物（箭、炸彈、苦無、手裏劍）、Symbol 符號（升級、降級、治療）、Magic 魔法、Action 動作提示、Other 其他。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-items/items/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Action_Hit.png | 15x16 |
+| Action_Interact.png | 16x16 |
+| Action_Interact2.png | 24x24 |
+| Action_Punch.png | 24x24 |
+| Action_Talk.png | 24x24 |
+| Food_Beaf.png | 16x16 |
+| Food_Calamari.png | 16x16 |
+| Food_Cook.png | 24x24 |
+| Food_Dish.png | 24x24 |
+| Food_Fish.png | 16x16 |
+| Food_FortuneCookie.png | 16x16 |
+| Food_Honey.png | 16x16 |
+| Food_Meat.png | 15x15 |
+| Food_Noodle.png | 16x16 |
+| Food_Nut.png | 15x15 |
+| Food_Nut2.png | 15x15 |
+| Food_Octopus.png | 16x16 |
+| Food_Onigiri.png | 16x16 |
+| Food_Seed1.png | 8x8 |
+| Food_Seed2.png | 8x8 |
+| Food_Seed3.png | 8x8 |
+| Food_SeedBig1.png | 10x13 |
+| Food_SeedBig2.png | 10x13 |
+| Food_SeedBig3.png | 10x13 |
+| Food_SeedLarge.png | 14x13 |
+| Food_SeedLargeWhite.png | 14x13 |
+| Food_Shrimp.png | 16x16 |
+| Food_Sushi.png | 16x16 |
+| Food_Sushi2.png | 16x16 |
+| Food_TeaLeaf.png | 16x16 |
+| Food_Yakitori.png | 16x16 |
+| Magic_AlchemyCircle.png | 24x24 |
+| Magic_Explosion.png | 24x24 |
+| Magic_WaterCanon.png | 24x24 |
+| Object_Bag.png | 16x16 |
+| Object_Book.png | 16x16 |
+| Object_CrateEmpty.png | 16x15 |
+| Object_Dice20.png | 16x16 |
+| Object_Dice4.png | 16x16 |
+| Object_Dice6.png | 16x16 |
+| Object_Dice8.png | 16x16 |
+| Object_Gourd.png | 14x14 |
+| Object_Hourglass.png | 16x16 |
+| Object_Mirror.png | 24x24 |
+| Object_MoneyBag.png | 14x15 |
+| Object_PanFlute.png | 16x16 |
+| Object_Paper.png | 24x24 |
+| Object_Pot.png | 24x24 |
+| Object_Scroll.png | 14x14 |
+| Object_ScrollEmpty.png | 16x16 |
+| Object_ScrollFire.png | 16x16 |
+| Object_ScrollIce.png | 16x16 |
+| Object_ScrollPlant.png | 16x16 |
+| Object_ScrollRock.png | 16x16 |
+| Object_ScrollThunder.png | 16x16 |
+| Object_Skull.png | 24x24 |
+| Object_Water.png | 24x24 |
+| Other_Clover.png | 24x24 |
+| Other_Letter.png | 12x9 |
+| Other_Letter2.png | 12x7 |
+| Other_Letter3.png | 12x7 |
+| Other_Moon.png | 24x24 |
+| Other_Stamp.png | 9x9 |
+| Potion_EmptyPot.png | 9x11 |
+| Potion_Heart.png | 9x8 |
+| Potion_LifePot.png | 9x11 |
+| Potion_Medipack.png | 10x10 |
+| Potion_MilkPot.png | 9x11 |
+| Potion_WaterPot.png | 9x11 |
+| Projectile_Arrow.png | 16x16 |
+| Projectile_Bomb.png | 12x13 |
+| Projectile_Caltrop.png | 16x16 |
+| Projectile_CrateDynamite.png | 16x16 |
+| Projectile_Dynamite.png | 16x16 |
+| Projectile_Kunai.png | 16x16 |
+| Projectile_Shuriken.png | 15x15 |
+| Resource_BarCopper.png | 16x15 |
+| Resource_BarGold.png | 16x15 |
+| Resource_BarIron.png | 16x15 |
+| Resource_BarMithril.png | 16x15 |
+| Resource_BarPurple.png | 16x15 |
+| Resource_BarSilver.png | 16x15 |
+| Resource_Branch.png | 16x16 |
+| Resource_Bush.png | 24x24 |
+| Resource_feather.png | 16x16 |
+| Resource_GemGreen.png | 16x16 |
+| Resource_GemPurple.png | 16x16 |
+| Resource_GemRed.png | 15x15 |
+| Resource_GemYellow.png | 14x14 |
+| Resource_Grass.png | 16x16 |
+| Resource_Log.png | 24x24 |
+| Resource_Plant.png | 24x24 |
+| Resource_Rock.png | 16x16 |
+| Resource_Water.png | 14x14 |
+| Symbol_Downgrade.png | 24x24 |
+| Symbol_Heal.png | 24x24 |
+| Symbol_Note.png | 24x24 |
+| Symbol_Sun.png | 24x24 |
+| Symbol_Upgrade.png | 24x24 |
+| Symbol_Vision.png | 24x24 |
+| Treasure_BigTreasureChest.png | 32x14 |
+| Treasure_GoldCoin.png | 7x7 |
+| Treasure_GoldCup.png | 9x11 |
+| Treasure_GoldKey.png | 12x8 |
+| Treasure_LittleTreasureChest.png | 32x16 |
+| Treasure_Money.png | 24x24 |
+| Treasure_SilverCoin.png | 6x6 |
+| Treasure_SilverCup.png | 9x11 |
+| Treasure_SilverKey.png | 12x8 |
+
+### equipment
+
+檔名開頭是類別：Hat 帽子、Helmet 頭盔、Armor 盔甲、Cloth 衣服與披風、Shoes 鞋子、Hand 手部（手套、手環、繃帶）、Belt 腰帶、Ring 戒指、Jewelry 首飾、Accessories 配件（眼鏡、圍巾）、Book 魔法書、Tool 工具（斧、鎬、鐵鎚）、Weapon 武器。檔名結尾的 Copper、Iron、Gold、Dark 是材質或顏色。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-items/equipment/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Accessories_Glasses.png | 24x24 |
+| Accessories_ScarfBlue.png | 24x24 |
+| Accessories_ScarfDark.png | 24x24 |
+| Accessories_ScarfGreen.png | 24x24 |
+| Accessories_ScarfRed.png | 24x24 |
+| Accessories_ScarfYellow.png | 24x24 |
+| Accessories_Sunglasses.png | 24x24 |
+| Armor_ArmorCopper.png | 24x24 |
+| Armor_ArmorDark.png | 24x24 |
+| Armor_ArmorGold.png | 24x24 |
+| Armor_ArmorIron.png | 24x24 |
+| Armor_ArmorNinja.png | 24x24 |
+| Armor_ArmorNinjaCopper.png | 24x24 |
+| Armor_ArmorNinjaDark.png | 24x24 |
+| Armor_ArmorNinjaGold.png | 24x24 |
+| Armor_ArmorNinjaIron.png | 24x24 |
+| Armor_ArmorSamuraiBlack.png | 24x24 |
+| Armor_ArmorSamuraiBlue.png | 24x24 |
+| Armor_ArmorSamuraiIron.png | 24x24 |
+| Armor_ArmorSamuraiRed.png | 24x24 |
+| Belt_Belt.png | 24x24 |
+| Belt_BeltBlue.png | 24x24 |
+| Belt_BeltDark.png | 24x24 |
+| Belt_BeltLeather.png | 24x24 |
+| Belt_BeltPouch.png | 24x24 |
+| Belt_BeltPouchDark.png | 24x24 |
+| Belt_BeltPouchLeather.png | 24x24 |
+| Book_BookDarkness.png | 24x24 |
+| Book_BookDeath.png | 24x24 |
+| Book_BookFire.png | 24x24 |
+| Book_BookIce.png | 24x24 |
+| Book_BookLight.png | 24x24 |
+| Book_BookPlant.png | 24x24 |
+| Book_BookRock.png | 24x24 |
+| Book_BookThunder.png | 24x24 |
+| Book_BookWind.png | 24x24 |
+| Cloth_CapeDamaged.png | 24x24 |
+| Cloth_CapeDark.png | 24x24 |
+| Cloth_CapeGreen.png | 24x24 |
+| Cloth_CapePatched.png | 24x24 |
+| Cloth_CapeRed.png | 24x24 |
+| Cloth_CapeYellow.png | 24x24 |
+| Cloth_KimonoBlue.png | 24x24 |
+| Cloth_KimonoDark.png | 24x24 |
+| Cloth_KimonoGreen.png | 24x24 |
+| Cloth_KimonoPurple.png | 24x24 |
+| Cloth_KimonoWhite.png | 24x24 |
+| Cloth_KimonoYellow.png | 24x24 |
+| Cloth_PonchoBlue.png | 24x24 |
+| Cloth_PonchoDamaged.png | 24x24 |
+| Cloth_PonchoDark.png | 24x24 |
+| Cloth_PonchoGreen.png | 24x24 |
+| Cloth_PonchoRed.png | 24x24 |
+| Cloth_Tunic.png | 24x24 |
+| Cloth_TunicDamaged.png | 24x24 |
+| Cloth_TunicPurple.png | 24x24 |
+| Cloth_TunicRed.png | 24x24 |
+| Cloth_TunicYellow.png | 24x24 |
+| Hand_Bandage.png | 24x24 |
+| Hand_BandageBlood.png | 24x24 |
+| Hand_BandageGray.png | 24x24 |
+| Hand_BandageOld.png | 24x24 |
+| Hand_BraceletCopper.png | 24x24 |
+| Hand_BraceletDark.png | 24x24 |
+| Hand_BraceletGold.png | 24x24 |
+| Hand_BraceletIron.png | 24x24 |
+| Hand_BraceletPurple.png | 24x24 |
+| Hand_GauntletKnightCopper.png | 24x24 |
+| Hand_GauntletKnightDark.png | 24x24 |
+| Hand_GauntletKnightGold.png | 24x24 |
+| Hand_GauntletKnightIron.png | 24x24 |
+| Hand_GauntletSpikeCopper.png | 24x24 |
+| Hand_GauntletSpikeDark.png | 24x24 |
+| Hand_GauntletSpikeGold.png | 24x24 |
+| Hand_GauntletSpikeIron.png | 24x24 |
+| Hand_Gloves.png | 24x24 |
+| Hand_GlovesIron.png | 24x24 |
+| Hand_GlovesLeather.png | 24x24 |
+| Hand_GlovesYellow.png | 24x24 |
+| Hand_Mitten.png | 24x24 |
+| Hand_MittenBlue.png | 24x24 |
+| Hand_MittenGray.png | 24x24 |
+| Hand_MittenLeather.png | 24x24 |
+| Hat_Fez.png | 24x24 |
+| Hat_FezBlue.png | 24x24 |
+| Hat_FezDark.png | 24x24 |
+| Hat_HatBrown.png | 24x24 |
+| Hat_HatDark.png | 24x24 |
+| Hat_HatDouli.png | 24x24 |
+| Hat_HatDouliBlue.png | 24x24 |
+| Hat_HatDouliBrown.png | 24x24 |
+| Hat_HatDouliDotted.png | 24x24 |
+| Hat_HatElfBlue.png | 24x24 |
+| Hat_HatElfDark.png | 24x24 |
+| Hat_HatElfGreen.png | 24x24 |
+| Hat_HatElfRed.png | 24x24 |
+| Hat_HatElfYellow.png | 24x24 |
+| Hat_HatTopDark.png | 24x24 |
+| Hat_HatTopGray.png | 24x24 |
+| Hat_HatTopWhite.png | 24x24 |
+| Hat_HatWitch.png | 24x24 |
+| Hat_HatWitchBlue.png | 24x24 |
+| Hat_HatWitchGray.png | 24x24 |
+| Hat_HatWitchRed.png | 24x24 |
+| Hat_HeadbandBlue.png | 24x24 |
+| Hat_HeadbandDark.png | 24x24 |
+| Hat_HeadbandRed.png | 24x24 |
+| Hat_HeadbandWhite.png | 24x24 |
+| Hat_HoodBlue.png | 24x24 |
+| Hat_HoodDark.png | 24x24 |
+| Hat_HoodGreen.png | 24x24 |
+| Hat_HoodLeather.png | 24x24 |
+| Hat_HoodNinjaBlue.png | 24x24 |
+| Hat_HoodNinjaDark.png | 24x24 |
+| Hat_HoodNinjaGreen.png | 24x24 |
+| Hat_HoodNinjaLeather.png | 24x24 |
+| Hat_HoodNinjaRed.png | 24x24 |
+| Hat_HoodNinjaWhite.png | 24x24 |
+| Hat_HoodNinjaYellow.png | 24x24 |
+| Hat_HoodRed.png | 24x24 |
+| Hat_HoodShinobiBlue.png | 24x24 |
+| Hat_HoodShinobiBrown.png | 24x24 |
+| Hat_HoodShinobiDark.png | 24x24 |
+| Hat_HoodShinobiGreen.png | 24x24 |
+| Hat_HoodShinobiRed.png | 24x24 |
+| Hat_HoodShinobiYellow.png | 24x24 |
+| Hat_HoodSnowBlue.png | 24x24 |
+| Hat_HoodSnowDark.png | 24x24 |
+| Hat_HoodSnowGreen.png | 24x24 |
+| Hat_HoodSnowLeather.png | 24x24 |
+| Hat_HoodSnowRed.png | 24x24 |
+| Hat_HoodSnowYellow.png | 24x24 |
+| Hat_HoodWhite.png | 24x24 |
+| Hat_HoodYellow.png | 24x24 |
+| Hat_MaskFrog.png | 24x24 |
+| Hat_MaskFrogBlue.png | 24x24 |
+| Hat_MaskFrogDark.png | 24x24 |
+| Hat_MaskRaccoon.png | 24x24 |
+| Hat_MaskRaccoonDark.png | 24x24 |
+| Hat_MaskWolfRed.png | 24x24 |
+| Hat_MaskWolfWhite.png | 24x24 |
+| Hat_TurbanBlue.png | 24x24 |
+| Hat_TurbanDark.png | 24x24 |
+| Hat_TurbanWhite.png | 24x24 |
+| Hat_TurbanYellow.png | 24x24 |
+| Helmet_HatRoundCopper.png | 24x24 |
+| Helmet_HatRoundDark.png | 24x24 |
+| Helmet_HatRoundGold.png | 24x24 |
+| Helmet_HatRoundIron.png | 24x24 |
+| Helmet_HatRoundRed.png | 24x24 |
+| Helmet_HelmetGladiatorCopper.png | 24x24 |
+| Helmet_HelmetGladiatorDark.png | 24x24 |
+| Helmet_HelmetGladiatorGold.png | 24x24 |
+| Helmet_HelmetGladiatorIron.png | 24x24 |
+| Helmet_HelmetHornCopper.png | 24x24 |
+| Helmet_HelmetHornDark.png | 24x24 |
+| Helmet_HelmetHornGold.png | 24x24 |
+| Helmet_HelmetHornIron.png | 24x24 |
+| Helmet_HelmetKnightCopper.png | 24x24 |
+| Helmet_HelmetKnightDark.png | 24x24 |
+| Helmet_HelmetKnightGold.png | 24x24 |
+| Helmet_HelmetKnightIron.png | 24x24 |
+| Helmet_HelmetRoundCopper.png | 24x24 |
+| Helmet_HelmetRoundDark.png | 24x24 |
+| Helmet_HelmetRoundGold.png | 24x24 |
+| Helmet_HelmetRoundIron.png | 24x24 |
+| Helmet_HelmetSamuraiBlue.png | 24x24 |
+| Helmet_HelmetSamuraiDark.png | 24x24 |
+| Helmet_HelmetSamuraiIron.png | 24x24 |
+| Helmet_HelmetSamuraiRed.png | 24x24 |
+| Helmet_HelmetSolidCopper.png | 24x24 |
+| Helmet_HelmetSolidDark.png | 24x24 |
+| Helmet_HelmetSolidGold.png | 24x24 |
+| Helmet_HelmetSolidIron.png | 24x24 |
+| Helmet_HelmetSpikeCopper.png | 24x24 |
+| Helmet_HelmetSpikeDark.png | 24x24 |
+| Helmet_HelmetSpikeGold.png | 24x24 |
+| Helmet_HelmetSpikeIron.png | 24x24 |
+| Jewelry_EarringPearlBlue.png | 24x24 |
+| Jewelry_EarringPearlBlueDouble.png | 24x24 |
+| Jewelry_EarringPearlRed.png | 24x24 |
+| Jewelry_EarringPearlRedDouble.png | 24x24 |
+| Jewelry_PendantBlue.png | 24x24 |
+| Jewelry_PendantJewelCopper.png | 24x24 |
+| Jewelry_PendantJewelDark.png | 24x24 |
+| Jewelry_PendantJewelGold.png | 24x24 |
+| Jewelry_PendantJewelIron.png | 24x24 |
+| Jewelry_PendantJewelPurple.png | 24x24 |
+| Jewelry_PendantKunai.png | 24x24 |
+| Jewelry_PendantWater.png | 24x24 |
+| Jewelry_PinCopper.png | 24x24 |
+| Jewelry_PinDark.png | 24x24 |
+| Jewelry_PinGold.png | 24x24 |
+| Jewelry_PinIron.png | 24x24 |
+| Jewelry_PinPurple.png | 24x24 |
+| Jewelry_TiaraCopper.png | 24x24 |
+| Jewelry_TiaraDark.png | 24x24 |
+| Jewelry_TiaraGold.png | 24x24 |
+| Jewelry_TiaraIron.png | 24x24 |
+| Jewelry_TiaraJewelCopper.png | 24x24 |
+| Jewelry_TiaraJewelDark.png | 24x24 |
+| Jewelry_TiaraJewelGold.png | 24x24 |
+| Jewelry_TiaraJewelIron.png | 24x24 |
+| Jewelry_TiaraJewelPurple.png | 24x24 |
+| Jewelry_TiaraPurple.png | 24x24 |
+| Ring_RingJewelCopper.png | 24x24 |
+| Ring_RingJewelDark.png | 24x24 |
+| Ring_RingJewelGold.png | 24x24 |
+| Ring_RingJewelIron.png | 24x24 |
+| Ring_RingJewelPurple.png | 24x24 |
+| Ring_RingPearlCopper.png | 24x24 |
+| Ring_RingPearlGold.png | 24x24 |
+| Ring_RingPearlIron.png | 24x24 |
+| Ring_RingPearlPurple.png | 24x24 |
+| Ring_RingShurikenCopper.png | 24x24 |
+| Ring_RingShurikenDark.png | 24x24 |
+| Ring_RingShurikenGold.png | 24x24 |
+| Ring_RingShurinkenIron.png | 24x24 |
+| Ring_RingSkullDark.png | 24x24 |
+| Ring_RingSkullGold.png | 24x24 |
+| Ring_RingSkullGreen.png | 24x24 |
+| Ring_RingSkullPurple.png | 24x24 |
+| Ring_RingSpikeBramble.png | 24x24 |
+| Ring_RingSpikeGold.png | 24x24 |
+| Ring_RingSpikeIron.png | 24x24 |
+| Ring_RingSpikeRed.png | 24x24 |
+| Shoes_Boots.png | 24x24 |
+| Shoes_BootsIron.png | 24x24 |
+| Shoes_BootsLeather.png | 24x24 |
+| Shoes_BootsWinged.png | 24x24 |
+| Shoes_GetaDark.png | 24x24 |
+| Shoes_GetaWood.png | 24x24 |
+| Shoes_GetaWoodClear.png | 24x24 |
+| Shoes_ShoesBlack.png | 24x24 |
+| Shoes_ShoesCopper.png | 24x24 |
+| Shoes_ShoesGold.png | 24x24 |
+| Shoes_ShoesIron.png | 24x24 |
+| Shoes_ShoesNinja.png | 24x24 |
+| Shoes_ShoesNinjaBlue.png | 24x24 |
+| Shoes_ShoesNinjaGreen.png | 24x24 |
+| Shoes_ShoesNinjaLeather.png | 24x24 |
+| Shoes_ShoesNinjaRed.png | 24x24 |
+| Shoes_ShoesNinjaYellow.png | 24x24 |
+| Tool_Anvil.png | 16x16 |
+| Tool_Axe.png | 16x16 |
+| Tool_Hammer.png | 16x16 |
+| Tool_Hoe.png | 16x16 |
+| Tool_Hook.png | 24x24 |
+| Tool_Pickaxe.png | 16x16 |
+| Tool_Repair.png | 24x24 |
+| Tool_Scythe.png | 24x24 |
+| Tool_Shovel.png | 16x16 |
+| Tool_Sickle.png | 16x16 |
+| Tool_WateringCan.png | 16x16 |
+| Weapon_Arrow2.png | 24x24 |
+| Weapon_Kunai.png | 24x24 |
+| Weapon_MagicSword.png | 24x24 |
+| Weapon_Shield.png | 24x24 |
+| Weapon_Shuriken2.png | 24x24 |
+| Weapon_Sword.png | 24x24 |
+| Weapon_Sword2.png | 24x24 |
+
+### weapon
+
+角色拿在手上的武器小圖，尺寸很小（寬約 6 到 15 像素）：Sword 劍、BigSword 大劍、Katana 武士刀、Axe 斧、Hammer 鎚、Lance 長槍、Bow 弓、MagicWand 魔杖、Club 棍棒、Whip 鞭、Sai 釵、Rapier 細劍、Stick 木棍、Pickaxe 鎬、Fork 草叉、Bone 骨頭、Book 書。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-items/weapon/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Axe.png | 11x13 |
+| AxeTool.png | 9x14 |
+| BigSword.png | 7x16 |
+| Bone.png | 7x12 |
+| Book.png | 9x9 |
+| Bow.png | 15x7 |
+| Bow2.png | 15x7 |
+| Club.png | 8x14 |
+| FishingRod.png | 10x14 |
+| Fork.png | 7x16 |
+| Hammer.png | 9x16 |
+| Katana.png | 6x14 |
+| Lance.png | 6x23 |
+| Lance2.png | 7x21 |
+| MagicWand.png | 5x18 |
+| Ninjaku.png | 7x12 |
+| Pickaxe.png | 11x13 |
+| Rapier.png | 10x15 |
+| Sai.png | 7x13 |
+| Stick.png | 3x16 |
+| Sword.png | 6x17 |
+| Sword2.png | 6x15 |
+| Whip.png | 9x13 |
+
+### skill
+
+24x24 的技能圖示，每個都有一般版和檔名結尾是 Disabled 的灰色版。開頭 Spell 是法術與戰鬥技能，Item 是裝備欄位圖示，Job 是職業與動作（烹飪、採集、互動），Weather 是天氣（太陽、月亮、雨、雪）。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-items/skill/`（後面接檔名）
+
+共 120 個檔案，尺寸全部是 24x24。檔名：
+
+Item_Amulet.png、Item_AmuletDisabled.png、Item_Armor.png、Item_ArmorDisabled.png、Item_Arrow.png、Item_ArrowDisabled.png、Item_Boot.png、Item_BootDisabled.png、Item_Guard.png、Item_GuardDisabled.png、Item_Helmet.png、Item_HelmetDisabled.png、Item_Hook.png、Item_HookDisabled.png、Item_Kunai.png、Item_KunaiDisabled.png、Item_Money.png、Item_MoneyDisabled.png、Item_Ring.png、Item_RingDisabled.png、Item_Scroll.png、Item_ScrollDisabled.png、Item_Shuriken.png、Item_ShurikenDisabled.png、Job_Cook.png、Job_CookDisabled.png、Job_Dish.png、Job_DishDisabled.png、Job_Harvest.png、Job_HarvestDisabled.png、Job_Interact.png、Job_InteractDisabled.png、Job_Mine.png、Job_MineDisabled.png、Job_Plant.png、Job_PlantDisabled.png、Job_Potion.png、Job_PotionDisabled.png、Job_Punch.png、Job_PunchDisabled.png、Job_Repair.png、Job_RepairDisabled.png、Job_Sing.png、Job_SingDisabled.png、Job_Talk.png、Job_TalkDisabled.png、Job_Water.png、Job_WaterDisabled.png、Spell_Alchemy.png、Spell_AlchemyDisabled.png、Spell_AttackUpgrade.png、Spell_AttackUpgradeDisabled.png、Spell_BookDarkness.png、Spell_BookDarknessDisabled.png、Spell_BookDeath.png、Spell_BookDeathDisabled.png、Spell_BookFire.png、Spell_BookFireDisabled.png、Spell_BookIce.png、Spell_BookIceDisabled.png、Spell_BookLight.png、Spell_BookLightDisabled.png、Spell_BookPlant.png、Spell_BookPlantDisabled.png、Spell_BookRock.png、Spell_BookRockDisabled.png、Spell_BookThunder.png、Spell_BookThunderDisabled.png、Spell_BookWind.png、Spell_BookWindDisabled.png、Spell_Camouflage.png、Spell_CamouflageDisabled.png、Spell_Counter.png、Spell_CounterDisabled.png、Spell_Cut.png、Spell_CutDisabled.png、Spell_Death.png、Spell_DeathDisabled.png、Spell_DefenseUpgrade.png、Spell_DefenseUpgradeDisabled.png、Spell_Downgrade.png、Spell_DowngradeDisabled.png、Spell_Explosion.png、Spell_ExplosionDisabled.png、Spell_Fireball.png、Spell_FireballDisabled.png、Spell_Heal.png、Spell_HealDisabled.png、Spell_LuckUpgrade.png、Spell_LuckUpgradeDisabled.png、Spell_MagicWeapon.png、Spell_MagicWeaponDisabled.png、Spell_Mist.png、Spell_MistDisabled.png、Spell_Necromancy.png、Spell_NecromancyDisabled.png、Spell_OrbDarkness.png、Spell_OrbDisabled.png、Spell_OrbFire.png、Spell_OrbLight.png、Spell_OrbPlant.png、Spell_OrbWater.png、Spell_Permutation.png、Spell_PermutationDisabled.png、Spell_RockSpike.png、Spell_RockSpikeDisabled.png、Spell_Upgrade.png、Spell_UpgradeDisabled.png、Spell_Vision.png、Spell_VisionDisabled.png、Spell_WaterCanon.png、Spell_WaterCanonDisabled.png、Weather_Moon.png、Weather_MoonDisabled.png、Weather_Rain.png、Weather_RainDisabled.png、Weather_Snow.png、Weather_SnowDisabled.png、Weather_Sun.png、Weather_SunDisabled.png

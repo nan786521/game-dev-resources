@@ -1,0 +1,33 @@
+{
+  "name": "Visual Novel Sprites",
+  "title": "對話遊戲人物立繪（4 個角色，多種表情）",
+  "category": "character",
+  "author": "breezy-the-cat",
+  "source": "https://breezy-the-cat.itch.io/visual-novel-sprites",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "動漫風格的現代人物半身立繪，4 個角色（兩男兩女）各有 10 到 15 種表情，高 900 像素、透明底。適合視覺小說、對話選擇遊戲、劇情遊戲。",
+  "student": "做「對話選擇遊戲」用的大張人物圖，這是素材庫裡唯一不是像素風的人物。有四個角色，每個角色有十幾種表情（開心、擔心、害羞、生氣），同一個角色的每張圖大小位置都一樣，換表情時直接換圖就好。適合做劇情遊戲、戀愛模擬、心理測驗、情境選擇題。圖檔比較大，一個遊戲建議只選一兩個角色、每個角色選三四個表情。",
+  "hint": "每張是高 900 像素的透明底半身立繪，同一角色的所有表情尺寸相同、位置對齊，切換表情時直接換 img 的 src 即可。建議放在畫面下方置中或偏左右，高度約佔畫面 80%，對話框疊在下方。這不是像素圖，不要設 pixelated。每張約 200 到 300 KB，請只載入會用到的表情。",
+  "groups": [
+    {
+      "dir": "cyrus",
+      "label": "Cyrus（白髮深膚色）",
+      "about": "Cyrus：白髮深膚色、穿深藍襯衫的男子。半身立繪，高 900 像素、透明底，檔名底線後面是表情：neutral 平常、smile 與 happy 微笑開心、grin 咧嘴笑、smirk 得意的笑、worried 擔心、nervous 緊張、shy 害羞、mad 生氣、tired 疲倦、sassy 俏皮、unimpressed 無言、cute 可愛、flirt 眨眼。檔名有 suit 的是穿藍綠色西裝的版本。"
+    },
+    {
+      "dir": "john",
+      "label": "John（棕髮）",
+      "about": "John：棕髮、穿黃色毛衣的男子。半身立繪，高 900 像素、透明底，檔名底線後面是表情：neutral 平常、smile 與 happy 微笑開心、grin 咧嘴笑、smirk 得意的笑、worried 擔心、nervous 緊張、shy 害羞、mad 生氣、tired 疲倦、sassy 俏皮、unimpressed 無言、cute 可愛、flirt 眨眼。"
+    },
+    {
+      "dir": "lyn",
+      "label": "Lyn（紫色捲髮）",
+      "about": "Lyn：紫色捲髮、穿橘色裙子的女子。半身立繪，高 900 像素、透明底，檔名底線後面是表情：neutral 平常、smile 與 happy 微笑開心、grin 咧嘴笑、smirk 得意的笑、worried 擔心、nervous 緊張、shy 害羞、mad 生氣、tired 疲倦、sassy 俏皮、unimpressed 無言、cute 可愛、flirt 眨眼。"
+    },
+    {
+      "dir": "oak",
+      "label": "Oak（黑色短髮）",
+      "about": "Oak：黑色短髮、穿紅色毛衣的女子。半身立繪，高 900 像素、透明底，檔名底線後面是表情：neutral 平常、smile 與 happy 微笑開心、grin 咧嘴笑、smirk 得意的笑、worried 擔心、nervous 緊張、shy 害羞、mad 生氣、tired 疲倦、sassy 俏皮、unimpressed 無言、cute 可愛、flirt 眨眼。"
+    }
+  ]
+}

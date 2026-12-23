@@ -1,0 +1,23 @@
+{
+  "name": "Pixel-boy Battlebacks",
+  "title": "戰鬥背景（12 個場景，各有白天與夜晚）",
+  "category": "battle-bg",
+  "author": "Pixel-boy（出自 Superpowers Asset Packs，由 tale 裁切整理）",
+  "source": "https://tale.itch.io/pixel-boy-battlebacks-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "12 個色塊風格的戰鬥背景，640x480，每個場景都有白天與夜晚兩個版本：荒地、沙漠、海灘、雪原、磚牆、森林、草原、石板廣場、峽谷、丘陵、城堡、神殿。畫面下半部是空曠的地面，適合站角色。",
+  "student": "回合制戰鬥或對話場景用的大張背景。12 個地點，每個地點都有白天和夜晚兩張，檔名一樣只是放在不同資料夾。畫面下半部是空地，角色和怪物站在那裡剛剛好。和「側視戰鬥角色與怪物」那包是同一套，最搭。",
+  "hint": "每張 640x480（4:3）。當整個畫面的背景，用 background-size: cover 或在 canvas 等比例放大鋪滿。角色請放在畫面下半部的地面上。白天與夜晚的檔名相同，分別在 day 與 night 資料夾，可以用來做日夜切換。",
+  "groups": [
+    {
+      "dir": "day",
+      "label": "白天",
+      "about": "白天版本，640x480：wasteland 乾裂的荒地、desert 沙漠、beach 海灘、snow 雪原、brick_wall 磚牆前的紅土地、forest 森林、meadow 草原上的沙地、stone_plaza 夕陽下的石板廣場、canyon 岩石峽谷、hills 綠色丘陵、castle_field 城堡外的空地、temple 神殿中庭。"
+    },
+    {
+      "dir": "night",
+      "label": "夜晚",
+      "about": "夜晚版本，640x480，檔名與白天相同：wasteland 乾裂的荒地、desert 沙漠、beach 海灘、snow 雪原、brick_wall 磚牆前的紅土地、forest 森林、meadow 草原上的沙地、stone_plaza 夕陽下的石板廣場、canyon 岩石峽谷、hills 綠色丘陵、castle_field 城堡外的空地、temple 神殿中庭。"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "name": "Ninja Adventure：地圖",
+  "title": "忍者冒險：地圖磚塊（村莊、沙漠、神殿、火山）",
+  "category": "map",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "俯視角像素風地圖，每格 16x16：草地、沙漠、雪地、火山、水域的地形，日式村莊房屋、神殿、地城、室內地板，以及樹木岩石等自然物。多數是多格拼成的大型合圖。",
+  "student": "和忍者冒險角色同一套畫風的地圖。「純色地板」是切好的單張，可以直接鋪滿畫面，最簡單。「會動的磚塊」有旗子、水車、瀑布，下面看到的是實際播放的樣子。「地圖合圖」是把房子、樹、地形全部排在一張大圖裡，要請 AI 依座標切出來用，這是進階用法，AI 看不到圖所以常常切錯，建議先用純色地板加上其他包的物件。「忍者冒險」開頭的七個素材包是同一套畫風（16x16 俯視角像素風），可以放心混用。",
+  "hint": "每格 16x16。floor_ 開頭的純色地板可無縫平鋪。地圖合圖是多種物件排在一起的大圖，沒有逐格說明，若要使用請先把整張圖顯示出來並標上格線，確認位置後再裁切。這是像素圖，放大時請用整數倍（建議 3 到 4 倍），並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "floor",
+      "label": "純色地板（最簡單）",
+      "about": "五張 16x16 可無縫平鋪的地板：floor_grass 淺綠草地、floor_grass_dark 深綠草地、floor_sand 橘色沙地、floor_pink 粉紅色地面、floor_snow 雪地。從 TilesetField 切出來的。"
+    },
+    {
+      "dir": "animated",
+      "label": "會動的磚塊",
+      "about": "單列橫排的動畫合圖：Flag_ 各色旗子、Waterfall_ 瀑布（Top 上、Middle 中、Bottom 下三段疊起來）、WaterRipples 水波、WaterMill 水車、MillPropeller 風車葉片、QuickSand 流沙、Plant 搖動的植物、ConveyorBelt 輸送帶（左中右三段）。",
+      "anim": {
+        "ConveyorBelt_Left.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "Conveyor Belt"
+        },
+        "ConveyorBelt_Middle.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "Conveyor Belt"
+        },
+        "ConveyorBelt_Right.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "Conveyor Belt"
+        },
+        "Flag_FlagBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagBlue.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagBrown.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagGray.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagGreen.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagRed.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagWhite.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "Flag_FlagYellow.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Flag"
+        },
+        "MillPropeller_MillPropeller_A.png": {
+          "fw": 64,
+          "fh": 64,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "MillPropeller"
+        },
+        "MillPropeller_MillPropeller_B.png": {
+          "fw": 64,
+          "fh": 64,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "MillPropeller"
+        },
+        "Plant.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Plant"
+        },
+        "QuickSand.png": {
+          "fw": 32,
+          "fh": 32,
+          "cols": 8,
+          "count": 8,
+          "loop": true,
+          "desc": "QuickSand"
+        },
+        "WaterRipples.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Water Ripples"
+        },
+        "WaterRipples_Purple.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "Water Ripples"
+        },
+        "WaterMill_Watermill_A.png": {
+          "fw": 34,
+          "fh": 36,
+          "cols": 3,
+          "count": 3,
+          "loop": true,
+          "desc": "WaterMill"
+        },
+        "WaterMill_Watermill_B.png": {
+          "fw": 34,
+          "fh": 36,
+          "cols": 3,
+          "count": 3,
+          "loop": true,
+          "desc": "WaterMill"
+        },
+        "Waterfall_Bottom.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 3,
+          "count": 3,
+          "loop": true,
+          "desc": "Waterfall"
+        },
+        "Waterfall_Middle.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "Waterfall"
+        },
+        "Waterfall_Top.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "Waterfall"
+        }
+      }
+    },
+    {
+      "dir": "vehicles",
+      "label": "船與小物",
+      "about": "Boat 小船 80x32、Sail 船帆、Crane 吊臂、FishNet 與 FishNetFull 漁網。"
+    },
+    {
+      "dir": "tilesets",
+      "label": "地圖合圖（進階）",
+      "about": "每張是多格拼成的大圖，每格 16x16：TilesetField 五種顏色的地面與邊緣、TilesetFloor 與 TilesetFloorB 各種地板與邊緣接法、TilesetNature 樹木岩石花草、TilesetHouse 日式房屋與攤位、TilesetWater 水域與橋、TilesetDesert 沙漠建築與棕櫚樹、TilesetTemple 神殿、TilesetDungeon 地城機關、TilesetVolcano 與 TilesetVolcan 火山、TilesetRelief 與 TilesetReliefDetail 懸崖高低差與梯子、TilesetVillageAbandoned 荒廢村莊、TilesetTowers 塔、TilesetWorldMap 世界地圖用的小圖示、TilesetElement 家具與雜物、TilesetBed 床、TilesetCamp 營地與帳篷、TilesetHole 坑洞、TilesetLogic 機關符號、Pipes 水管、Interior 開頭是室內地板、牆面與擺設。"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Kenney Tiny Town",
+  "title": "迷你小鎮（16x16 俯視角村莊）",
+  "category": "map",
+  "author": "Kenney",
+  "source": "https://opengameart.org/content/tiny-town",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "俯視角像素風小鎮，每格 16x16，深色粗外框：草地、泥土路、樹、房屋屋頂與牆面、城牆、柵欄、水井、工具。和「迷你地城」是同一位作者同一套畫風。",
+  "student": "做村莊或農場地圖用的小方塊。「切好的物件」最好用：草地、樹、蘑菇、水井、告示牌、兩棟拼好的小房子，還有斧頭、鑰匙、弓箭這些工具。可以直接請 AI「用 grass 鋪滿畫面，隨機放一些樹和蘑菇，中間放一棟房子」。和「迷你地城」是同一套畫風，可以一起用。",
+  "hint": "每格 16x16。objects 資料夾是切好、有名字的單張，優先使用：grass、grass_detail、grass_flowers、dirt、stone_path 可無縫平鋪當地面；tree_green 與 tree_autumn 是 16x32 的高樹；house_ 開頭是 48x64 拼好的小房子。tiles 是全部 132 格的編號版，需要拼屋頂、柵欄、城牆時才用，並請先顯示出來確認位置。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "objects",
+      "label": "切好的物件（最簡單）",
+      "about": "有名字的單張。地面（16x16，可平鋪）：grass 草地、grass_detail 有小草的草地、grass_flowers 有花的草地、dirt 泥土地、stone_path 石頭路。植物：bush 灌木、sprout 幼苗、mushrooms 蘑菇、tree_small_green 與 tree_small_autumn 小樹，tree_green 與 tree_autumn 是 16x32 的高樹。建築：house_wood_grey_roof 灰屋頂木屋、house_stone_red_roof 紅屋頂石屋（都是 48x64），well 水井、sign 告示牌、beehive 蜂窩、target 箭靶。道具：key 鑰匙、bow 弓、arrow 箭、axe 斧頭、pickaxe 十字鎬、pitchfork 草叉、scythe 鐮刀、bomb 炸彈、log 木頭、bucket 空水桶、bucket_water 裝水的水桶。"
+    },
+    {
+      "dir": "tiles",
+      "label": "全部磚塊（編號，進階）",
+      "about": "合圖切出來的全部 132 格，編號由左到右、由上到下，每列 12 格。大致範圍：0 到 2 草地；3 到 11、15 到 23、27 到 35 各種樹木與樹叢（多格拼成）；12 到 14、24 到 26、36 到 38 是 3x3 的泥土地（周圍接草地）；39 到 42 泥土地的轉角；44 到 47、56 到 59、68 到 71、80 到 82 木柵欄；48 到 50、60 到 62 灰色屋頂；52 到 54、64 到 66 紅色屋頂；72 到 75、84 到 87 木屋牆面與門窗；76 到 79、88 到 91 石屋牆面與門窗；96 到 102、108 到 114、120 到 126 城牆與城門；其餘是工具與小物。"
+    },
+    {
+      "dir": "sheet",
+      "label": "完整合圖",
+      "about": "192x176 的完整合圖，12 欄 x 11 列，每格 16x16、沒有間距。",
+      "pick": false
+    }
+  ]
+}

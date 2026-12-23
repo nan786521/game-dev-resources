@@ -1,0 +1,29 @@
+{
+  "name": "Superpowers RPG Battle System",
+  "title": "側視戰鬥角色與怪物（回合制戰鬥用）",
+  "category": "monster",
+  "author": "Sparklin Labs（Pixel-boy 繪製）",
+  "source": "https://opengameart.org/content/superpowers-assets-characters",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "側面視角、色塊粗線條風格的戰鬥角色：法師、戰士，以及蝙蝠、恐龍、龍、蜥蜴人、史萊姆、蛇六種怪物（各有兩種配色），另有九張大尺寸的角色與怪物立繪。適合回合制 RPG 的戰鬥畫面。",
+  "student": "做回合制戰鬥（像寶可夢那種你打一下、我打一下）用的角色和怪物，都是側面站著的。「單張站立圖」最簡單，一張一隻，有法師、戰士、蝙蝠、恐龍、龍、蜥蜴人、史萊姆、蛇，檔名有 alt 的是另一種顏色。「大張立繪」畫得比較大比較細，適合當頭目。和「戰鬥背景（12 個場景）」是同一套畫風，一起用最搭。",
+  "hint": "單張站立圖是從動畫合圖切出來的第一格，角色面向右、怪物面向左，要換邊請用 CSS transform: scaleX(-1) 翻轉。動畫合圖是多列的，每列是一個動作（待機、攻擊、受擊等），每列的格數不一樣、右邊會有空格，各合圖的每格尺寸：mage 每格 151x100（5 欄 x 4 列）、warrior 每格 240x104（5 欄 x 4 列）、bat 每格 121x89（5 欄 x 4 列）、dino 每格 154x118（5 欄 x 4 列）、dragon 每格 258x209（5 欄 x 5 列）、reptile 每格 248x151（5 欄 x 3 列）、slime 每格 141x107（5 欄 x 5 列）、snake 每格 147x94（5 欄 x 4 列）；使用前請先顯示整張圖確認每列有幾格。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "still",
+      "label": "單張站立圖（最簡單）",
+      "about": "每個角色一張站立圖，尺寸各不相同。mage 法師、warrior 戰士（面向右）；bat 蝙蝠、dino 小恐龍、dragon 龍、reptile 蜥蜴人戰士、slime 史萊姆、snake 蛇（面向左）。檔名結尾 alt 是同一隻的另一種配色。"
+    },
+    {
+      "dir": "portrait",
+      "label": "大張立繪",
+      "about": "畫得比較大的單張圖：wizard 巫師、bowman 弓箭手、paladin 聖騎士、knight 騎士、boar 山豬、mimic_chest 寶箱怪、giant 巨人、octopus 章魚、yeti 雪怪。"
+    },
+    {
+      "dir": "sheet",
+      "label": "動畫合圖（進階）",
+      "about": "多列的動畫合圖，每列是一個動作，每列格數不同。每格尺寸：mage 每格 151x100（5 欄 x 4 列）、warrior 每格 240x104（5 欄 x 4 列）、bat 每格 121x89（5 欄 x 4 列）、dino 每格 154x118（5 欄 x 4 列）、dragon 每格 258x209（5 欄 x 5 列）、reptile 每格 248x151（5 欄 x 3 列）、slime 每格 141x107（5 欄 x 5 列）、snake 每格 147x94（5 欄 x 4 列）。檔名結尾 alt 的配色不同、排列相同。",
+      "pick": true
+    }
+  ]
+}

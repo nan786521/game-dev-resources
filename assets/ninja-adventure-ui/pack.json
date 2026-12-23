@@ -1,0 +1,48 @@
+{
+  "name": "Ninja Adventure：介面",
+  "title": "忍者冒險：對話框、愛心血量、按鍵圖示",
+  "category": "ui",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "像素風木質介面：對話框、表情符號、愛心血量、木頭風格的按鈕與面板、鍵盤滑鼠手把的按鍵圖示。多數元件只有 16x16，要放大使用。",
+  "student": "和忍者冒險角色搭配的介面。有對話框、角色頭上冒出來的表情符號、愛心血量、木頭按鈕和面板，還有鍵盤按鍵的小圖（可以用來做「按空白鍵攻擊」這種操作說明）。「忍者冒險」開頭的七個素材包是同一套畫風（16x16 俯視角像素風），可以放心混用。",
+  "hint": "元件都很小（多數 16x16），請放大 3 到 4 倍使用。檔名有 nine_path 的面板和 panels 那一組是九宮格縮放用的 16x16 小圖（四角各 5px 左右不變形，請用 CSS border-image）。這是像素圖，放大時請用整數倍（建議 3 到 4 倍），並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "dialog",
+      "label": "對話框",
+      "about": "DialogBox 是 300x58 的對話框，DialogBoxFaceset 是左邊留了頭像位置的版本，DialogueBoxSimple 是簡單版，FacesetBox 是 48x48 的頭像框（裡面放 38x38 的頭像），ChoiceBox 是選項框，YesButton、NoButton 是是否按鈕，DialogInfo 是名字標籤。"
+    },
+    {
+      "dir": "hearts",
+      "label": "愛心血量",
+      "about": "Heart.png 是 80x16 的合圖，橫排 5 格、每格 16x16，由左到右是從滿到空的愛心；Heart2、Heart3 是 64x16 橫排 4 格的其他樣式。IconHeart 是單顆小愛心。LifeBarMiniUnder 是 18x4 的小血條底，LifeBarMiniProgress 是填滿的部分。"
+    },
+    {
+      "dir": "emote",
+      "label": "表情符號",
+      "about": "30 個 14x13 的小表情，顯示在角色頭上，包含驚嘆號、問號、愛心、生氣、睡覺、音符等。檔名只有編號，請依畫面挑選。"
+    },
+    {
+      "dir": "theme_wood",
+      "label": "木頭風格元件",
+      "about": "木質介面零件，都很小：button_ 開頭是按鈕的各種狀態（normal 一般、hover 滑過、pressed 按下、disabled 不可用），nine_path_ 開頭是九宮格面板，checked、unchecked 是勾選框，radio_ 是單選鈕，tab 是分頁標籤，arrow_ 是箭頭，slider、slidder 是滑桿，inventory_cell 是背包格子。"
+    },
+    {
+      "dir": "panels",
+      "label": "九宮格面板（13 種材質）",
+      "about": "13 種材質的 16x16 九宮格面板小圖：Wood 木頭、Wood2 到 Wood4、Bamboo 竹子、Metal 金屬、Metal2、Metal3、Dark 深色、Red 紅色、Map 地圖紙、Bubble 泡泡、Bocal 玻璃罐。"
+    },
+    {
+      "dir": "gauge",
+      "label": "計量容器",
+      "about": "Rect_ 開頭是長方形容器（背包、竹筒、瓶子、卷軸的底圖和彈藥圖示），Sphere_ 開頭是 32x32 的圓形容器底圖與前景，可以疊起來做圓形血量球。"
+    },
+    {
+      "dir": "keys",
+      "label": "鍵盤、滑鼠、手把按鍵",
+      "about": "Key 開頭是鍵盤按鍵（KeyA 到 KeyZ、Key0 到 Key9、KeySpace 空白鍵、KeyEnter、KeyShift、KeyUp、KeyDown、KeyLeft、KeyRight 方向鍵），Mouse 開頭是滑鼠與左右鍵，Gamepad 開頭是手把按鍵。"
+    }
+  ]
+}

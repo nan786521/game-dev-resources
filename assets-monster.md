@@ -292,3 +292,450 @@ tile_0000.png、tile_0001.png、tile_0002.png、tile_0003.png、tile_0004.png、
 共 12 個檔案，尺寸全部是 16x16。檔名：
 
 rail_0067.png、rail_0068.png、rail_0069.png、rail_0070.png、rail_0071.png、rail_0079.png、rail_0080.png、rail_0081.png、rail_0083.png、rail_0093.png、rail_0094.png、rail_0095.png
+
+## Ninja Adventure：怪物、動物、頭目
+
+- 作者：Pixel-boy 與 AAA
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- 風格與用法：66 隻俯視角像素風怪物（史萊姆、蛇、蝙蝠、章魚、骷髏、龍、熊貓等）、59 隻動物（貓、狗、雞、牛、馬等）、18 隻有待機與攻擊動畫的大型頭目，風格可愛。
+
+### monster_still
+
+每隻怪物一張 16x16 的正面圖。檔名就是怪物名，結尾有數字或顏色的是同一種怪的不同配色：Slime 史萊姆、Snake 蛇、Bat 蝙蝠、Octopus 章魚、Skull 骷髏頭、Spider 蜘蛛、Mushroom 蘑菇、Dragon 龍、Cyclope 獨眼怪、Eye 眼球、Flam 火焰、Spirit 鬼火、Lizard 蜥蜴、Reptile 爬蟲、Mole 鼴鼠、Mouse 老鼠、Owl 貓頭鷹、Bear 熊、Panda 熊貓、Racoon 浣熊、Kappa 河童、Lantern 燈籠怪、Bamboo 竹子怪、Larva 幼蟲、Mollusc 軟體怪、Butterfly 蝴蝶、Fish 魚、Axolot 六角恐龍、TRex 暴龍、Beast 野獸、Heart 愛心怪。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/monster_still/`（後面接檔名）
+
+共 66 個檔案，尺寸全部是 16x16。檔名：
+
+Axolot.png、AxolotBlue.png、Bamboo.png、BambooYellow.png、Bear.png、Beast.png、Beast2.png、BlueBat.png、Butterfly.png、ButterflyBlue.png、Cyclope.png、Cyclope2.png、Dragon.png、DragonYellow.png、Eye.png、Eye2.png、Fish.png、FishRed.png、Flam.png、Flam2.png、GoldRacoon.png、GreenOctopus.png、GreyTrex.png、HeartGreen.png、HeartRed.png、KappaGreen.png、KappaRed.png、LanternGreen.png、LanternRed.png、Larva.png、Larva2.png、Lizard.png、Lizard2.png、Mole.png、Mole2.png、Mollusc.png、Mollusc2.png、Mouse.png、MouseBlack.png、Mushroom.png、Mushroom2.png、Octopus.png、Octopus2.png、Owl.png、Owl2.png、Panda.png、Racoon.png、RedOctopus.png、Reptile.png、Reptile2.png、Skull.png、SkullBlue.png、Slime.png、Slime2.png、Slime3.png、Slime4.png、Snake.png、Snake2.png、Snake3.png、Snake4.png、SpiderRed.png、SpiderYellow.png、Spirit.png、Spirit2.png、TRex.png、YellowsBat.png
+
+### monster_sheet
+
+每隻怪物一張 64x64 的四方向走路動畫，4 欄 x 4 列，每格 16x16。檔名與站立圖相同。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/monster_sheet/`（後面接檔名）
+
+共 66 個檔案，尺寸全部是 64x64。檔名：
+
+Axolot.png、AxolotBlue.png、Bamboo.png、BambooYellow.png、Bear.png、Beast.png、Beast2.png、BlueBat.png、Butterfly.png、ButterflyBlue.png、Cyclope.png、Cyclope2.png、Dragon.png、DragonYellow.png、Eye.png、Eye2.png、Fish.png、FishRed.png、Flam.png、Flam2.png、GoldRacoon.png、GreenOctopus.png、GreyTrex.png、HeartGreen.png、HeartRed.png、KappaGreen.png、KappaRed.png、LanternGreen.png、LanternRed.png、Larva.png、Larva2.png、Lizard.png、Lizard2.png、Mole.png、Mole2.png、Mollusc.png、Mollusc2.png、Mouse.png、MouseBlack.png、Mushroom.png、Mushroom2.png、Octopus.png、Octopus2.png、Owl.png、Owl2.png、Panda.png、Racoon.png、RedOctopus.png、Reptile.png、Reptile2.png、Skull.png、SkullBlue.png、Slime.png、Slime2.png、Slime3.png、Slime4.png、Snake.png、Snake2.png、Snake3.png、Snake4.png、SpiderRed.png、SpiderYellow.png、Spirit.png、Spirit2.png、TRex.png、YellowsBat.png
+
+### boss_still
+
+每隻頭目一張靜態圖，尺寸各不相同（約 40 到 96 像素）。DemonCyclop 惡魔獨眼怪、GiantBamboo 巨大竹子怪、GiantBlueSamurai 與 GiantRedSamurai 巨大武士、GiantFlam 巨大火焰、GiantFrog 巨蛙、GiantRacoon 巨大浣熊、GiantSlime 巨大史萊姆、GiantSpirit 巨大鬼火、Squid 大烏賊、Tengu 天狗。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/boss_still/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| DemonCyclop.png | 37x33 |
+| DemonCyclop2.png | 37x33 |
+| GiantBamboo.png | 62x62 |
+| GiantBamboo2.png | 62x62 |
+| GiantBlueSamurai.png | 96x48 |
+| GiantFlam.png | 50x50 |
+| GiantFrog.png | 40x40 |
+| GiantFrog2.png | 40x40 |
+| GiantRacoon.png | 55x50 |
+| GiantRacoonGold.png | 43x48 |
+| GiantRedSamurai.png | 96x48 |
+| GiantSlime.png | 62x52 |
+| GiantSlime2.png | 62x52 |
+| GiantSpirit.png | 50x50 |
+| SquidGreen.png | 76x79 |
+| SquidRed.png | 76x79 |
+| TenguBlue.png | 68x68 |
+| TenguRed.png | 82x82 |
+
+### boss_anim
+
+頭目的各種動作，檔名是「頭目名_動作」：Idle 待機、Walk 走路、Hit 受擊、Attack 攻擊、Charge 蓄力、Jump 跳躍、Shoot 射擊、Trans 變身。每張是單列橫排的動畫合圖。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/boss_anim/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| DemonCyclop2_Hit.png | 150x50 |
+| DemonCyclop2_Idle.png | 250x50 |
+| DemonCyclop2_Walk.png | 300x50 |
+| DemonCyclop_Hit.png | 150x50 |
+| DemonCyclop_Idle.png | 250x50 |
+| DemonCyclop_Walk.png | 300x50 |
+| GiantBamboo2_Attack.png | 310x62 |
+| GiantBamboo2_Charge.png | 186x62 |
+| GiantBamboo2_Hit.png | 248x62 |
+| GiantBamboo2_Idle.png | 372x62 |
+| GiantBamboo2_Walk.png | 744x62 |
+| GiantBamboo_Attack.png | 310x62 |
+| GiantBamboo_Charge.png | 186x62 |
+| GiantBamboo_Hit.png | 248x62 |
+| GiantBamboo_Idle.png | 372x62 |
+| GiantBamboo_Walk.png | 744x62 |
+| GiantBlueSamurai_AttackLeft.png | 384x96 |
+| GiantBlueSamurai_AttackRight.png | 384x96 |
+| GiantBlueSamurai_ChargeLeft.png | 288x96 |
+| GiantBlueSamurai_ChargeRight.png | 288x96 |
+| GiantBlueSamurai_Hit.png | 384x48 |
+| GiantBlueSamurai_Idle.png | 576x48 |
+| GiantBlueSamurai_Walk.png | 576x48 |
+| GiantFlam_Hit.png | 150x50 |
+| GiantFlam_Idle.png | 250x50 |
+| GiantFrog2_Attack.png | 120x40 |
+| GiantFrog2_Charge.png | 280x40 |
+| GiantFrog2_Hit.png | 120x40 |
+| GiantFrog2_Idle.png | 200x40 |
+| GiantFrog2_Jump.png | 240x40 |
+| GiantFrog_Attack.png | 120x40 |
+| GiantFrog_Charge.png | 280x40 |
+| GiantFrog_Hit.png | 120x40 |
+| GiantFrog_Idle.png | 200x40 |
+| GiantFrog_Jump.png | 240x40 |
+| GiantRacoon_Attack.png | 240x60 |
+| GiantRacoon_Charge.png | 120x60 |
+| GiantRacoon_Idle.png | 360x60 |
+| GiantRacoon_Jump.png | 300x60 |
+| GiantRacoonGold_Attack.png | 240x60 |
+| GiantRacoonGold_Charge.png | 120x60 |
+| GiantRacoonGold_Idle.png | 360x60 |
+| GiantRacoonGold_Jump.png | 300x60 |
+| GiantRedSamurai_AttackLeft.png | 384x96 |
+| GiantRedSamurai_AttackRight.png | 384x96 |
+| GiantRedSamurai_ChargeLeft.png | 288x96 |
+| GiantRedSamurai_ChargeRight.png | 288x96 |
+| GiantRedSamurai_Hit.png | 384x48 |
+| GiantRedSamurai_Idle.png | 576x48 |
+| GiantRedSamurai_Walk.png | 576x48 |
+| GiantSlime2_Hit.png | 310x52 |
+| GiantSlime2_Idle.png | 310x52 |
+| GiantSlime2_Jump.png | 806x52 |
+| GiantSlime_Hit.png | 310x52 |
+| GiantSlime_Idle.png | 310x52 |
+| GiantSlime_Jump.png | 806x52 |
+| GiantSpirit_Hit.png | 150x50 |
+| GiantSpirit_Idle.png | 250x50 |
+| SquidGreen_Attack.png | 456x79 |
+| SquidGreen_AttackLoop.png | 304x79 |
+| SquidGreen_Hit.png | 304x79 |
+| SquidGreen_Idle.png | 304x79 |
+| SquidGreen_Shoot.png | 380x79 |
+| SquidGreen_Walk.png | 304x79 |
+| SquidRed_Attack.png | 456x79 |
+| SquidRed_AttackLoop.png | 304x79 |
+| SquidRed_Hit.png | 304x79 |
+| SquidRed_Idle.png | 304x79 |
+| SquidRed_Shoot.png | 380x79 |
+| SquidRed_Walk.png | 304x79 |
+| TenguBlue_Attack.png | 1230x82 |
+| TenguBlue_Hit.png | 544x68 |
+| TenguBlue_Idle.png | 408x68 |
+| TenguBlue_Trans.png | 748x68 |
+| TenguBlue_Walk.png | 820x82 |
+| TenguRed_Attack.png | 1230x82 |
+| TenguRed_Hit.png | 656x82 |
+| TenguRed_Idle.png | 492x82 |
+| TenguRed_Trans.png | 902x82 |
+| TenguRed_Walk.png | 820x82 |
+
+### animal_still
+
+每隻動物一張靜態圖，約 16x16。Cat 貓、Dog 狗、Chicken 雞、Cow 牛、Horse 馬、Donkey 驢、Pig 豬、Frog 青蛙、Fish 魚、Hamster 倉鼠、Parrot 鸚鵡、Monkey 猴子、Lion 獅子、Hyena 鬣狗、WildBoar 山豬、Racoon 浣熊，結尾的顏色是不同配色。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/animal_still/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Cat.png | 16x16 |
+| CatBlack.png | 16x16 |
+| CatBlackYellow.png | 16x16 |
+| CatCyclop.png | 16x16 |
+| CatOrange.png | 22x17 |
+| CatWhite.png | 17x15 |
+| CatWhiteGray.png | 17x15 |
+| ChickenBlack.png | 16x16 |
+| ChickenBrown.png | 16x16 |
+| ChickenCute.png | 16x16 |
+| ChickenWhite.png | 16x16 |
+| CowWhite.png | 16x16 |
+| CowWhiteSide.png | 24x16 |
+| Dog.png | 16x16 |
+| Dog2.png | 16x16 |
+| DogBlack.png | 18x17 |
+| DogBlackWhite.png | 18x17 |
+| DogOrange.png | 18x16 |
+| DogOrangeBrown.png | 18x16 |
+| DogYellow.png | 21x17 |
+| DogYellowBlack.png | 21x17 |
+| DonkeyGrey.png | 16x16 |
+| FishRed.png | 16x16 |
+| FishWhite.png | 16x16 |
+| FishYellow.png | 16x16 |
+| Frog.png | 16x16 |
+| Hamster.png | 15x15 |
+| HamsterBrown.png | 15x13 |
+| HamsterDark.png | 15x14 |
+| HamsterGray.png | 15x15 |
+| HorseBlack.png | 16x16 |
+| HorseBlackSide.png | 23x16 |
+| HorseBrown.png | 16x16 |
+| HorseBrownSide.png | 23x16 |
+| Hyena.png | 14x13 |
+| HyenaBrown.png | 14x13 |
+| LionCub.png | 16x16 |
+| LionCub2.png | 16x16 |
+| LionessLioness2Side.png | 30x16 |
+| LionessLionessSide.png | 30x16 |
+| LionOrange.png | 16x23 |
+| LionOrangeSide.png | 30x16 |
+| LionRed.png | 16x23 |
+| LionRedSide.png | 30x16 |
+| LionWhite.png | 16x23 |
+| LionWhiteSide.png | 30x16 |
+| LionYellow.png | 16x23 |
+| LionYellowSide.png | 30x16 |
+| MonkeyBlack.png | 16x16 |
+| MonkeyBrown.png | 16x16 |
+| MonkeyGrey.png | 16x16 |
+| ParrotBlue.png | 16x16 |
+| ParrotRed.png | 16x16 |
+| PigBlack.png | 16x16 |
+| PigPink.png | 16x16 |
+| PigRed.png | 16x16 |
+| Racoon.png | 16x16 |
+| WildBoar.png | 17x16 |
+| WildBoarGray.png | 17x16 |
+
+### animal_sheet
+
+每隻動物一張橫排兩格的走動動畫，檔名與靜態圖相同。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/animal_sheet/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Cat.png | 32x16 |
+| CatBlack.png | 32x16 |
+| CatBlackYellow.png | 32x16 |
+| CatCyclop.png | 32x16 |
+| CatOrange.png | 44x17 |
+| CatWhite.png | 34x15 |
+| CatWhiteGray.png | 34x15 |
+| ChickenBlack.png | 32x16 |
+| ChickenBrown.png | 32x16 |
+| ChickenCute.png | 32x16 |
+| ChickenWhite.png | 32x16 |
+| CowWhite.png | 32x16 |
+| CowWhiteSide.png | 48x16 |
+| Dog.png | 32x16 |
+| Dog2.png | 32x16 |
+| DogBlack.png | 36x17 |
+| DogBlackWhite.png | 36x17 |
+| DogOrange.png | 36x16 |
+| DogOrangeBrown.png | 36x16 |
+| DogYellow.png | 42x17 |
+| DogYellowBlack.png | 42x17 |
+| DonkeyGrey.png | 32x16 |
+| FishRed.png | 32x16 |
+| FishWhite.png | 32x16 |
+| FishYellow.png | 32x16 |
+| Frog.png | 32x16 |
+| Hamster.png | 30x15 |
+| HamsterBrown.png | 30x13 |
+| HamsterDark.png | 30x14 |
+| HamsterGray.png | 30x15 |
+| HorseBlack.png | 32x16 |
+| HorseBlackSide.png | 46x16 |
+| HorseBrown.png | 32x16 |
+| HorseBrownSide.png | 46x16 |
+| Hyena.png | 28x13 |
+| HyenaBrown.png | 28x13 |
+| LionCub.png | 32x16 |
+| LionCub2.png | 32x16 |
+| LionessLioness2Side.png | 60x16 |
+| LionessLionessSide.png | 60x16 |
+| LionOrange.png | 32x23 |
+| LionOrangeSide.png | 60x16 |
+| LionRed.png | 32x23 |
+| LionRedSide.png | 60x16 |
+| LionWhite.png | 32x23 |
+| LionWhiteSide.png | 60x16 |
+| LionYellow.png | 32x23 |
+| LionYellowSide.png | 60x16 |
+| MonkeyBlack.png | 32x16 |
+| MonkeyBrown.png | 32x16 |
+| MonkeyGrey.png | 32x16 |
+| ParrotBlue.png | 32x16 |
+| ParrotRed.png | 32x16 |
+| PigBlack.png | 32x16 |
+| PigPink.png | 32x16 |
+| PigRed.png | 32x16 |
+| Racoon.png | 32x16 |
+| WildBoar.png | 34x16 |
+| WildBoarGray.png | 34x16 |
+
+### faceset
+
+怪物與頭目的 38x38 頭像，檔名與站立圖相同。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-monsters/faceset/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Axolot.png | 38x38 |
+| AxolotBlue.png | 38x38 |
+| Bamboo.png | 38x38 |
+| BambooYellow.png | 38x38 |
+| Bear.png | 38x38 |
+| Beast.png | 38x38 |
+| Beast2.png | 38x38 |
+| BlueBat.png | 38x38 |
+| Butterfly.png | 38x38 |
+| ButterflyBlue.png | 38x38 |
+| Cyclope.png | 38x38 |
+| Cyclope2.png | 38x38 |
+| DemonCyclop.png | 38x38 |
+| DemonCyclop2.png | 38x38 |
+| Dragon.png | 38x38 |
+| DragonYellow.png | 38x38 |
+| Eye.png | 38x38 |
+| Eye2.png | 38x38 |
+| Fish.png | 38x38 |
+| FishRed.png | 38x38 |
+| Flam.png | 38x38 |
+| Flam2.png | 38x38 |
+| GiantBamboo.png | 38x38 |
+| GiantBamboo2.png | 38x38 |
+| GiantBlueSamurai.png | 38x38 |
+| GiantFlam.png | 38x38 |
+| GiantFrog.png | 38x38 |
+| GiantFrog2.png | 38x38 |
+| GiantRacoon.png | 38x38 |
+| GiantRacoonGold.png | 38x38 |
+| GiantRedSamurai.png | 38x38 |
+| GiantSlime.png | 38x38 |
+| GiantSlime2.png | 38x38 |
+| GiantSpirit.png | 38x38 |
+| GoldRacoon.png | 38x38 |
+| GreenOctopus.png | 38x38 |
+| GreyTrex.png | 38x38 |
+| HeartGreen.png | 38x38 |
+| HeartRed.png | 38x38 |
+| KappaGreen.png | 38x38 |
+| KappaRed.png | 38x38 |
+| LanternGreen.png | 38x38 |
+| LanternRed.png | 38x38 |
+| Larva.png | 38x38 |
+| Larva2.png | 38x38 |
+| Lizard.png | 38x38 |
+| Lizard2.png | 38x38 |
+| Mole.png | 38x38 |
+| Mole2.png | 38x38 |
+| Mollusc.png | 38x38 |
+| Mollusc2.png | 38x38 |
+| Mouse.png | 38x38 |
+| MouseBlack.png | 38x38 |
+| Mushroom.png | 38x38 |
+| Mushroom2.png | 38x38 |
+| Octopus.png | 38x38 |
+| Octopus2.png | 38x38 |
+| Owl.png | 38x38 |
+| Owl2.png | 38x38 |
+| Panda.png | 38x38 |
+| Racoon.png | 38x38 |
+| RedOctopus.png | 38x38 |
+| Reptile.png | 38x38 |
+| Reptile2.png | 38x38 |
+| Skull.png | 38x38 |
+| SkullBlue.png | 38x38 |
+| Slime.png | 38x38 |
+| Slime2.png | 38x38 |
+| Slime3.png | 38x38 |
+| Slime4.png | 38x38 |
+| Snake.png | 38x38 |
+| Snake2.png | 38x38 |
+| Snake3.png | 38x38 |
+| Snake4.png | 38x38 |
+| SpiderRed.png | 38x38 |
+| SpiderYellow.png | 38x38 |
+| Spirit.png | 38x38 |
+| Spirit2.png | 38x38 |
+| SquidGreen.png | 38x37 |
+| SquidRed.png | 38x38 |
+| TenguBlue.png | 38x38 |
+| TenguRed.png | 38x38 |
+| TRex.png | 38x38 |
+| YellowsBat.png | 38x38 |
+
+## Superpowers RPG Battle System
+
+- 作者：Sparklin Labs（Pixel-boy 繪製）
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://opengameart.org/content/superpowers-assets-characters
+- 風格與用法：側面視角、色塊粗線條風格的戰鬥角色：法師、戰士，以及蝙蝠、恐龍、龍、蜥蜴人、史萊姆、蛇六種怪物（各有兩種配色），另有九張大尺寸的角色與怪物立繪。適合回合制 RPG 的戰鬥畫面。
+
+### still
+
+每個角色一張站立圖，尺寸各不相同。mage 法師、warrior 戰士（面向右）；bat 蝙蝠、dino 小恐龍、dragon 龍、reptile 蜥蜴人戰士、slime 史萊姆、snake 蛇（面向左）。檔名結尾 alt 是同一隻的另一種配色。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/superpowers-rpg-battlers/still/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| bat.png | 121x89 |
+| bat_alt.png | 121x89 |
+| dino.png | 154x118 |
+| dino_alt.png | 154x118 |
+| dragon.png | 258x209 |
+| dragon_alt.png | 258x209 |
+| mage.png | 151x100 |
+| mage_alt.png | 151x100 |
+| reptile.png | 248x151 |
+| reptile_alt.png | 248x151 |
+| slime.png | 141x107 |
+| slime_alt.png | 141x107 |
+| snake.png | 147x94 |
+| snake_alt.png | 147x94 |
+| warrior.png | 240x104 |
+| warrior_alt.png | 240x104 |
+
+### portrait
+
+畫得比較大的單張圖：wizard 巫師、bowman 弓箭手、paladin 聖騎士、knight 騎士、boar 山豬、mimic_chest 寶箱怪、giant 巨人、octopus 章魚、yeti 雪怪。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/superpowers-rpg-battlers/portrait/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| boar.png | 148x113 |
+| bowman.png | 87x84 |
+| giant.png | 260x143 |
+| knight.png | 113x90 |
+| mimic_chest.png | 104x100 |
+| octopus.png | 126x122 |
+| paladin.png | 130x87 |
+| wizard.png | 72x91 |
+| yeti.png | 135x102 |
+
+### sheet
+
+多列的動畫合圖，每列是一個動作，每列格數不同。每格尺寸：mage 每格 151x100（5 欄 x 4 列）、warrior 每格 240x104（5 欄 x 4 列）、bat 每格 121x89（5 欄 x 4 列）、dino 每格 154x118（5 欄 x 4 列）、dragon 每格 258x209（5 欄 x 5 列）、reptile 每格 248x151（5 欄 x 3 列）、slime 每格 141x107（5 欄 x 5 列）、snake 每格 147x94（5 欄 x 4 列）。檔名結尾 alt 的配色不同、排列相同。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/superpowers-rpg-battlers/sheet/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| bat.png | 605x356 |
+| bat_alt.png | 605x356 |
+| dino.png | 770x472 |
+| dino_alt.png | 770x472 |
+| dragon.png | 1290x1045 |
+| dragon_alt.png | 1290x1045 |
+| mage.png | 755x400 |
+| mage_alt.png | 755x400 |
+| reptile.png | 1240x453 |
+| reptile_alt.png | 1240x453 |
+| slime.png | 705x535 |
+| slime_alt.png | 705x535 |
+| snake.png | 735x376 |
+| snake_alt.png | 735x376 |
+| warrior.png | 1200x416 |
+| warrior_alt.png | 1200x416 |

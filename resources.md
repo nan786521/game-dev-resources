@@ -22,22 +22,22 @@
 | 4cher FREE-TO-USE 立繪 | https://4cher.itch.io/set5-vnsprites | 動漫風立繪多套。 | CC BY 4.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 | Antifarea 16x18 RPG Sprites | https://opengameart.org/content/twelve-16x18-rpg-sprites-plus-base | 12 個 16x18 的復古 RPG 小人，四方向行走；同作者另有攻擊姿勢與施法的延伸包。 | CC-BY 3.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 | char-db-cn | https://sleepyzone.online/char-db-cn/ | 二次元角色設定參考庫：發型、服裝、姿勢分類，附標籤與姿勢線稿，適合當提示詞參考。 | 免費可商用可修改；禁止再散布圖片本體 | 不限 | 2026-12-23 | 否 | 人工 |
-| Character Sprites for Visual Novels（doublefree） | https://doublefree.itch.io/4-character-sprites-for-visual-novels | 4 個角色的立繪。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Character Sprites for Visual Novels（doublefree） | https://doublefree.itch.io/4-character-sprites-for-visual-novels | 4 個角色的立繪。 | 頁面未正式標示，作者僅在留言區表示 CC0；使用前請自行確認 | 不限 | 2026-12-23 | 否 | 人工 |
 | Compose Studio | https://kos5c23123.github.io/open-compose-studio/ | 把臉、衣服、姿勢組合成提示詞的網頁工具。 | 內建素材各自授權 | 不限 | 2026-12-23 | 否 | 人工 |
 | Dungeon Crawl 32x32 tiles | https://opengameart.org/content/dungeon-crawl-32x32-tiles | Dungeon Crawl Stone Soup 的 32x32 圖磚約 6000 張：怪物、地形、道具、法術圖示。本站只收錄怪物 1070 張。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
-| FREE 2D Sideview Halberd Warrior | https://engvee.itch.io/free-sideview | 單一側面視角戰士，含攻擊動畫。 | 免費，授權未標示 | 不限 | 2026-12-23 | 否 | 人工 |
+| FREE 2D Sideview Halberd Warrior | https://engvee.itch.io/free-sideview | 單一側面視角戰士，含攻擊動畫。 | 免費可商用，未說明能否再散布 | 不限 | 2026-12-23 | 否 | 人工 |
 | Free Battlers（raharlpixel） | https://raharlpixel.itch.io/free-batt | 3 隻 32x32 怪物，含待機、強化、攻擊動畫。 | 可商用、禁止轉售（非標準授權） | 不限 | 2026-12-23 | 否 | 人工 |
 | itch.io CC0 sprites 合集 | https://itch.io/c/2702955/cc0-sprites | 別人整理的 CC0 sprite 清單。 | 各項需自行確認 | 不限 | 2026-12-23 | 否 | 人工 |
 | Mesh Avatar Studio | https://shinshin86.github.io/mesh-avatar-studio/ | 把一張正面插圖做成會眨眼、對嘴、轉頭的 2D 虛擬角色。 | MIT | 網頁 | 2026-12-23 | 否 | 人工 |
-| Ninja Adventure Asset Pack | https://pixel-boy.itch.io/ninja-adventure-asset-pack | 16x16 的大型素材包：大量角色、敵人、Boss，另含地圖與介面。 | 未確認，下載前請看頁面 | 不限 | 2026-12-23 | 否 | 人工 |
+| Ninja Adventure Asset Pack | https://pixel-boy.itch.io/ninja-adventure-asset-pack | 整套 16x16 俯視角像素風素材：角色 91 個、怪物 66 隻、頭目、動物、道具與技能圖示、特效、介面、地圖磚塊，還有 41 首背景音樂與 147 個音效。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | OpenGameArt CC0 資料集 | https://huggingface.co/datasets/nyuuzyou/OpenGameArt-CC0 | 把 OpenGameArt 上 CC0 素材整理成的資料集，可篩出角色、服裝、配件類的 2D 圖。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Puny Characters | https://opengameart.org/content/puny-characters | 八方向像素小人（戰士、士兵、弓箭手、法師）含待機、行走、攻擊、受傷、死亡動畫，另有史萊姆。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Redshrike RPG Enemies | https://opengameart.org/content/16x16-16x24-32x32-rpg-enemies-updated | 16x16 到 32x32 的 RPG 敵人：史萊姆、哥布林、石魔、骷髏等。 | CC-BY 3.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 | Shisei | https://shisei.indaloop.app/en/ | 無臉人偶姿勢 280 個，各 5 個角度，另有深度圖與法線圖。成人比例。 | 圖 CC0、程式 Apache-2.0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Side-View Animated RPG Battlers | https://finalbossblues.itch.io/side-view-animated-rpg-battlers | 復古日式 RPG 風的側面戰鬥人物，含待機與兩種攻擊動畫。 | 付費素材 | 不限 | 2026-12-23 | 否 | 人工 |
-| Superpowers Asset Packs：Characters | https://opengameart.org/content/superpowers-assets-characters | 多種題材的角色素材，含忍者與 RPG 角色。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Superpowers Asset Packs：Characters | https://opengameart.org/content/superpowers-assets-characters | 多種題材的角色素材，含忍者與 RPG 角色。（其中的側視戰鬥角色與怪物本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Universal LPC 角色產生器 | https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator | 在網頁上選髮型、服裝、武器，輸出整張行走與攻擊 sprite sheet。角色為 64x64 三頭身。 | 每個零件授權不同，多數要署名（CC-BY-SA／GPL），工具會列出授權清單 | 不限 | 2026-12-23 | 否 | 人工 |
-| Visual Novel Sprites（breezy-the-cat） | https://breezy-the-cat.itch.io/visual-novel-sprites | 動漫風半身立繪。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Visual Novel Sprites（breezy-the-cat） | https://breezy-the-cat.itch.io/visual-novel-sprites | 動漫風半身立繪。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 
 ## 介面
 
@@ -49,7 +49,7 @@
 | Kenney Game Icons | https://opengameart.org/content/game-icons | 105 個單色扁平的介面功能符號：設定、暫停、音量、方向、獎盃、手把按鍵，黑白兩色。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | Kenney Pixel UI Pack | https://www.kenney.nl/assets/pixel-ui-pack | 750 個像素風介面元件（面板、按鈕、箭頭、游標）。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 是 | 人工 |
 | Kenney Playing Cards Pack | https://opengameart.org/content/playing-cards-pack | 像素風撲克牌 52 張加鬼牌與牌背（64x64 與 32x32），另有四色數字牌與骰子。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
-| Kenney UI Pack | https://www.kenney.nl/assets/ui-pack | 約 430 個一般風格的介面元件（按鈕、滑桿、勾選框）。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Kenney UI Pack | https://www.kenney.nl/assets/ui-pack | 約 430 個一般風格的介面元件（按鈕、滑桿、勾選框）。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney UI Pack - Adventure | https://opengameart.org/content/ui-pack-adventure | 冒險與策略風介面，木質與金屬兩種主題，含進度條與小地圖圖示。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney UI Pack: RPG Extension | https://opengameart.org/content/ui-pack-rpg-extension | 奇幻 RPG 風介面 87 張（面板、按鈕、血條、游標），非像素風。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Zpix（最像素） | https://github.com/SolidZORO/zpix-pixel-font | 12 像素的中文點陣字型，含繁體、簡體、日文。 | 個人與教育用途免費；商業產品需付費授權（單一產品 1000 美元） | 不限 | 2026-12-23 | 否 | 人工 |
@@ -62,9 +62,9 @@
 | Dungeon tileset（Buch） | https://opengameart.org/content/dungeon-tileset | 16x16 地城磚塊，排版不規則，使用前要重新整理。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | itch.io CC0 tilesets 合集 | https://itch.io/c/3621170/cc0-tilesets | 別人整理的 CC0 地圖磚塊清單，含野外與地城。 | 各項需自行確認 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney Roguelike/RPG Pack | https://opengameart.org/content/roguelikerpg-pack-1700-tiles | 16x16 俯視角磚塊 1700 多張，城鎮、野外、室內都有。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
-| Kenney RPG Urban Pack | https://kenney.nl/assets/rpg-urban-pack | 16x16 的現代都市磚塊。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Kenney RPG Urban Pack | https://kenney.nl/assets/rpg-urban-pack | 16x16 的現代都市磚塊。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney Tiny Dungeon | https://opengameart.org/content/tiny-dungeon | 132 張 16x16 可愛像素風地城素材：地形、家具、角色、怪物、武器、藥水。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
-| Kenney Tiny Town | https://kenney.nl/assets/tiny-town | 16x16 的城鎮與野外磚塊，約 130 張。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Kenney Tiny Town | https://kenney.nl/assets/tiny-town | 16x16 的城鎮與野外磚塊，約 130 張。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Town / Castle / Forest Tiles（surt） | https://opengameart.org/content/town-tiles | 復古 RPG 風的城鎮、城堡、森林磚塊，張數不多。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 
 ## 戰鬥背景與遠景
@@ -74,8 +74,8 @@
 | Hyptosis Simple Battles | https://opengameart.org/content/simple-battles | 正面視角的戰鬥場景，直式構圖。 | CC-BY 3.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 | Nidhoggn Backgrounds | https://opengameart.org/content/backgrounds-3 | 10 張手繪 RPG 戰鬥背景（森林、雪地、沙漠、洞穴、地城等）。（本站已收錄，可直接用網址載入，見素材對照表） | CC0（請從 OpenGameArt 原頁取得） | 不限 | 2026-12-23 | 否 | 人工 |
 | Parallax Forest Background（Slashdash） | https://slashdashgamesstudio.itch.io/forest-background | 多層捲動的森林遠景。 | CC BY 4.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
-| Pixel-boy Battlebacks Pack | https://tale.itch.io/pixel-boy-battlebacks-pack | 12 張戰鬥背景各有夜晚版，共 24 張，提供 3 種尺寸。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
-| Ragnapixel Parallax Backgrounds | https://ragnapixel.itch.io/parallax-backgrounds | 7 種場景（水晶洞、森林、雪山等）各 4 層，其中只有沙漠免費。 | 未標示 | 不限 | 2026-12-23 | 否 | 人工 |
+| Pixel-boy Battlebacks Pack | https://tale.itch.io/pixel-boy-battlebacks-pack | 12 張戰鬥背景各有夜晚版，共 24 張，提供 3 種尺寸。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Ragnapixel Parallax Backgrounds | https://ragnapixel.itch.io/parallax-backgrounds | 7 種場景（水晶洞、森林、雪山等）各 4 層，其中只有沙漠免費。 | CC BY 4.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 
 ## 音效
 

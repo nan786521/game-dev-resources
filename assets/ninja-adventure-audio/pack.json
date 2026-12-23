@@ -1,0 +1,28 @@
+{
+  "name": "Ninja Adventure：音效與音樂",
+  "title": "忍者冒險：背景音樂 41 首與遊戲音效",
+  "category": "audio",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "復古電子風（8 位元風格）的遊戲聲音：41 首可循環的背景音樂、15 段短樂句（過關、升級、失敗）、132 個音效（選單、金幣、打擊、爆炸、魔法、跳躍）。原始檔是 ogg 與 wav，這裡轉成 mp3。",
+  "student": "這包有背景音樂，是其他音效包沒有的。「背景音樂」41 首，檔名看得出氣氛：Village 村莊、Fight 戰鬥、Dungeon 地城、Sad 悲傷，一個場景選一首就好，檔案比較大。「短樂句」是過關、升級、失敗時播的幾秒鐘音樂。「音效」是復古電玩風的嗶嗶聲，有金幣、打擊、爆炸、魔法、跳躍。點播放鍵可以試聽。",
+  "hint": "mp3 格式。音效用 new Audio(網址).play() 播放。背景音樂請設 loop = true、音量調到 0.3 到 0.5，一次只播一首，換場景時先暫停上一首。所有聲音都要在使用者第一次點擊畫面之後才能開始播放。音樂每首約 0.5 到 1.5 MB，只載入當下要用的。",
+  "groups": [
+    {
+      "dir": "music",
+      "label": "背景音樂",
+      "about": "41 首背景音樂，檔名是「編號_曲名」。適合的場景：AdventureBegin、Adventure、Road 冒險；Village、CalmVillage、Peaceful、Sunny、GoodTime、Chill 村莊與輕鬆；Fight、Tension 戰鬥；TheCave、Dungeon、DarkCastle、Crypt、Ruins、DarkForest、Manor 地城與陰森場所；Temple、Mystical、Dream 神祕；SadTheme、Melancholia、Lament 悲傷；Aquatic、Boat 水域；Intro、Story 開場；EndTheme、CreditTheme 結尾；FinalArea、Ascension、Curse、Revelation 最終關卡。"
+    },
+    {
+      "dir": "jingles",
+      "label": "短樂句（過關、升級、失敗）",
+      "about": "幾秒鐘的短樂句：Success1 到 4 過關成功、LevelUp1 到 3 升級、Secret1 到 4 發現祕密、GameOver 到 GameOver4 遊戲結束。"
+    },
+    {
+      "dir": "sounds",
+      "label": "音效",
+      "about": "檔名開頭是類別：Menu 選單（Accept 確認、Cancel 取消、Move 移動游標）、Bonus 獎勵（Coin 金幣、Gold、Bonus）、Hit 打擊與受傷、Slash 揮砍與發射、Elemental 元素（Explosion 爆炸、Fire 火、Water 水、Bubble 泡泡）、Magic 魔法與治療、Jump 跳躍與彈跳、Alert 警示、Voice 角色短促的聲音、Creature 動物叫聲、Ambient 環境音（Rain 雨、River 河、Wave 海浪、Storm 暴風雨，這類比較長，可循環當背景）。"
+    }
+  ]
+}

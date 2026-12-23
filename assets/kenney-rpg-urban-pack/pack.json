@@ -1,0 +1,39 @@
+{
+  "name": "Kenney RPG Urban Pack",
+  "title": "現代都市（16x16 俯視角街道）",
+  "category": "map",
+  "author": "Kenney",
+  "source": "https://opengameart.org/content/rpg-urban-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "俯視角像素風現代都市，每格 16x16：柏油路與標線、人行道、廣場地磚、水池、紅色與橘色屋頂、門窗、紅綠燈與路燈、長椅、垃圾桶、樹木、公車與汽車、六個四方向的路人。",
+  "student": "做現代城市地圖用的，這是素材庫裡唯一的現代場景。「切好的物件」有草地、柏油路、人行道、樹、消防栓、垃圾桶、郵筒、長椅、三角錐。「路人」有六個人，每個人有上下左右四個方向的站立圖，另外還有走路的動作，可以當主角。適合做送貨、過馬路、城市探險這類遊戲。",
+  "hint": "每格 16x16。objects 與 people 資料夾是切好、有名字的單張，優先使用：grass、pavement、plaza_tile、water、asphalt 可無縫平鋪當地面；高的樹是 16x32。people 的檔名是「人物_方向」，方向有 down、left、up、right；people_walk 是同一批人走路的兩格（檔名結尾 walk1、walk2），走路時請輪流顯示「站立、walk1、站立、walk2」，每格約 0.15 秒。tiles 是全部 486 格的編號版，需要拼房屋、道路標線、車輛時才用，並請先顯示出來確認位置。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "objects",
+      "label": "切好的物件（最簡單）",
+      "about": "有名字的單張。地面（16x16，可平鋪）：grass 草地、pavement 灰色人行道、plaza_tile 米色廣場地磚、water 水、asphalt 柏油路。樹（16x32）：tree_green_tall 綠樹、tree_autumn_tall 橘色的樹、tree_small 是 16x16 的小樹。街道物件：hydrant 消防栓、barrel_red 紅色桶子、trash_can 垃圾桶、mailbox 藍色郵筒、traffic_cone 三角錐、bench 長椅、bench_wood 木長椅、barrier 紅白路障、crate 木箱、crate_apples 裝蘋果的木箱、parking_sign 地上的停車標誌、bike_sign 地上的腳踏車標誌。"
+    },
+    {
+      "dir": "people",
+      "label": "路人（四方向站立圖）",
+      "about": "六個 16x16 的路人，每人四張，檔名結尾是方向（down 面向下、left 左、up 上、right 右）：boy_green 綠衣男孩、girl_red 紅衣女孩、man_blue 藍髮男子、worker_helmet 戴安全帽的工人、man_bald 光頭男子、woman_dark 深色頭髮的女子。"
+    },
+    {
+      "dir": "people_walk",
+      "label": "路人走路的動作",
+      "about": "同樣六個人、四個方向，每個方向兩張走路的姿勢，檔名是「人物_方向_walk1」與「人物_方向_walk2」。和站立圖輪流顯示就是走路動畫。"
+    },
+    {
+      "dir": "tiles",
+      "label": "全部磚塊（編號，進階）",
+      "about": "合圖切出來的全部 486 格，編號由左到右、由上到下，每列 27 格、共 18 列。大致位置：左上是草地與水池的邊緣接法；中間上方是人行道與廣場地磚；右上是紅色與橘色的屋頂和牆面；最右邊四欄是路人（每人佔 3 列，其中第 2、3 列是走路的姿勢）；左邊中段是路燈、紅綠燈、路障、長椅、攤位；中間是門、窗戶、樹；左下是柏油路與標線；右下是公車與汽車（多格拼成）。"
+    },
+    {
+      "dir": "sheet",
+      "label": "完整合圖",
+      "about": "432x288 的完整合圖，27 欄 x 18 列，每格 16x16、沒有間距。",
+      "pick": false
+    }
+  ]
+}

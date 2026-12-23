@@ -1,0 +1,1168 @@
+{
+  "name": "Ninja Adventure：怪物、動物、頭目",
+  "title": "忍者冒險：怪物、動物、頭目",
+  "category": "monster",
+  "author": "Pixel-boy 與 AAA",
+  "source": "https://pixel-boy.itch.io/ninja-adventure-asset-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "66 隻俯視角像素風怪物（史萊姆、蛇、蝙蝠、章魚、骷髏、龍、熊貓等）、59 隻動物（貓、狗、雞、牛、馬等）、18 隻有待機與攻擊動畫的大型頭目，風格可愛。",
+  "student": "可愛風的敵人和動物。「怪物站立圖」一張一隻，直接當敵人最簡單。「頭目」體型比較大，有現成的待機、走路、受擊動畫，下面看到的就是實際播放的樣子，很適合當關卡最後的大魔王。「動物」可以當村莊裡的裝飾或寵物。「忍者冒險」開頭的七個素材包是同一套畫風（16x16 俯視角像素風），可以放心混用。",
+  "hint": "怪物站立圖是 16x16 的單張。怪物動畫合圖是 64x64，4 欄 x 4 列，每格 16x16，不可整張顯示：四欄依序是面向下、上、左、右，四列是走路的四格。動物動畫合圖是橫排兩格。頭目動畫是單列橫排的合圖，每格尺寸與格數見各檔說明，建議每秒 8 格。這是像素圖，放大時請用整數倍（建議 3 到 4 倍），並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
+  "groups": [
+    {
+      "dir": "monster_still",
+      "label": "怪物站立圖（最簡單）",
+      "about": "每隻怪物一張 16x16 的正面圖。檔名就是怪物名，結尾有數字或顏色的是同一種怪的不同配色：Slime 史萊姆、Snake 蛇、Bat 蝙蝠、Octopus 章魚、Skull 骷髏頭、Spider 蜘蛛、Mushroom 蘑菇、Dragon 龍、Cyclope 獨眼怪、Eye 眼球、Flam 火焰、Spirit 鬼火、Lizard 蜥蜴、Reptile 爬蟲、Mole 鼴鼠、Mouse 老鼠、Owl 貓頭鷹、Bear 熊、Panda 熊貓、Racoon 浣熊、Kappa 河童、Lantern 燈籠怪、Bamboo 竹子怪、Larva 幼蟲、Mollusc 軟體怪、Butterfly 蝴蝶、Fish 魚、Axolot 六角恐龍、TRex 暴龍、Beast 野獸、Heart 愛心怪。"
+    },
+    {
+      "dir": "monster_sheet",
+      "label": "怪物動畫合圖（進階）",
+      "about": "每隻怪物一張 64x64 的四方向走路動畫，4 欄 x 4 列，每格 16x16。檔名與站立圖相同。",
+      "crop": [
+        16,
+        16
+      ]
+    },
+    {
+      "dir": "boss_still",
+      "label": "頭目靜態圖",
+      "about": "每隻頭目一張靜態圖，尺寸各不相同（約 40 到 96 像素）。DemonCyclop 惡魔獨眼怪、GiantBamboo 巨大竹子怪、GiantBlueSamurai 與 GiantRedSamurai 巨大武士、GiantFlam 巨大火焰、GiantFrog 巨蛙、GiantRacoon 巨大浣熊、GiantSlime 巨大史萊姆、GiantSpirit 巨大鬼火、Squid 大烏賊、Tengu 天狗。"
+    },
+    {
+      "dir": "boss_anim",
+      "label": "頭目動畫",
+      "about": "頭目的各種動作，檔名是「頭目名_動作」：Idle 待機、Walk 走路、Hit 受擊、Attack 攻擊、Charge 蓄力、Jump 跳躍、Shoot 射擊、Trans 變身。每張是單列橫排的動畫合圖。",
+      "anim": {
+        "DemonCyclop_Hit.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "DemonCyclop_Idle.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "DemonCyclop_Walk.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "走路"
+        },
+        "DemonCyclop2_Hit.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "DemonCyclop2_Idle.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "DemonCyclop2_Walk.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "走路"
+        },
+        "GiantBamboo_Attack.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantBamboo_Charge.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantBamboo_Hit.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantBamboo_Idle.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantBamboo_Walk.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 12,
+          "count": 12,
+          "loop": true,
+          "desc": "走路"
+        },
+        "GiantBamboo2_Attack.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantBamboo2_Charge.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantBamboo2_Hit.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantBamboo2_Idle.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantBamboo2_Walk.png": {
+          "fw": 62,
+          "fh": 62,
+          "cols": 12,
+          "count": 12,
+          "loop": true,
+          "desc": "走路"
+        },
+        "GiantBlueSamurai_AttackLeft.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "向左攻擊"
+        },
+        "GiantBlueSamurai_AttackRight.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "向右攻擊"
+        },
+        "GiantBlueSamurai_ChargeLeft.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "向左蓄力"
+        },
+        "GiantBlueSamurai_ChargeRight.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "向右蓄力"
+        },
+        "GiantBlueSamurai_Hit.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantBlueSamurai_Idle.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantBlueSamurai_Walk.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "走路"
+        },
+        "GiantFlam_Hit.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantFlam_Idle.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantFrog_Attack.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantFrog_Charge.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 7,
+          "count": 7,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantFrog_Hit.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantFrog_Idle.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantFrog_Jump.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantFrog2_Attack.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantFrog2_Charge.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 7,
+          "count": 7,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantFrog2_Hit.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantFrog2_Idle.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantFrog2_Jump.png": {
+          "fw": 40,
+          "fh": 40,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantRacoon_Attack.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantRacoon_Charge.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 2,
+          "count": 2,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantRacoon_Idle.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantRacoon_Jump.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantRacoonGold_Attack.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "GiantRacoonGold_Charge.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 2,
+          "count": 2,
+          "loop": false,
+          "desc": "蓄力"
+        },
+        "GiantRacoonGold_Idle.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantRacoonGold_Jump.png": {
+          "fw": 60,
+          "fh": 60,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantRedSamurai_AttackLeft.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "向左攻擊"
+        },
+        "GiantRedSamurai_AttackRight.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "向右攻擊"
+        },
+        "GiantRedSamurai_ChargeLeft.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "向左蓄力"
+        },
+        "GiantRedSamurai_ChargeRight.png": {
+          "fw": 96,
+          "fh": 96,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "向右蓄力"
+        },
+        "GiantRedSamurai_Hit.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantRedSamurai_Idle.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantRedSamurai_Walk.png": {
+          "fw": 96,
+          "fh": 48,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "走路"
+        },
+        "GiantSlime_Hit.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantSlime_Idle.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantSlime_Jump.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 13,
+          "count": 13,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantSlime2_Hit.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantSlime2_Idle.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "GiantSlime2_Jump.png": {
+          "fw": 62,
+          "fh": 52,
+          "cols": 13,
+          "count": 13,
+          "loop": false,
+          "desc": "跳躍"
+        },
+        "GiantSpirit_Hit.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 3,
+          "count": 3,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "GiantSpirit_Idle.png": {
+          "fw": 50,
+          "fh": 50,
+          "cols": 5,
+          "count": 5,
+          "loop": true,
+          "desc": "待機"
+        },
+        "SquidGreen_Attack.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "SquidGreen_AttackLoop.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "持續攻擊"
+        },
+        "SquidGreen_Hit.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "SquidGreen_Idle.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "待機"
+        },
+        "SquidGreen_Shoot.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "射擊"
+        },
+        "SquidGreen_Walk.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "走路"
+        },
+        "SquidRed_Attack.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 6,
+          "count": 6,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "SquidRed_AttackLoop.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "持續攻擊"
+        },
+        "SquidRed_Hit.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "SquidRed_Idle.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "待機"
+        },
+        "SquidRed_Shoot.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 5,
+          "count": 5,
+          "loop": false,
+          "desc": "射擊"
+        },
+        "SquidRed_Walk.png": {
+          "fw": 76,
+          "fh": 79,
+          "cols": 4,
+          "count": 4,
+          "loop": true,
+          "desc": "走路"
+        },
+        "TenguBlue_Attack.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 15,
+          "count": 15,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "TenguBlue_Hit.png": {
+          "fw": 68,
+          "fh": 68,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "TenguBlue_Idle.png": {
+          "fw": 68,
+          "fh": 68,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "TenguBlue_Trans.png": {
+          "fw": 68,
+          "fh": 68,
+          "cols": 11,
+          "count": 11,
+          "loop": false,
+          "desc": "變身"
+        },
+        "TenguBlue_Walk.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 10,
+          "count": 10,
+          "loop": true,
+          "desc": "走路"
+        },
+        "TenguRed_Attack.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 15,
+          "count": 15,
+          "loop": false,
+          "desc": "攻擊"
+        },
+        "TenguRed_Hit.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 8,
+          "count": 8,
+          "loop": false,
+          "desc": "受擊"
+        },
+        "TenguRed_Idle.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 6,
+          "count": 6,
+          "loop": true,
+          "desc": "待機"
+        },
+        "TenguRed_Trans.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 11,
+          "count": 11,
+          "loop": false,
+          "desc": "變身"
+        },
+        "TenguRed_Walk.png": {
+          "fw": 82,
+          "fh": 82,
+          "cols": 10,
+          "count": 10,
+          "loop": true,
+          "desc": "走路"
+        }
+      }
+    },
+    {
+      "dir": "animal_still",
+      "label": "動物靜態圖",
+      "about": "每隻動物一張靜態圖，約 16x16。Cat 貓、Dog 狗、Chicken 雞、Cow 牛、Horse 馬、Donkey 驢、Pig 豬、Frog 青蛙、Fish 魚、Hamster 倉鼠、Parrot 鸚鵡、Monkey 猴子、Lion 獅子、Hyena 鬣狗、WildBoar 山豬、Racoon 浣熊，結尾的顏色是不同配色。"
+    },
+    {
+      "dir": "animal_sheet",
+      "label": "動物動畫合圖",
+      "about": "每隻動物一張橫排兩格的走動動畫，檔名與靜態圖相同。",
+      "anim": {
+        "Cat.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatBlackYellow.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatCyclop.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatOrange.png": {
+          "fw": 22,
+          "fh": 17,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatWhite.png": {
+          "fw": 17,
+          "fh": 15,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CatWhiteGray.png": {
+          "fw": 17,
+          "fh": 15,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ChickenBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ChickenBrown.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ChickenCute.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ChickenWhite.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CowWhite.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "CowWhiteSide.png": {
+          "fw": 24,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Dog.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Dog2.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogBlack.png": {
+          "fw": 18,
+          "fh": 17,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogBlackWhite.png": {
+          "fw": 18,
+          "fh": 17,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogOrange.png": {
+          "fw": 18,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogOrangeBrown.png": {
+          "fw": 18,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogYellow.png": {
+          "fw": 21,
+          "fh": 17,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DogYellowBlack.png": {
+          "fw": 21,
+          "fh": 17,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "DonkeyGrey.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "FishRed.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "FishWhite.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "FishYellow.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Frog.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Hamster.png": {
+          "fw": 15,
+          "fh": 15,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HamsterBrown.png": {
+          "fw": 15,
+          "fh": 13,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HamsterDark.png": {
+          "fw": 15,
+          "fh": 14,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HamsterGray.png": {
+          "fw": 15,
+          "fh": 15,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HorseBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HorseBlackSide.png": {
+          "fw": 23,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HorseBrown.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HorseBrownSide.png": {
+          "fw": 23,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Hyena.png": {
+          "fw": 14,
+          "fh": 13,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "HyenaBrown.png": {
+          "fw": 14,
+          "fh": 13,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionOrange.png": {
+          "fw": 16,
+          "fh": 23,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionOrangeSide.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionRed.png": {
+          "fw": 16,
+          "fh": 23,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionRedSide.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionWhite.png": {
+          "fw": 16,
+          "fh": 23,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionWhiteSide.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionYellow.png": {
+          "fw": 16,
+          "fh": 23,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionYellowSide.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionCub.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionCub2.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionessLioness2Side.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "LionessLionessSide.png": {
+          "fw": 30,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "MonkeyBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "MonkeyBrown.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "MonkeyGrey.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ParrotBlue.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "ParrotRed.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "PigBlack.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "PigPink.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "PigRed.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "Racoon.png": {
+          "fw": 16,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "WildBoar.png": {
+          "fw": 17,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        },
+        "WildBoarGray.png": {
+          "fw": 17,
+          "fh": 16,
+          "cols": 2,
+          "count": 2,
+          "loop": true,
+          "desc": "兩格的走動動畫"
+        }
+      }
+    },
+    {
+      "dir": "faceset",
+      "label": "頭像",
+      "about": "怪物與頭目的 38x38 頭像，檔名與站立圖相同。"
+    }
+  ]
+}

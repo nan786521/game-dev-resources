@@ -13,12 +13,12 @@
 
 | 分類 | 對照表網址 | 檔案數 | 收錄的素材包 |
 |---|---|---|---|
-| 介面 | https://nan786521.github.io/game-dev-resources/assets-ui.md | 250 | Kenney Pixel UI Pack、Kenney UI Pack - Adventure、Kenney UI Pack: RPG Extension |
-| 圖示 | https://nan786521.github.io/game-dev-resources/assets-icon.md | 706 | 496 Pixel Art Icons for Medieval/Fantasy RPG、Kenney Game Icons |
-| 角色人物 | https://nan786521.github.io/game-dev-resources/assets-character.md | 15 | Puny Characters |
-| 怪物與地城 | https://nan786521.github.io/game-dev-resources/assets-monster.md | 1203 | Dungeon Crawl Stone Soup 怪物圖、Kenney Tiny Dungeon |
-| 場景地圖 | https://nan786521.github.io/game-dev-resources/assets-map.md | 21 | Kenney Roguelike/RPG Pack |
-| 戰鬥背景與遠景 | https://nan786521.github.io/game-dev-resources/assets-battle-bg.md | 10 | Nidhoggn Backgrounds（RPG 戰鬥背景） |
-| 特效 | https://nan786521.github.io/game-dev-resources/assets-vfx.md | 100 | Free Pixel Effects Pack、Kenney Particle Pack |
+| 介面 | https://nan786521.github.io/game-dev-resources/assets-ui.md | 902 | Kenney Pixel UI Pack、Kenney UI Pack、Kenney UI Pack - Adventure、Kenney UI Pack: RPG Extension、Ninja Adventure：介面 |
+| 圖示 | https://nan786521.github.io/game-dev-resources/assets-icon.md | 1219 | 496 Pixel Art Icons for Medieval/Fantasy RPG、Kenney Game Icons、Ninja Adventure：道具與技能圖示 |
+| 角色人物 | https://nan786521.github.io/game-dev-resources/assets-character.md | 337 | Visual Novel Sprites、Ninja Adventure：角色、Puny Characters |
+| 怪物與地城 | https://nan786521.github.io/game-dev-resources/assets-monster.md | 1676 | Dungeon Crawl Stone Soup 怪物圖、Kenney Tiny Dungeon、Ninja Adventure：怪物、動物、頭目、Superpowers RPG Battle System |
+| 場景地圖 | https://nan786521.github.io/game-dev-resources/assets-map.md | 820 | Kenney Roguelike/RPG Pack、Kenney RPG Urban Pack、Kenney Tiny Town、Ninja Adventure：地圖 |
+| 戰鬥背景與遠景 | https://nan786521.github.io/game-dev-resources/assets-battle-bg.md | 34 | Nidhoggn Backgrounds（RPG 戰鬥背景）、Pixel-boy Battlebacks |
+| 特效 | https://nan786521.github.io/game-dev-resources/assets-vfx.md | 153 | Free Pixel Effects Pack、Kenney Particle Pack、Ninja Adventure：特效 |
 | 撲克牌與桌遊 | https://nan786521.github.io/game-dev-resources/assets-card.md | 447 | Kenney Board Game Icons、Kenney Playing Cards Pack |
-| 音效 | https://nan786521.github.io/game-dev-resources/assets-audio.md | 151 | Kenney Interface Sounds、Kenney RPG Sounds |
+| 音效 | https://nan786521.github.io/game-dev-resources/assets-audio.md | 339 | Kenney Interface Sounds、Kenney RPG Sounds、Ninja Adventure：音效與音樂 |

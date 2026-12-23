@@ -1,0 +1,43 @@
+{
+  "name": "Kenney UI Pack",
+  "title": "彩色扁平按鈕與介面（五種顏色）",
+  "category": "ui",
+  "author": "Kenney",
+  "source": "https://opengameart.org/content/ui-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "乾淨的扁平風格介面元件，藍、綠、灰、紅、黃五種顏色各 82 個：長方形／方形／圓形按鈕（純色、反光、漸層、外框、立體）、箭頭、勾選框、滑桿、星星。不是像素風，適合休閒遊戲、益智遊戲、問答遊戲。",
+  "student": "最百搭的一套按鈕。有藍、綠、灰、紅、黃五種顏色，每種顏色的東西都一樣，挑喜歡的顏色就好。裡面有長方形按鈕（放文字用）、方形和圓形按鈕（放圖示用）、箭頭、打勾的框框、星星。不是像素風，配什麼遊戲都不太會出錯；如果你的角色是像素風，選「像素風介面」那幾包會更搭。",
+  "hint": "按鈕圖上面沒有字，文字請用 HTML 疊在按鈕上（把圖設成 button 的 background-image，background-size: 100% 100%）。長方形按鈕是 192x64，方形與圓形是 64x64。檔名有 depth 的按鈕底部有立體厚度，按下時可以換成同名但沒有 depth 的版本並往下移 4px。這包不是像素圖，不需要設 pixelated。",
+  "groups": [
+    {
+      "dir": "blue",
+      "label": "藍色",
+      "about": "藍色的元件。檔名開頭：button_rectangle 長方形按鈕（192x64）、button_square 方形按鈕（64x64）、button_round 圓形按鈕（64x64）；button 後面有 depth 的是有立體厚度的版本，結尾 flat 是純色、gloss 是有反光、gradient 是漸層、border 是有邊框、line 是只有外框。arrow_basic 與 arrow_decorative 是箭頭（結尾 n、e、s、w 是上、右、下、左）。check_ 是勾選框與單選鈕。slide_ 是滑桿的軌道與把手。icon_ 是打勾、打叉、圓形、方形的小圖示。star 是星星（star_outline 是空心）。"
+    },
+    {
+      "dir": "green",
+      "label": "綠色",
+      "about": "綠色的元件。檔名開頭：button_rectangle 長方形按鈕（192x64）、button_square 方形按鈕（64x64）、button_round 圓形按鈕（64x64）；button 後面有 depth 的是有立體厚度的版本，結尾 flat 是純色、gloss 是有反光、gradient 是漸層、border 是有邊框、line 是只有外框。arrow_basic 與 arrow_decorative 是箭頭（結尾 n、e、s、w 是上、右、下、左）。check_ 是勾選框與單選鈕。slide_ 是滑桿的軌道與把手。icon_ 是打勾、打叉、圓形、方形的小圖示。star 是星星（star_outline 是空心）。"
+    },
+    {
+      "dir": "red",
+      "label": "紅色",
+      "about": "紅色的元件。檔名開頭：button_rectangle 長方形按鈕（192x64）、button_square 方形按鈕（64x64）、button_round 圓形按鈕（64x64）；button 後面有 depth 的是有立體厚度的版本，結尾 flat 是純色、gloss 是有反光、gradient 是漸層、border 是有邊框、line 是只有外框。arrow_basic 與 arrow_decorative 是箭頭（結尾 n、e、s、w 是上、右、下、左）。check_ 是勾選框與單選鈕。slide_ 是滑桿的軌道與把手。icon_ 是打勾、打叉、圓形、方形的小圖示。star 是星星（star_outline 是空心）。"
+    },
+    {
+      "dir": "yellow",
+      "label": "黃色",
+      "about": "黃色的元件。檔名開頭：button_rectangle 長方形按鈕（192x64）、button_square 方形按鈕（64x64）、button_round 圓形按鈕（64x64）；button 後面有 depth 的是有立體厚度的版本，結尾 flat 是純色、gloss 是有反光、gradient 是漸層、border 是有邊框、line 是只有外框。arrow_basic 與 arrow_decorative 是箭頭（結尾 n、e、s、w 是上、右、下、左）。check_ 是勾選框與單選鈕。slide_ 是滑桿的軌道與把手。icon_ 是打勾、打叉、圓形、方形的小圖示。star 是星星（star_outline 是空心）。"
+    },
+    {
+      "dir": "grey",
+      "label": "灰色",
+      "about": "灰色的元件。檔名開頭：button_rectangle 長方形按鈕（192x64）、button_square 方形按鈕（64x64）、button_round 圓形按鈕（64x64）；button 後面有 depth 的是有立體厚度的版本，結尾 flat 是純色、gloss 是有反光、gradient 是漸層、border 是有邊框、line 是只有外框。arrow_basic 與 arrow_decorative 是箭頭（結尾 n、e、s、w 是上、右、下、左）。check_ 是勾選框與單選鈕。slide_ 是滑桿的軌道與把手。icon_ 是打勾、打叉、圓形、方形的小圖示。star 是星星（star_outline 是空心）。"
+    },
+    {
+      "dir": "extra",
+      "label": "其他（輸入框、分隔線、播放鍵）",
+      "about": "不分顏色的零件：input_ 開頭是白色的輸入框底圖，divider 是分隔線，icon_play 播放、icon_repeat 重來、icon_arrow_up 與 icon_arrow_down 上下箭頭（結尾 dark 深色、light 淺色、outline 外框），button_ 開頭是只有外框的透明按鈕。"
+    }
+  ]
+}

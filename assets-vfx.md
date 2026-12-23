@@ -61,3 +61,90 @@
 共 80 個檔案，尺寸全部是 512x512。檔名：
 
 circle_01.png、circle_02.png、circle_03.png、circle_04.png、circle_05.png、dirt_01.png、dirt_02.png、dirt_03.png、fire_01.png、fire_02.png、flame_01.png、flame_02.png、flame_03.png、flame_04.png、flame_05.png、flame_06.png、flare_01.png、light_01.png、light_02.png、light_03.png、magic_01.png、magic_02.png、magic_03.png、magic_04.png、magic_05.png、muzzle_01.png、muzzle_02.png、muzzle_03.png、muzzle_04.png、muzzle_05.png、scorch_01.png、scorch_02.png、scorch_03.png、scratch_01.png、slash_01.png、slash_02.png、slash_03.png、slash_04.png、smoke_01.png、smoke_02.png、smoke_03.png、smoke_04.png、smoke_05.png、smoke_06.png、smoke_07.png、smoke_08.png、smoke_09.png、smoke_10.png、spark_01.png、spark_02.png、spark_03.png、spark_04.png、spark_05.png、spark_06.png、spark_07.png、star_01.png、star_02.png、star_03.png、star_04.png、star_05.png、star_06.png、star_07.png、star_08.png、star_09.png、symbol_01.png、symbol_02.png、trace_01.png、trace_02.png、trace_03.png、trace_04.png、trace_05.png、trace_06.png、trace_07.png、twirl_01.png、twirl_02.png、twirl_03.png、window_01.png、window_02.png、window_03.png、window_04.png
+
+## Ninja Adventure：特效
+
+- 作者：Pixel-boy 與 AAA
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://pixel-boy.itch.io/ninja-adventure-asset-pack
+- 風格與用法：48 組小型像素風特效動畫（斬擊、爪擊、爆炸、火、冰、雷、水、岩石、魔法陣、護盾、煙霧、飛行道具），每格約 16 到 60 像素，透明底。
+
+### fx
+
+檔名開頭是類別：Attack 近戰攻擊（Slash 斬、Claw 爪、Cut 切）、Elemental 元素（Explosion 爆炸、Flam 火、Ice 冰、Thunder 雷、Water 水、WaterPillar 水柱、Rock 岩石、RockSpike 地刺、Plant 藤蔓）、Magic 魔法（Circle 魔法圈、Shield 護盾、Aura 氣場、Spark 閃光、Spirit 靈魂）、Slash 大型刀光、Smoke 煙霧、Projectile 飛行道具（Fireball 火球、EnergyBall 能量球、Shuriken 手裏劍、CanonBall 砲彈、Rock 石頭、IceSpike 冰刺、PlantSpike 藤刺）。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-fx/fx/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Attack_CircularSlash.png | 128x32 |
+| Attack_Claw.png | 128x32 |
+| Attack_ClawDouble.png | 128x32 |
+| Attack_Cut.png | 128x32 |
+| Attack_CutDouble.png | 160x32 |
+| Attack_CutX.png | 128x32 |
+| Attack_SlashCurved.png | 128x32 |
+| Attack_SlashDoubleCurved.png | 128x32 |
+| Elemental_Explosion.png | 360x40 |
+| Elemental_Flam.png | 200x30 |
+| Elemental_Ice.png | 320x32 |
+| Elemental_IceB.png | 288x32 |
+| Elemental_IceFlake.png | 288x32 |
+| Elemental_Plant.png | 240x28 |
+| Elemental_PlantB.png | 210x26 |
+| Elemental_Rock.png | 420x30 |
+| Elemental_RockB.png | 420x30 |
+| Elemental_RockSpike.png | 540x48 |
+| Elemental_Thunder.png | 160x28 |
+| Elemental_Water.png | 440x33 |
+| Elemental_WaterPillar.png | 270x41 |
+| Magic_Aura.png | 125x24 |
+| Magic_CircleOrange.png | 128x32 |
+| Magic_CircleSpark.png | 192x32 |
+| Magic_CircleSpark2.png | 160x32 |
+| Magic_CircleWhite.png | 128x32 |
+| Magic_ShieldBlue.png | 144x26 |
+| Magic_ShieldYellow.png | 144x26 |
+| Magic_Spark.png | 270x35 |
+| Magic_Spirit.png | 160x32 |
+| Magic_SpiritBlue.png | 160x32 |
+| Magic_SpiritDouble.png | 160x32 |
+| Projectile_BigEnergyBall.png | 96x24 |
+| Projectile_BigShuriken.png | 46x23 |
+| Projectile_CanonBall.png | 80x16 |
+| Projectile_EnergyBall.png | 64x16 |
+| Projectile_Fireball.png | 64x16 |
+| Projectile_IceSpike.png | 144x10 |
+| Projectile_KunaiThrow.png | 650x59 |
+| Projectile_PlantSpike.png | 96x20 |
+| Projectile_Rock.png | 64x16 |
+| Projectile_Shuriken.png | 32x16 |
+| Projectile_ShurikenMagic.png | 32x16 |
+| Projectile_ShurikenThrow.png | 690x54 |
+| Slash_Arc.png | 228x34 |
+| Slash_Slash02.png | 396x50 |
+| Smoke_Smoke.png | 192x32 |
+| Smoke_SmokeCircular.png | 240x14 |
+
+### projectile_static
+
+不會動的飛行道具：Arrow 箭、Kunai 苦無、BigKunai 大苦無。圖是朝右的，要往其他方向飛請用程式旋轉。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-fx/projectile_static/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Arrow.png | 13x5 |
+| BigKunai.png | 35x9 |
+| Kunai.png | 14x5 |
+
+### environment
+
+Fog 是 320x180 的霧氣，Raylight 是 216x102 的斜射光束，都是半透明的大圖，疊在畫面最上層用。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/ninja-adventure-fx/environment/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| Fog.png | 320x180 |
+| Raylight.png | 216x102 |
