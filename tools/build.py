@@ -1,10 +1,12 @@
 """由 data/resources.json 產生 index.html 與 resources.md。只用標準函式庫。"""
 import html
 import json
+import struct
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "nan786521/game-dev-resources"
+SITE = "https://nan786521.github.io/game-dev-resources"
 
 # 分類代碼 → 顯示名稱（順序即頁面順序）
 CATEGORIES = {
@@ -97,6 +99,7 @@ section {{ overflow-x: auto; }}
 <a href="https://github.com/{REPO}/issues/new?template=add-resource.yml">新增資源</a>
 <a href="https://github.com/{REPO}/actions/workflows/check-links.yml">檢查全部連結</a>
 <a href="resources.md">純文字版</a>
+<a href="assets.md">可直接載入的素材對照表</a>
 </p>
 {"".join(parts)}
 </body>
@@ -104,11 +107,50 @@ section {{ overflow-x: auto; }}
 """
 
 
+def png_size(path):
+    """讀 PNG 檔頭取得寬高。"""
+    with open(path, "rb") as f:
+        head = f.read(24)
+    return struct.unpack(">II", head[16:24]) if head[:8] == b"\x89PNG\r\n\x1a\n" else (0, 0)
+
+
+def build_assets_md():
+    """掃 assets/*/pack.json，產生可直接用網址載入的素材對照表。"""
+    out = [
+        "# 可直接載入的素材對照表", "",
+        "這份清單裡的每個檔案都放在公開網址，可以在網頁遊戲中直接用網址載入，不需要另外下載。",
+        "全部是允許再散布的授權（各包授權寫在該段開頭）。網址規則：",
+        f"`{SITE}/assets/<素材包>/<路徑>`", "",
+        "使用方式：依每一組的說明挑檔案，把「網址」欄的完整網址當成圖片來源。跨網域載入已允許。", "",
+    ]
+    total = 0
+    for meta_path in sorted((ROOT / "assets").glob("*/pack.json")):
+        pack = json.loads(meta_path.read_text(encoding="utf-8"))
+        base = meta_path.parent
+        out += [f"## {pack['name']}", "", f"- 作者：{pack['author']}", f"- 授權：{pack['license']}",
+                f"- 原始出處：{pack['source']}", f"- 風格與用法：{pack['style']}", ""]
+        for g in pack["groups"]:
+            folder = base / g["dir"] if g["dir"] else base
+            files = sorted(p for p in folder.glob("*.png"))
+            if not files:
+                continue
+            out += [f"### {g['dir'] or '（根目錄）'}", "", g["about"], "", "| 檔名 | 尺寸 | 網址 |", "|---|---|---|"]
+            for p in files:
+                w, h = png_size(p)
+                rel = p.relative_to(ROOT).as_posix()
+                out.append(f"| {p.name} | {w}x{h} | {SITE}/{rel} |")
+                total += 1
+            out.append("")
+    return "\n".join(out), total
+
+
 def main():
     items = load()
     (ROOT / "resources.md").write_text(build_md(items), encoding="utf-8", newline="\n")
     (ROOT / "index.html").write_text(build_html(items), encoding="utf-8", newline="\n")
-    print(f"已產生 index.html 與 resources.md，共 {len(items)} 筆")
+    assets_md, n = build_assets_md()
+    (ROOT / "assets.md").write_text(assets_md, encoding="utf-8", newline="\n")
+    print(f"已產生 index.html 與 resources.md，共 {len(items)} 筆；assets.md 共 {n} 個檔案")
 
 
 if __name__ == "__main__":
