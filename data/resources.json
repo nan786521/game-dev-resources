@@ -1,0 +1,101 @@
+[
+  {
+    "name": "00GameDevs VFX Library",
+    "url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
+    "category": "vfx",
+    "summary": "100 個 Three.js 的 3D 特效（火球、光束、爆炸、護盾、龍捲風、地面霧），全部用程式和 shader 產生，不需要貼圖或模型檔。",
+    "license": "MIT",
+    "engine": "Three.js（3D）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "pixelfx",
+    "url": "https://patch-gg.github.io/pixelfx/",
+    "category": "vfx",
+    "summary": "244 個像素特效程式（火、爆炸、冰、閃電、命中、投射物、介面、轉場等 21 類），可輸出透明 PNG sprite sheet 或 GIF，可換色。",
+    "license": "MIT",
+    "engine": "不限（輸出圖片，2D 引擎皆可用）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "three.quarks",
+    "url": "https://www.npmjs.com/package/three.quarks",
+    "category": "vfx",
+    "summary": "Three.js 的粒子特效系統，有視覺化編輯器，可轉換 Unity 粒子。",
+    "license": "MIT",
+    "engine": "Three.js（3D）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Pixel UI Pack",
+    "url": "https://www.kenney.nl/assets/pixel-ui-pack",
+    "category": "ui",
+    "summary": "750 個像素風介面元件，含面板、按鈕等。",
+    "license": "CC0",
+    "engine": "不限",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney UI Pack",
+    "url": "https://www.kenney.nl/assets/ui-pack",
+    "category": "ui",
+    "summary": "約 430 個一般風格的介面元件。",
+    "license": "CC0",
+    "engine": "不限",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Universal LPC Spritesheet Character Generator",
+    "url": "https://github.com/LiberatedPixelCup/Universal-LPC-Spritesheet-Character-Generator",
+    "category": "character",
+    "summary": "網頁上選髮型、服裝、武器，輸出整張行走與攻擊動作的 sprite sheet。角色為 64x64。",
+    "license": "每個零件不同，多數需署名（CC-BY-SA／GPL），工具會附授權清單",
+    "engine": "不限",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Tiny Town",
+    "url": "https://kenney.nl/assets/tiny-town",
+    "category": "map",
+    "summary": "16x16 的城鎮與野外地圖磚塊，共 130 張。",
+    "license": "CC0",
+    "engine": "不限",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Pixel-boy Battlebacks Pack",
+    "url": "https://tale.itch.io/pixel-boy-battlebacks-pack",
+    "category": "battle-bg",
+    "summary": "12 張戰鬥背景，各有夜晚版，共 24 張，提供 3 種尺寸。",
+    "license": "CC0",
+    "engine": "不限",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Tiled",
+    "url": "https://www.mapeditor.org/",
+    "category": "tool",
+    "summary": "通用的磚塊地圖編輯器，匯出 JSON 後 Phaser 內建可讀取。",
+    "license": "開源免費",
+    "engine": "不限（Phaser、Godot、Unity 等皆有匯入方式）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  }
+]

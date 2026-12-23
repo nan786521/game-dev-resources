@@ -1,0 +1,37 @@
+name: 新增資源
+description: 貼上網址，自動整理後加進清單
+title: "[新增資源] "
+labels: ["add-resource"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: 網址
+      description: 資源的網頁網址（http 或 https 開頭）
+      placeholder: https://example.com/asset-pack
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分類
+      description: 不確定就選「自動判斷」
+      options:
+        - 自動判斷
+        - 特效
+        - 角色人物
+        - 介面
+        - 場景地圖
+        - 戰鬥背景與遠景
+        - 工具
+        - 其他
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: 備註
+      description: 選填。想補充給整理程式的說明
+    validations:
+      required: false
