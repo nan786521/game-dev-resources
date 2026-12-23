@@ -7,6 +7,8 @@
 使用方式：依每一組的說明挑檔案，完整網址＝該組的「網址開頭」＋檔名。跨網域載入已允許。
 例如：`https://nan786521.github.io/game-dev-resources/assets/kenney-pixel-ui-pack/9-slice/colored/blue.png`
 
+想看圖挑選、只複製需要的幾個檔案，請用素材挑選頁：https://nan786521.github.io/game-dev-resources/pick.html
+
 素材依分類拆成多份對照表，每份都可以單獨使用。需要哪一類，就讀那一份：
 
 | 分類 | 對照表網址 | 檔案數 | 收錄的素材包 |

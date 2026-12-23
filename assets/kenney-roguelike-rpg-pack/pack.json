@@ -1,18 +1,23 @@
 {
   "name": "Kenney Roguelike/RPG Pack",
+  "title": "俯視角地圖磚塊",
   "category": "map",
   "author": "Kenney Vleugels（www.kenney.nl），協力 Lynn Evers",
   "source": "https://opengameart.org/content/roguelikerpg-pack-1700-tiles",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "俯視角像素風地圖磚塊，每格 16x16。適合 RPG 城鎮、野外、室內地圖。放大顯示時請關閉平滑化（最近鄰縮放）以保持像素銳利。",
+  "student": "從上往下看的地圖用的小方塊：草地、泥土、沙地、石板、水面，還有樹、灌木、仙人掌、花。地板可以一格接一格鋪滿整個畫面。每格只有 16x16，遊戲裡要放大。",
+  "hint": "每格 16x16（大樹是 16x32）。floor_ 開頭的地板可無縫平鋪。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
   "groups": [
     {
       "dir": "tiles",
-      "about": "已從合圖切好的常用單張磚塊，可直接使用。floor_＊＝可無縫平鋪的純色地板（brown 泥土、grey 石板、beige 沙地、green 草地、orange 紅土、teal 水面或青色地板）。tree_small_＊＝一格高的小樹（green 綠、autumn 秋天橘、dark 深綠、pine 松樹）。tree_tall_＊＝兩格高的大樹（16x32）。bush＝灌木，cactus＝仙人掌，dead_tree＝枯樹，flower_＊＝花。樹與植物為透明底，要疊在地板上。"
+      "about": "已從合圖切好的常用單張磚塊，可直接使用。floor_＊＝可無縫平鋪的純色地板（brown 泥土、grey 石板、beige 沙地、green 草地、orange 紅土、teal 水面或青色地板）。tree_small_＊＝一格高的小樹（green 綠、autumn 秋天橘、dark 深綠、pine 松樹）。tree_tall_＊＝兩格高的大樹（16x32）。bush＝灌木，cactus＝仙人掌，dead_tree＝枯樹，flower_＊＝花。樹與植物為透明底，要疊在地板上。",
+      "label": "切好的常用磚塊"
     },
     {
       "dir": "spritesheet",
-      "about": "整包 1700 多個磚塊的合圖（透明底，968x526，57 欄 x 31 列）。每格 16x16，格間間隔 1px，所以第 c 欄第 r 列（從 0 算）的左上角座標是 x = c*17、y = r*17。大致分區：左上是水域與地形邊緣，左側是草地泥土沙地的地形接邊，中間偏下是房屋牆面與屋頂，上方是家具、門、窗、旗幟，左下（第 25 到 30 列、第 0 到 17 欄）是六種顏色的地板，第 9 到 11 列、第 13 到 30 欄是樹木與植物。分區為目視整理，使用前請實際裁切確認。"
+      "about": "整包 1700 多個磚塊的合圖（透明底，968x526，57 欄 x 31 列）。每格 16x16，格間間隔 1px，所以第 c 欄第 r 列（從 0 算）的左上角座標是 x = c*17、y = r*17。大致分區：左上是水域與地形邊緣，左側是草地泥土沙地的地形接邊，中間偏下是房屋牆面與屋頂，上方是家具、門、窗、旗幟，左下（第 25 到 30 列、第 0 到 17 欄）是六種顏色的地板，第 9 到 11 列、第 13 到 30 欄是樹木與植物。分區為目視整理，使用前請實際裁切確認。",
+      "label": "整包合圖（進階）"
     }
   ]
 }

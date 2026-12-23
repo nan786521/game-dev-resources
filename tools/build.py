@@ -100,6 +100,7 @@ section {{ overflow-x: auto; }}
 <a href="https://github.com/{REPO}/issues/new?template=add-resource.yml">新增資源</a>
 <a href="https://github.com/{REPO}/actions/workflows/check-links.yml">檢查全部連結</a>
 <a href="resources.md">純文字版</a>
+<a href="pick.html">素材挑選頁（看圖挑、一鍵複製給 AI Studio）</a>
 <a href="assets.md">可直接載入的素材對照表</a>
 </p>
 {"".join(parts)}
@@ -178,6 +179,7 @@ def build_assets():
         pack, lines, count = pack_section(meta_path)
         by_cat[pack["category"]].append((pack, lines, count))
     index = ["# 可直接載入的素材對照表（索引）", ""] + ASSET_HOWTO + [
+        f"想看圖挑選、只複製需要的幾個檔案，請用素材挑選頁：{SITE}/pick.html", "",
         "素材依分類拆成多份對照表，每份都可以單獨使用。需要哪一類，就讀那一份：", "",
         "| 分類 | 對照表網址 | 檔案數 | 收錄的素材包 |", "|---|---|---|---|"]
     pages, total = {}, 0
@@ -197,6 +199,38 @@ def build_assets():
     return "\n".join(index), pages, total
 
 
+def build_manifest():
+    """產生給素材挑選頁（pick.html）讀的 assets.json。"""
+    packs = []
+    for meta_path in sorted((ROOT / "assets").glob("*/pack.json")):
+        pack = json.loads(meta_path.read_text(encoding="utf-8"))
+        base = meta_path.parent
+        groups = []
+        for g in pack["groups"]:
+            folder = base / g["dir"] if g["dir"] else base
+            files = sorted(p for p in folder.iterdir() if p.suffix.lower() in ASSET_EXTS)
+            if not files or g.get("pick") is False:
+                continue
+            sizes = [png_size(p) if p.suffix.lower() == ".png" else None for p in files]
+            same = len(set(sizes)) == 1
+            groups.append({
+                "dir": g["dir"], "label": g.get("label", g["dir"]), "about": g["about"],
+                "base": f"{SITE}/{folder.relative_to(ROOT).as_posix()}/",
+                # 尺寸全部相同時只記一次，省檔案大小
+                "size": list(sizes[0]) if same and sizes[0] else None,
+                "files": [p.name for p in files] if same else [[p.name, *s] for p, s in zip(files, sizes)],
+                "anim": g.get("anim", {}),
+                # 合圖類的縮圖只顯示左上角一格（寬、高）
+                "crop": g.get("crop"),
+            })
+        packs.append({k: pack[k] for k in ("name", "title", "category", "author", "source", "license", "student", "hint")}
+                     | {"id": base.name, "groups": groups})
+    order = list(ASSET_CATEGORIES)
+    packs.sort(key=lambda p: order.index(p["category"]))
+    data = {"site": SITE, "categories": [{"id": c, "label": l} for c, l in ASSET_CATEGORIES.items()], "packs": packs}
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+
+
 def main():
     items = load()
     (ROOT / "resources.md").write_text(build_md(items), encoding="utf-8", newline="\n")
@@ -207,6 +241,7 @@ def main():
     (ROOT / "assets.md").write_text(index, encoding="utf-8", newline="\n")
     for name, text in pages.items():
         (ROOT / name).write_text(text, encoding="utf-8", newline="\n")
+    (ROOT / "assets.json").write_text(build_manifest(), encoding="utf-8", newline="\n")
     print(f"已產生 index.html 與 resources.md，共 {len(items)} 筆；素材對照表 {len(pages)} 份，共 {n} 個檔案")
 
 

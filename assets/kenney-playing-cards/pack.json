@@ -1,18 +1,23 @@
 {
   "name": "Kenney Playing Cards Pack",
+  "title": "撲克牌、四色數字牌、骰子",
   "category": "card",
   "author": "Kenney（www.kenney.nl）",
   "source": "https://opengameart.org/content/playing-cards-pack",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "像素風撲克牌，白底淺藍邊框，黑桃梅花是深灰色、紅心方塊是紅色。圖很小，顯示時請放大整數倍並關閉平滑（CSS 的 image-rendering: pixelated）。圖片是正方形畫布，牌本身只佔中間直立的部分，左右是透明。",
+  "student": "一副完整的像素風撲克牌（52 張加鬼牌和牌背），小尺寸那組還有四色數字牌和骰子。做撲克牌遊戲通常整副都要用到，按「整組加入」最快，不用一張一張點。",
+  "hint": "大尺寸每張 64x64，小尺寸 32x32。圖是正方形畫布，牌面只佔中間直立的部分，左右是透明。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
   "groups": [
     {
       "dir": "large",
-      "about": "64x64 的撲克牌 52 張加鬼牌、牌背、空白牌。檔名規則：card_<花色>_<點數>.png，花色是 spades 黑桃、hearts 紅心、diamonds 方塊、clubs 梅花；點數是 A、02 到 10、J、Q、K（個位數要補零）。另有 card_joker_black、card_joker_red 鬼牌、card_back 牌背、card_empty 空白牌。"
+      "about": "64x64 的撲克牌 52 張加鬼牌、牌背、空白牌。檔名規則：card_<花色>_<點數>.png，花色是 spades 黑桃、hearts 紅心、diamonds 方塊、clubs 梅花；點數是 A、02 到 10、J、Q、K（個位數要補零）。另有 card_joker_black、card_joker_red 鬼牌、card_back 牌背、card_empty 空白牌。",
+      "label": "撲克牌 64x64"
     },
     {
       "dir": "medium",
-      "about": "32x32 的小尺寸版本。除了同樣規則的撲克牌，還多了：card_<花色>_suit 只有花色符號的牌；color_ 開頭的四色數字牌（red、yellow、green、purple，數字 0 到 9，加上 skip 跳過、reverse 迴轉、draw 抽牌、wild 萬用），可做四色配對出牌類的遊戲；dice_1 到 dice_6 紅色骰子、dice_decorated 有邊框的骰子。"
+      "about": "32x32 的小尺寸版本。除了同樣規則的撲克牌，還多了：card_<花色>_suit 只有花色符號的牌；color_ 開頭的四色數字牌（red、yellow、green、purple，數字 0 到 9，加上 skip 跳過、reverse 迴轉、draw 抽牌、wild 萬用），可做四色配對出牌類的遊戲；dice_1 到 dice_6 紅色骰子、dice_decorated 有邊框的骰子。",
+      "label": "小尺寸 32x32（含四色數字牌、骰子）"
     }
   ]
 }

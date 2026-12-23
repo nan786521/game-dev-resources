@@ -1,14 +1,18 @@
 {
   "name": "Kenney UI Pack: RPG Extension",
+  "title": "奇幻 RPG 介面",
   "category": "ui",
   "author": "Kenney Vleugels（www.kenney.nl）",
   "source": "https://opengameart.org/content/ui-pack-rpg-extension",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "奇幻 RPG 風格的平滑（非像素）介面，米色、棕色、灰藍、白四種配色。",
+  "student": "米色、棕色、灰藍、白四種配色的面板、長按鈕、方按鈕、圓按鈕，還有血條的零件和箭頭、游標。風格是平滑的（不是像素風）。血條是由左、中、右三段拼起來的，要選就三段一起選。",
+  "hint": "非像素風，可平滑縮放。panel 與 panelInset 可用九宮格縮放。血條由 Left、Mid、Right 三段組成，Mid 橫向拉伸表示長度。_pressed 是按下狀態。",
   "groups": [
     {
       "dir": "png",
-      "about": "依檔名開頭分類。panel_＊＝100x100 面板，四邊有缺口造型，可九宮格縮放；panelInset_＊＝圓角內框面板。buttonLong_＊＝長條按鈕，_pressed 為按下狀態；buttonSquare_＊＝方形按鈕；buttonRound_＊＝圓形按鈕。bar＊＝血條或魔力條的零件，一條由 Left、Mid、Right 三段拼成（直條為 Top、Mid、Bottom），Mid 可橫向重複拉長；barBack 是底槽，barRed、barBlue、barGreen、barYellow 是填充色（注意藍色中段的檔名是 barBlue_horizontalBlue）。arrow＊＝左右箭頭。cursorSword、cursorHand、cursorGauntlet＝滑鼠游標（劍、手、鐵手套）。iconCheck、iconCross、iconCircle＝勾、叉、圓點小圖示。"
+      "about": "依檔名開頭分類。panel_＊＝100x100 面板，四邊有缺口造型，可九宮格縮放；panelInset_＊＝圓角內框面板。buttonLong_＊＝長條按鈕，_pressed 為按下狀態；buttonSquare_＊＝方形按鈕；buttonRound_＊＝圓形按鈕。bar＊＝血條或魔力條的零件，一條由 Left、Mid、Right 三段拼成（直條為 Top、Mid、Bottom），Mid 可橫向重複拉長；barBack 是底槽，barRed、barBlue、barGreen、barYellow 是填充色（注意藍色中段的檔名是 barBlue_horizontalBlue）。arrow＊＝左右箭頭。cursorSword、cursorHand、cursorGauntlet＝滑鼠游標（劍、手、鐵手套）。iconCheck、iconCross、iconCircle＝勾、叉、圓點小圖示。",
+      "label": "全部元件"
     }
   ]
 }

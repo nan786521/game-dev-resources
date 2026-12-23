@@ -1,34 +1,44 @@
 {
   "name": "Kenney Pixel UI Pack",
+  "title": "像素風面板與按鈕",
   "category": "ui",
   "author": "Kenney Vleugels（www.kenney.nl），協力 Lynn Evers",
   "source": "https://opengameart.org/content/pixel-ui-pack-750-assets",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "像素風介面。面板圖為 48x48，採九宮格縮放：四個角各 16px 不變形，邊與中心可拉伸，適合做任意大小的面板與按鈕。",
+  "student": "做對話框、選單、按鈕的底圖。每張只有 48x48，但可以拉成任何大小而不變形（四個角不動，只拉中間，這叫九宮格縮放）。同一個顏色通常有「一般」和「按下（檔名有 pressed）」兩張，做按鈕時兩張一起選，按下去才有回饋。",
+  "hint": "面板圖是 48x48，請用九宮格縮放（CSS border-image，slice 16，四角各 16px 不變形），不要直接拉伸整張圖。有 _pressed 的是按下狀態。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
   "groups": [
     {
       "dir": "9-slice/ancient",
-      "about": "仿古皮革或羊皮紙質感的面板，邊緣有縫線般的小點。檔名的顏色為 brown（棕）、grey（灰）、tan（米）、white（淺灰白）。無後綴＝一般狀態（有立體下緣），_pressed＝按下狀態，_inlay＝無邊框的內底（44x44，放在面板內當內容區）。"
+      "about": "仿古皮革或羊皮紙質感的面板，邊緣有縫線般的小點。檔名的顏色為 brown（棕）、grey（灰）、tan（米）、white（淺灰白）。無後綴＝一般狀態（有立體下緣），_pressed＝按下狀態，_inlay＝無邊框的內底（44x44，放在面板內當內容區）。",
+      "label": "仿古皮革面板"
     },
     {
       "dir": "9-slice/colored",
-      "about": "實心彩色面板或按鈕，有立體下緣。顏色為 blue（藍）、green（綠）、grey（實際是淺灰白）、red（實際偏橘紅）、yellow（黃）。無後綴＝一般狀態，_pressed＝按下狀態。"
+      "about": "實心彩色面板或按鈕，有立體下緣。顏色為 blue（藍）、green（綠）、grey（實際是淺灰白）、red（實際偏橘紅）、yellow（黃）。無後綴＝一般狀態，_pressed＝按下狀態。",
+      "label": "彩色實心面板"
     },
     {
       "dir": "9-slice/outline",
-      "about": "淺灰底加彩色外框的面板或按鈕。顏色為 blue（藍）、green（綠）、red（實際偏橘紅）、yellow（黃）。無後綴＝一般狀態，_pressed＝按下狀態。"
+      "about": "淺灰底加彩色外框的面板或按鈕。顏色為 blue（藍）、green（綠）、red（實際偏橘紅）、yellow（黃）。無後綴＝一般狀態，_pressed＝按下狀態。",
+      "label": "彩色外框面板"
     },
     {
       "dir": "9-slice",
-      "about": "space＝藍灰色的科幻風面板，space_inlay＝它的淺灰內底（44x44），list＝白底帶橫線的清單底板。"
+      "about": "space＝藍灰色的科幻風面板，space_inlay＝它的淺灰內底（44x44），list＝白底帶橫線的清單底板。",
+      "label": "科幻面板與清單底板"
     },
     {
       "dir": "spritesheet",
-      "about": "整包 750 個元件的合圖（透明底，538x592）。每格 16x16，格與格之間間隔 2px。內容含面板九宮格零件、勾選框、圓鈕、滑桿、進度條、各色箭頭、游標。要取用需自行依格子座標裁切。"
+      "about": "整包 750 個元件的合圖（透明底，538x592）。每格 16x16，格與格之間間隔 2px。內容含面板九宮格零件、勾選框、圓鈕、滑桿、進度條、各色箭頭、游標。要取用需自行依格子座標裁切。",
+      "label": "整包零件合圖（進階）"
     },
     {
       "dir": "",
-      "about": "preview＝整包預覽圖，只供人看，遊戲中不要使用。"
+      "about": "preview＝整包預覽圖，只供人看，遊戲中不要使用。",
+      "label": "預覽圖（只供參考）",
+      "pick": false
     }
   ]
 }

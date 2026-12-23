@@ -1,14 +1,18 @@
 {
   "name": "496 Pixel Art Icons for Medieval/Fantasy RPG",
+  "title": "RPG 道具與技能圖示",
   "category": "icon",
   "author": "Henrique Lazarini（7Soul1）",
   "source": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "496 張 34x34 的彩色像素風圖示，透明底，適合當道具欄、技能列、商店的圖示。放大請用整數倍並關閉平滑（CSS 的 image-rendering: pixelated）。",
+  "student": "496 個彩色小圖示：武器、技能、藥水、防具、飾品、食物、寶石、金幣。適合放在背包、商店、技能列。檔名開頭看得出類別：W 武器、S 技能、P 藥水、A 防具、I 道具。可以在搜尋框打 Sword、Fire、Potion 這類英文來找。",
+  "hint": "每張 34x34，透明底。這是像素圖，放大時請用整數倍，並設定 image-rendering: pixelated（canvas 則設 imageSmoothingEnabled = false），不然會糊掉。",
   "groups": [
     {
       "dir": "icons",
-      "about": "檔名開頭代表類別：W_ 武器（Sword 劍、Dagger 匕首、Axe 斧、Mace 鎚、Spear 矛、Bow 弓、Staff 法杖、Book 魔法書、Fist 拳套、Gun 槍、Throw 投擲物，W_Gold_ 是金色版）；S_ 技能（Fire 火、Ice 冰、Thunder 雷、Water 水、Wind 風、Earth 土、Holy 神聖、Shadow 暗、Poison 毒、Light 光、Magic 魔法、Buff 強化、Physic 物理，以及 Sword、Bow、Axe、Dagger 武器技）；P_ 藥水（依顏色，Medicine 是藥品）；A_ 防具（Armor、Armour 盔甲、Clothing 衣服、Shoes 鞋）；C_ 頭部（Elm 頭盔、Hat 帽）；E_ 盾牌（Wood 木、Metal 金屬、Gold 金、Bones 骨）；Ac_ 飾品（Necklace 項鍊、Ring 戒指、Medal 勳章）；I_ 雜項道具（寶石、金銀銅幣與錠、鑰匙、寶箱、卷軸、地圖、怪物掉落物），其中 I_C_ 是食物。"
+      "about": "檔名開頭代表類別：W_ 武器（Sword 劍、Dagger 匕首、Axe 斧、Mace 鎚、Spear 矛、Bow 弓、Staff 法杖、Book 魔法書、Fist 拳套、Gun 槍、Throw 投擲物，W_Gold_ 是金色版）；S_ 技能（Fire 火、Ice 冰、Thunder 雷、Water 水、Wind 風、Earth 土、Holy 神聖、Shadow 暗、Poison 毒、Light 光、Magic 魔法、Buff 強化、Physic 物理，以及 Sword、Bow、Axe、Dagger 武器技）；P_ 藥水（依顏色，Medicine 是藥品）；A_ 防具（Armor、Armour 盔甲、Clothing 衣服、Shoes 鞋）；C_ 頭部（Elm 頭盔、Hat 帽）；E_ 盾牌（Wood 木、Metal 金屬、Gold 金、Bones 骨）；Ac_ 飾品（Necklace 項鍊、Ring 戒指、Medal 勳章）；I_ 雜項道具（寶石、金銀銅幣與錠、鑰匙、寶箱、卷軸、地圖、怪物掉落物），其中 I_C_ 是食物。",
+      "label": "全部圖示"
     }
   ]
 }

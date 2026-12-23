@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>遊戲素材挑選頁</title>
+<meta name="description" content="看圖挑選免費遊戲素材，一鍵複製成可以貼給 Google AI Studio 的文字。">
+<style>
+:root {
+  --bg: #f4f5f7; --card: #fff; --ink: #1d2330; --sub: #5b6475; --line: #d9dde5;
+  --accent: #2563eb; --accent-ink: #fff; --pick: #f59e0b; --tile: #5a6272; --ok: #15803d;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14171d; --card: #1e232c; --ink: #e8ebf1; --sub: #a3acbd; --line: #343b48; --accent: #60a5fa; --accent-ink: #0b1220; --tile: #3b4250; --ok: #4ade80; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.65; background: var(--bg); color: var(--ink); padding-bottom: 9.5rem; }
+header, main { max-width: 1180px; margin: 0 auto; padding: 0 1rem; }
+h1 { margin: 1rem 0 .2rem; font-size: 1.6rem; }
+h2 { margin: 0 0 .3rem; font-size: 1.25rem; }
+h3 { margin: 1rem 0 .3rem; font-size: 1.05rem; }
+p { margin: .4rem 0; }
+a { color: var(--accent); }
+button { font: inherit; cursor: pointer; border-radius: .45rem; border: 1px solid var(--line); background: var(--card); color: var(--ink); padding: .4rem .8rem; }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+.lead { color: var(--sub); }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .6rem; margin: .8rem 0; padding: 0; list-style: none; counter-reset: s; }
+.steps li { counter-increment: s; background: var(--card); border: 1px solid var(--line); border-radius: .6rem; padding: .6rem .8rem .6rem 2.7rem; position: relative; }
+.steps li::before { content: counter(s); position: absolute; left: .7rem; top: .65rem; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-align: center; line-height: 1.5rem; }
+nav.tabs { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 .6rem; position: sticky; top: 0; background: var(--bg); padding: .5rem 0; z-index: 5; border-bottom: 1px solid var(--line); }
+nav.tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.toolbar { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: .6rem 0; }
+.toolbar input { font: inherit; padding: .4rem .6rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--card); color: var(--ink); min-width: 15rem; flex: 1; max-width: 26rem; }
+.box { background: var(--card); border: 1px solid var(--line); border-radius: .7rem; padding: .9rem 1rem; margin: .8rem 0; }
+.tip { border-left: 4px solid var(--accent); }
+.meta { color: var(--sub); font-size: .88rem; }
+.grouphead { display: flex; flex-wrap: wrap; gap: .5rem; align-items: baseline; margin-top: 1rem; }
+.grouphead h3 { margin: 0; }
+details.about { font-size: .9rem; color: var(--sub); margin: .2rem 0 .5rem; }
+details.about summary { cursor: pointer; }
+.grid { display: flex; flex-wrap: wrap; gap: .45rem; }
+.tile { width: 96px; border: 2px solid transparent; border-radius: .5rem; background: var(--card); padding: 4px; text-align: center; cursor: pointer; position: relative; font-size: .7rem; color: var(--sub); overflow: hidden; }
+.tile.wide { width: 188px; }
+.tile.anim { width: 116px; }
+.tile:hover { border-color: var(--line); }
+.tile.sel { border-color: var(--pick); box-shadow: 0 0 0 2px var(--pick) inset; }
+.tile.sel::after { content: "✓"; position: absolute; right: 4px; top: 2px; background: var(--pick); color: #201400; border-radius: 50%; width: 1.25rem; height: 1.25rem; line-height: 1.25rem; font-weight: 700; font-size: .8rem; }
+.thumb { height: 84px; display: flex; align-items: center; justify-content: center; background: var(--tile); border-radius: .35rem; overflow: hidden; }
+.tile.wide .thumb { height: 100px; }
+.tile.anim .thumb { height: 104px; }
+.thumb img { max-width: 100%; max-height: 100%; }
+.thumb img.px { image-rendering: pixelated; }
+.thumb .frame { width: 100px; height: 100px; background-repeat: no-repeat; flex: none; }
+.thumb .frame.px { image-rendering: pixelated; }
+.thumb .play { font-size: 1.5rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: none; background: #fff3; color: #fff; padding: 0; }
+.pickhint { display: block; margin-top: 3px; border: 1px solid var(--line); border-radius: .3rem; padding: 1px 0; color: var(--ink); }
+.tile.sel .pickhint { background: var(--pick); color: #201400; border-color: var(--pick); }
+.tile.audio .thumb { height: 60px; }
+@media (max-width: 700px) {
+  nav.tabs { flex-wrap: nowrap; overflow-x: auto; }
+  nav.tabs button { flex: none; }
+}
+.fname { display: block; margin-top: 3px; word-break: break-all; line-height: 1.25; }
+.fsize { display: block; opacity: .75; }
+.empty { color: var(--sub); padding: 1rem 0; }
+/* 已選清單 */
+#tray { position: fixed; left: 0; right: 0; bottom: 0; background: var(--card); border-top: 2px solid var(--accent); box-shadow: 0 -6px 20px #0003; z-index: 10; }
+#tray .in { max-width: 1180px; margin: 0 auto; padding: .6rem 1rem; }
+#tray .row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+#tray textarea { font: inherit; width: 100%; min-height: 3.2rem; padding: .4rem .6rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--bg); color: var(--ink); resize: vertical; }
+#count { font-weight: 700; }
+#status { color: var(--ok); font-weight: 600; }
+#trayBody { margin-top: .6rem; max-height: 55vh; overflow: auto; }
+#tray.closed #trayBody { display: none; }
+.chips { display: flex; flex-wrap: wrap; gap: .3rem; margin: .4rem 0; }
+.chip { font-size: .8rem; border: 1px solid var(--line); border-radius: 1rem; padding: .05rem .2rem .05rem .6rem; background: var(--bg); display: inline-flex; align-items: center; gap: .2rem; }
+.chip button { border: none; background: none; padding: 0 .35rem; color: var(--sub); }
+.templates { display: flex; flex-wrap: wrap; gap: .4rem; margin: .3rem 0; }
+#preview { white-space: pre-wrap; font-family: ui-monospace, Consolas, monospace; font-size: .8rem; background: var(--bg); border: 1px solid var(--line); border-radius: .45rem; padding: .6rem; max-height: 14rem; overflow: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { border: 1px solid var(--line); padding: .4rem .55rem; text-align: left; vertical-align: top; }
+th { background: #8881; white-space: nowrap; }
+.scroll { overflow-x: auto; }
+kbd { border: 1px solid var(--line); border-bottom-width: 2px; border-radius: .3rem; padding: 0 .3rem; font-size: .85em; background: var(--bg); }
+</style>
+</head>
+<body>
+<header>
+  <h1>遊戲素材挑選頁</h1>
+  <p class="lead">這裡的圖片和音效都可以免費用在你的遊戲裡。挑好之後按一個鈕，就能貼給 Google AI Studio 使用。</p>
+  <ol class="steps">
+    <li><b>挑素材</b><br>選上面的分類，點一下圖片就是選取，再點一下取消。</li>
+    <li><b>寫想做的遊戲</b><br>在畫面最下方寫一句話，或按範例題目。</li>
+    <li><b>複製</b><br>按「複製給 AI Studio」。</li>
+    <li><b>貼上</b><br>到 AI Studio 的 Build，在對話框按 <kbd>Ctrl</kbd>+<kbd>V</kbd> 送出。</li>
+  </ol>
+</header>
+<main>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div id="view"><p class="empty">素材清單載入中…</p></div>
+</main>
+
+<div id="tray" class="closed">
+  <div class="in">
+    <div class="row">
+      <span>已選 <span id="count">0</span> 項</span>
+      <button class="primary" id="copy">複製給 AI Studio</button>
+      <button id="toggle">展開已選清單與題目</button>
+      <button id="clear">全部清空</button>
+      <span id="status" role="status"></span>
+    </div>
+    <div id="trayBody">
+      <div class="chips" id="chips"></div>
+      <label for="idea"><b>我想做的遊戲</b>（自己寫，或按下面的範例題目再修改）</label>
+      <div class="templates" id="templates"></div>
+      <textarea id="idea" placeholder="例如：做一個點擊打怪的遊戲，打倒怪物會掉金幣。"></textarea>
+      <p class="meta" id="suggest"></p>
+      <details><summary>看看會複製出什麼文字</summary><div id="preview"></div></details>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+// ───────── 範例題目（可依課程修改）─────────
+const TEMPLATES = [
+  { name: "點擊打怪",
+    cats: "怪物與地城、圖示、音效、介面、戰鬥背景",
+    text: "做一個點擊打怪的遊戲。畫面中央出現一隻怪物，每點一下扣血，血條歸零就換下一隻更強的怪物，並得到金幣。金幣可以用來升級攻擊力。畫面要有怪物血條、金幣數量、目前攻擊力，點擊和打倒怪物時要播放音效。做成單一網頁，文字用繁體中文，手機和電腦都能玩。" },
+  { name: "撲克牌比大小",
+    cats: "撲克牌與桌遊、音效、介面",
+    text: "做一個撲克牌比大小的遊戲。玩家和電腦各從牌堆抽一張牌，先顯示牌背再翻開，點數大的得一分（A 最大），平手不計分。先得到 10 分的獲勝，並出現重新開始的按鈕。畫面要有雙方分數和剩餘牌數，發牌和翻牌時要播放音效。做成單一網頁，文字用繁體中文，手機和電腦都能玩。" },
+  { name: "地城尋寶",
+    cats: "怪物與地城（可愛風小地城）、音效",
+    text: "做一個格子地圖的地城尋寶遊戲。玩家用方向鍵或畫面上的方向按鈕，一次移動一格。地圖上有牆壁、寶箱和會來回走動的怪物，撿到全部寶箱後走到門口就過關，碰到怪物會扣一顆心，三顆心扣完就失敗。走路、撿寶箱、受傷時要播放音效。做成單一網頁，文字用繁體中文，手機和電腦都能玩。" },
+];
+
+// ───────── 各分類的使用提示（給學生看）─────────
+const CAT_GUIDE = {
+  "ui": "介面素材是對話框、選單、按鈕的底圖。按鈕建議同時選「一般」和「按下（pressed）」兩張。面板圖雖然小，但可以拉成任何大小，貼給 AI 時它會知道要用「九宮格縮放」。",
+  "icon": "圖示是放在背包、技能列、按鈕上的小圖。數量很多，善用上面的搜尋框打英文，例如 sword、fire、potion、gear。",
+  "character": "角色是「動畫合圖」：一張大圖裡排了很多格動作。這類比較進階，如果整張圖出現在畫面上，就跟 AI 說「這是動畫合圖，請只顯示其中一格」。想要簡單一點，可以改用「怪物與地城」裡可愛風小地城的人物，那些是一張一個角色。",
+  "monster": "怪物都是一張一隻的靜態圖，直接當敵人最簡單。有兩種畫風：寫實的「地城怪物大全」和可愛的「小地城」，同一個遊戲建議只用一種。",
+  "map": "地圖磚塊是一格一格拼成地圖用的小方塊。地板可以重複鋪滿畫面，樹和灌木疊在地板上面。",
+  "battle-bg": "戰鬥背景是鋪滿整個畫面的大圖，一個場景選一張就夠。檔案比較大，選太多會讓遊戲載入變慢。",
+  "vfx": "特效有兩種。「魔法與火焰特效動畫」是現成的動畫，選了就能播。「粒子貼圖」是黑底白圖，要用加亮混合才會發光，比較進階。",
+  "card": "做撲克牌遊戲通常整副牌都會用到，用每一組標題旁的「整組加入」最快。",
+  "audio": "點圓形播放鍵可以試聽，點下面的檔名或「點這裡選取」才是選取。遊戲裡要等玩家點過畫面才能出聲，這是瀏覽器的規定，不是壞掉。",
+};
+
+const $ = (s, el = document) => el.querySelector(s);
+const el = (tag, props = {}, ...kids) => {
+  const n = Object.assign(document.createElement(tag), props);
+  for (const k of kids) n.append(k);
+  return n;
+};
+
+let DATA = null;
+let currentTab = "guide";
+let filterText = "";
+// 已選項目：key → {pack, group, file}；整組的 file 為 "*"
+const selected = new Map();
+const STORE = "gdr-pick-v1";
+
+const keyOf = (p, g, f) => `${p.id}|${g.dir}|${f}`;
+const fileName = f => Array.isArray(f) ? f[0] : f;
+const fileSize = (g, f) => Array.isArray(f) ? [f[1], f[2]] : g.size;
+const relBase = g => g.base.replace(DATA.site + "/", "");
+const isAudio = name => name.toLowerCase().endsWith(".mp3");
+
+// ───────── 動畫預覽：只播畫面上看得到的 ─────────
+const animEls = new Set();
+const io = new IntersectionObserver(entries => {
+  for (const e of entries) e.isIntersecting ? animEls.add(e.target) : animEls.delete(e.target);
+});
+setInterval(() => {
+  for (const n of animEls) {
+    const a = n._anim;
+    n._i = ((n._i || 0) + 1) % a.count;
+    const s = n._scale;
+    n.style.backgroundPosition = `-${(n._i % a.cols) * a.fw * s}px -${Math.floor(n._i / a.cols) * a.fh * s}px`;
+  }
+}, 1000 / 20);
+
+let playing = null;
+function playSound(url) {
+  if (playing) playing.pause();
+  playing = new Audio(url);
+  playing.play().catch(() => setStatus("這個瀏覽器無法播放音效"));
+}
+
+// ───────── 畫面 ─────────
+function renderTabs() {
+  const tabs = $("#tabs");
+  tabs.replaceChildren();
+  const add = (id, label) => {
+    const b = el("button", { textContent: label, role: "tab" });
+    b.setAttribute("aria-selected", String(id === currentTab));
+    b.onclick = () => { currentTab = id; filterText = ""; renderTabs(); renderView(); window.scrollTo({ top: $("#tabs").offsetTop - 4 }); };
+    tabs.append(b);
+  };
+  add("guide", "使用說明");
+  for (const c of DATA.categories) {
+    if (!DATA.packs.some(p => p.category === c.id)) continue;
+    const n = [...selected.values()].filter(s => s.pack.category === c.id).length;
+    add(c.id, n ? `${c.label}（已選 ${n}）` : c.label);
+  }
+}
+
+function makeTile(p, g, f) {
+  const name = fileName(f), size = fileSize(g, f), url = relBase(g) + name;
+  const anim = g.anim && g.anim[name];
+  const key = keyOf(p, g, name);
+  const tile = el("div", { className: "tile", title: name, tabIndex: 0 });
+  tile.setAttribute("role", "checkbox");
+  const thumb = el("div", { className: "thumb" });
+  let cropNote = "";
+  if (isAudio(name)) {
+    const b = el("button", { className: "play", textContent: "▶", title: "試聽" });
+    b.setAttribute("aria-label", "試聽 " + name);
+    b.onclick = ev => { ev.stopPropagation(); playSound(url); };
+    thumb.append(b);
+    tile.classList.add("audio");
+  } else if (anim) {
+    tile.classList.add("anim");
+    const scale = Math.max(1, Math.floor(100 / anim.fw));
+    const fr = el("div", { className: "frame" + (scale > 1 ? " px" : "") });
+    fr.style.width = anim.fw * scale + "px";
+    fr.style.height = anim.fh * scale + "px";
+    fr.style.backgroundImage = `url("${url}")`;
+    fr.style.backgroundSize = `${size[0] * scale}px ${size[1] * scale}px`;
+    fr._anim = anim; fr._scale = scale;
+    io.observe(fr);
+    thumb.append(fr);
+  } else if (g.crop && size && size[0] > g.crop[0]) {
+    // 動畫合圖：縮圖只顯示左上角第一格，不然整張縮小後什麼都看不清楚
+    const scale = Math.max(1, Math.floor(84 / Math.max(g.crop[0], g.crop[1])));
+    const fr = el("div", { className: "frame px" });
+    fr.style.width = g.crop[0] * scale + "px";
+    fr.style.height = g.crop[1] * scale + "px";
+    fr.style.backgroundImage = `url("${url}")`;
+    fr.style.backgroundSize = `${size[0] * scale}px ${size[1] * scale}px`;
+    thumb.append(fr);
+    cropNote = "（縮圖只顯示第一格）";
+  } else {
+    const img = el("img", { src: url, alt: name, loading: "lazy", decoding: "async" });
+    if (size && size[0] / size[1] > 1.5 && size[0] > 200) tile.classList.add("wide");
+    if (size && Math.max(size[0], size[1]) <= 64) {
+      // 小張像素圖放大整數倍，看得比較清楚
+      const k = Math.max(1, Math.floor(80 / Math.max(size[0], size[1])));
+      img.className = "px"; img.width = size[0] * k; img.height = size[1] * k;
+    }
+    thumb.append(img);
+  }
+  tile.append(thumb, el("span", { className: "fname", textContent: name }));
+  if (anim) tile.append(el("span", { className: "fsize", textContent: (anim.loop ? "循環｜" : "播一次｜") + anim.desc }));
+  else if (size) tile.append(el("span", { className: "fsize", textContent: `${size[0]}×${size[1]}${cropNote}` }));
+  if (isAudio(name)) tile.append(el("span", { className: "pickhint", textContent: "點這裡選取" }));
+  const sync = () => {
+    const on = selected.has(key) || selected.has(keyOf(p, g, "*"));
+    tile.classList.toggle("sel", on);
+    tile.setAttribute("aria-checked", String(on));
+  };
+  const toggle = () => {
+    if (selected.has(keyOf(p, g, "*"))) { setStatus("這一組已經整組加入了，要個別挑請先按「取消整組」"); return; }
+    selected.has(key) ? selected.delete(key) : selected.set(key, { pack: p, group: g, file: name });
+    sync(); changed();
+  };
+  tile.onclick = toggle;
+  tile.onkeydown = ev => { if (ev.key === " " || ev.key === "Enter") { ev.preventDefault(); toggle(); } };
+  tile._sync = sync;
+  sync();
+  return tile;
+}
+
+function renderView() {
+  animEls.clear();
+  const view = $("#view");
+  view.replaceChildren();
+  if (currentTab === "guide") { view.append($("#guideTpl").content.cloneNode(true)); return; }
+  const cat = DATA.categories.find(c => c.id === currentTab);
+  const search = el("input", { type: "search", placeholder: "用英文檔名搜尋，例如 dragon、sword、click", value: filterText });
+  search.setAttribute("aria-label", "搜尋檔名");
+  const body = el("div");
+  let timer;
+  search.oninput = () => { clearTimeout(timer); timer = setTimeout(() => { filterText = search.value.trim().toLowerCase(); fill(); }, 200); };
+  view.append(el("div", { className: "box tip" }, el("b", { textContent: `「${cat.label}」怎麼用：` }), CAT_GUIDE[cat.id] || ""),
+              el("div", { className: "toolbar" }, search), body);
+  const fill = () => {
+    animEls.clear();
+    body.replaceChildren();
+    let shown = 0;
+    for (const p of DATA.packs.filter(p => p.category === cat.id)) {
+      const box = el("section", { className: "box" });
+      box.append(el("h2", { textContent: p.title }), el("p", { textContent: p.student }));
+      const meta = el("p", { className: "meta" });
+      meta.append(`原名 ${p.name}｜作者 ${p.author}｜授權 ${p.license}｜`, el("a", { href: p.source, textContent: "原始出處", rel: "noopener", target: "_blank" }));
+      box.append(meta);
+      let packShown = 0;
+      for (const g of p.groups) {
+        const files = g.files.filter(f => !filterText || fileName(f).toLowerCase().includes(filterText));
+        if (!files.length) continue;
+        const gkey = keyOf(p, g, "*");
+        const tiles = files.map(f => makeTile(p, g, f));
+        const whole = el("button");
+        const syncWhole = () => { whole.textContent = selected.has(gkey) ? "取消整組" : `整組加入（${g.files.length} 個）`; };
+        whole.onclick = () => {
+          if (selected.has(gkey)) selected.delete(gkey);
+          else {
+            for (const k of [...selected.keys()]) if (k.startsWith(`${p.id}|${g.dir}|`)) selected.delete(k);
+            selected.set(gkey, { pack: p, group: g, file: "*" });
+          }
+          syncWhole(); tiles.forEach(t => t._sync()); changed();
+        };
+        syncWhole();
+        box.append(el("div", { className: "grouphead" }, el("h3", { textContent: g.label }),
+                      el("span", { className: "meta", textContent: filterText ? `符合 ${files.length} 個／共 ${g.files.length} 個` : `共 ${g.files.length} 個` }), whole));
+        const about = el("details", { className: "about" }, el("summary", { textContent: "這一組的檔名怎麼看" }), el("p", { textContent: g.about }));
+        const grid = el("div", { className: "grid" });
+        grid.append(...tiles);
+        box.append(about, grid);
+        packShown += files.length;
+      }
+      if (packShown) { body.append(box); shown += packShown; }
+    }
+    if (!shown) body.append(el("p", { className: "empty", textContent: `這個分類裡沒有檔名包含「${filterText}」的素材。請改用英文關鍵字，或清空搜尋框。` }));
+  };
+  fill();
+}
+
+// ───────── 已選清單與複製 ─────────
+function setStatus(msg) {
+  $("#status").textContent = msg;
+  clearTimeout(setStatus.t);
+  setStatus.t = setTimeout(() => { $("#status").textContent = ""; }, 5000);
+}
+
+function buildText() {
+  const idea = $("#idea").value.trim();
+  const out = [
+    "請用下面這些素材來做遊戲。",
+    "",
+    "【使用規則】",
+    "1. 每個素材都是公開網址，請直接用網址載入（圖片用 <img> 或 new Image()，音效用 new Audio()）。不要改用其他圖片，也不要自己畫圖形或用表情符號代替。",
+    "2. 這些網址允許跨網域載入。如果要在 canvas 裡讀取像素或染色，載入圖片時請設定 crossOrigin = 'anonymous'。",
+    "3. 只能使用下面列出的檔案，沒有列出的檔名請不要自己猜。",
+    "4. 請依照每個素材包的「用法」處理尺寸、縮放與播放方式。",
+    "",
+    "【素材清單】",
+  ];
+  // 依素材包、分組整理
+  const packs = new Map();
+  for (const s of selected.values()) {
+    if (!packs.has(s.pack.id)) packs.set(s.pack.id, { pack: s.pack, groups: new Map() });
+    const gs = packs.get(s.pack.id).groups;
+    if (!gs.has(s.group.dir)) gs.set(s.group.dir, { group: s.group, files: [], whole: false });
+    const g = gs.get(s.group.dir);
+    if (s.file === "*") g.whole = true; else g.files.push(s.file);
+  }
+  for (const { pack, groups } of packs.values()) {
+    out.push("", `■ ${pack.title}（${pack.name}，授權 ${pack.license}）`, `用法：${pack.hint}`);
+    for (const { group, files, whole } of groups.values()) {
+      const describe = name => {
+        const f = group.files.find(x => fileName(x) === name);
+        const size = fileSize(group, f), a = group.anim && group.anim[name];
+        let line = `- ${group.base}${name}`;
+        if (size) line += `　整張 ${size[0]}x${size[1]}`;
+        if (a) line += `　動畫：${a.desc}，每格 ${a.fw}x${a.fh}，每列 ${a.cols} 格，共 ${a.count} 格，${a.loop ? "循環播放" : "播一次"}`;
+        return line;
+      };
+      if (whole) {
+        out.push(`整組「${group.label}」都可以用，共 ${group.files.length} 個檔案。`, `網址開頭：${group.base}（後面接檔名）`);
+        if (group.size) out.push(`每張尺寸：${group.size[0]}x${group.size[1]}`);
+        out.push(`檔名說明：${group.about}`);
+        if (Object.keys(group.anim || {}).length) out.push(...group.files.map(f => describe(fileName(f))));
+        else out.push("檔名：" + group.files.map(f => { const s = Array.isArray(f) && !group.size ? `（${f[1]}x${f[2]}）` : ""; return fileName(f) + s; }).join("、"));
+      } else {
+        out.push(...files.map(describe));
+      }
+    }
+  }
+  out.push("", "【我想做的遊戲】", idea || "（請在這裡寫下你想做的遊戲）");
+  return out.join("\n");
+}
+
+function renderTray() {
+  $("#count").textContent = selected.size;
+  const chips = $("#chips");
+  chips.replaceChildren();
+  if (!selected.size) chips.append(el("span", { className: "meta", textContent: "還沒有選任何素材。到上面的分類點圖片就能加入。" }));
+  for (const [k, s] of selected) {
+    const x = el("button", { textContent: "✕", title: "移除" });
+    x.setAttribute("aria-label", "移除 " + s.file);
+    x.onclick = () => { selected.delete(k); changed(); renderView(); };
+    chips.append(el("span", { className: "chip" }, s.file === "*" ? `整組：${s.pack.title}／${s.group.label}` : s.file, x));
+  }
+  $("#preview").textContent = buildText();
+  $("#copy").disabled = !selected.size;
+}
+
+function save() {
+  try {
+    localStorage.setItem(STORE, JSON.stringify({ keys: [...selected.keys()], idea: $("#idea").value }));
+  } catch (e) { /* 無痕模式等情況存不了就算了 */ }
+}
+function load() {
+  try {
+    const d = JSON.parse(localStorage.getItem(STORE) || "{}");
+    $("#idea").value = d.idea || "";
+    for (const k of d.keys || []) {
+      const [pid, dir, file] = k.split("|");
+      const pack = DATA.packs.find(p => p.id === pid);
+      const group = pack && pack.groups.find(g => g.dir === dir);
+      if (group && (file === "*" || group.files.some(f => fileName(f) === file))) selected.set(k, { pack, group, file });
+    }
+  } catch (e) { /* 資料壞掉就當作沒有 */ }
+}
+function changed() { renderTray(); renderTabs(); save(); }
+
+async function copyText() {
+  const text = buildText();
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (e) {
+    // 舊瀏覽器或權限被擋時的備用做法
+    const ta = el("textarea", { value: text });
+    document.body.append(ta); ta.select();
+    const ok = document.execCommand("copy");
+    ta.remove();
+    if (!ok) { $("#tray").classList.remove("closed"); setStatus("自動複製失敗，請展開下方「看看會複製出什麼文字」自行全選複製"); return; }
+  }
+  setStatus(`已複製 ${selected.size} 項。到 AI Studio 的對話框按 Ctrl+V 貼上`);
+}
+
+function initTray() {
+  $("#copy").onclick = copyText;
+  $("#toggle").onclick = () => {
+    const closed = $("#tray").classList.toggle("closed");
+    $("#toggle").textContent = closed ? "展開已選清單與題目" : "收合";
+  };
+  $("#clear").onclick = () => {
+    if (!selected.size || confirm(`確定要清空已選的 ${selected.size} 項嗎？`)) { selected.clear(); changed(); renderView(); }
+  };
+  $("#idea").oninput = () => { renderTray(); save(); };
+  for (const t of TEMPLATES) {
+    const b = el("button", { textContent: "範例：" + t.name });
+    b.onclick = () => {
+      if ($("#idea").value.trim() && !confirm("要用範例題目取代你已經寫的內容嗎？")) return;
+      $("#idea").value = t.text;
+      $("#suggest").textContent = `做「${t.name}」建議先到這些分類挑素材：${t.cats}。`;
+      renderTray(); save();
+    };
+    $("#templates").append(b);
+  }
+}
+
+fetch("assets.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+  DATA = d;
+  initTray(); load(); renderTabs(); renderView(); renderTray();
+}).catch(e => {
+  $("#view").replaceChildren(el("p", { className: "empty", textContent: "素材清單載入失敗，請重新整理頁面再試一次。（" + e.message + "）" }));
+});
+</script>
+
+<template id="guideTpl">
+  <section class="box">
+    <h2>這是什麼</h2>
+    <p>這是一個免費遊戲素材庫，有介面、圖示、角色、怪物、地圖、背景、特效、撲克牌和音效，共兩千九百多個檔案。全部採用 CC0 授權，意思是作者放棄了著作權，你可以自由用在作業、比賽和自己的作品裡，可以修改，不需要付費，也不強制標示作者。在作品說明裡寫上素材來源是好習慣，每個素材包下方都有作者和原始出處。</p>
+    <p>素材放在公開網址上，遊戲執行時直接從網址載入，所以你<b>不需要下載任何檔案</b>，也不需要上傳圖片到 AI Studio。</p>
+  </section>
+
+  <section class="box">
+    <h2>操作步驟</h2>
+    <ol>
+      <li><b>挑素材。</b>點上方的分類（例如「怪物與地城」），看到喜歡的就點一下，圖片會出現橘色外框和打勾。再點一下是取消。音效按圓形播放鍵是試聽，點下面的「點這裡選取」才是選取。</li>
+      <li><b>數量很多時用搜尋。</b>在搜尋框打英文，例如 dragon（龍）、sword（劍）、potion（藥水）、click（點按聲）。搜尋只認英文檔名。</li>
+      <li><b>整組都要時用「整組加入」。</b>例如整副撲克牌 56 張，不用一張一張點。</li>
+      <li><b>寫下想做的遊戲。</b>按最下方的「展開已選清單與題目」，在「我想做的遊戲」寫一兩句話；不知道怎麼寫可以按範例題目，再改成自己的想法。</li>
+      <li><b>按「複製給 AI Studio」。</b>看到綠色的「已複製」就成功了。</li>
+      <li><b>貼到 AI Studio。</b>開啟 <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>，選 Build（建立應用程式），在對話框按 <kbd>Ctrl</kbd>+<kbd>V</kbd> 貼上，然後送出。</li>
+    </ol>
+    <p class="meta">你選的素材會記在這台電腦的這個瀏覽器裡，關掉分頁再回來還在。換電腦或換瀏覽器就要重新挑。</p>
+  </section>
+
+  <section class="box">
+    <h2>做到一半想加素材</h2>
+    <p>回到這一頁，按「全部清空」，只挑要新增的素材，複製後貼到同一個 AI Studio 對話裡，並在最後寫清楚要用在哪裡，例如「再加入這些素材，把過關畫面的背景換成這張」。不需要把之前的素材重貼一次。</p>
+  </section>
+
+  <section class="box">
+    <h2>各類素材的特性</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>分類</th><th>是什麼</th><th>難度</th><th>要注意的事</th></tr></thead>
+      <tbody>
+        <tr><td>介面</td><td>對話框、選單、按鈕的底圖，還有血條零件</td><td>簡單</td><td>按鈕要同時選「一般」和「按下」兩張</td></tr>
+        <tr><td>圖示</td><td>道具、技能、設定、暫停這些小圖</td><td>簡單</td><td>數量多，用英文搜尋比較快</td></tr>
+        <tr><td>怪物與地城</td><td>一張一隻的怪物和人物，還有地城的地板牆壁</td><td>簡單</td><td>寫實和可愛兩種畫風不要混用</td></tr>
+        <tr><td>戰鬥背景</td><td>鋪滿畫面的手繪大圖</td><td>簡單</td><td>檔案大，一個場景選一張</td></tr>
+        <tr><td>撲克牌與桌遊</td><td>整副撲克牌、骰子、桌遊符號</td><td>簡單</td><td>整副牌用「整組加入」</td></tr>
+        <tr><td>音效</td><td>按鈕聲、腳步、開門、金幣、拔刀</td><td>簡單</td><td>玩家點過畫面後才會出聲</td></tr>
+        <tr><td>場景地圖</td><td>拼地圖用的小方塊</td><td>中等</td><td>圖很小，遊戲裡要放大</td></tr>
+        <tr><td>特效</td><td>火焰、魔法的動畫；發光用的粒子貼圖</td><td>中等到進階</td><td>動畫要照格數播；粒子貼圖要用加亮混合</td></tr>
+        <tr><td>角色人物</td><td>有走路和攻擊動作的動畫合圖</td><td>進階</td><td>不能整張顯示，要一格一格切出來</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="box">
+    <h2>遇到問題時可以這樣跟 AI 說</h2>
+    <div class="scroll"><table>
+      <thead><tr><th>看到的狀況</th><th>原因</th><th>可以直接貼給 AI 的話</th></tr></thead>
+      <tbody>
+        <tr><td>畫面上是色塊、幾何圖形或表情符號，不是我選的圖</td><td>AI 自己畫了替代品</td><td>請改用我提供的素材網址，不要自己畫或用表情符號代替。</td></tr>
+        <tr><td>圖片位置是破圖或空白</td><td>網址被改過或拼錯</td><td>圖片沒有顯示。請檢查網址是否和我提供的完全一樣，不要修改檔名。</td></tr>
+        <tr><td>圖片放大後糊糊的</td><td>像素圖被平滑處理</td><td>這些是像素圖，請用整數倍放大，並設定 image-rendering: pixelated。</td></tr>
+        <tr><td>特效或光點周圍有黑色方塊</td><td>粒子貼圖沒有用加亮混合</td><td>粒子貼圖是黑底白圖，請用加亮混合（globalCompositeOperation = 'lighter'）繪製。</td></tr>
+        <tr><td>特效動畫會閃一下空白，或畫面亂跳</td><td>播放的格數不對</td><td>特效動畫請依照我提供的每格尺寸、每列格數和總格數播放，不要播到空白格。</td></tr>
+        <tr><td>角色整張大圖都跑出來，很多小人排在一起</td><td>動畫合圖沒有裁切</td><td>角色圖是動畫合圖，每格 32x32，請只顯示其中一格，先用每一列最左邊那格當站立圖。</td></tr>
+        <tr><td>面板或按鈕的邊框被拉得變形</td><td>沒有用九宮格縮放</td><td>面板圖請用九宮格縮放（CSS border-image），四個角不要變形。</td></tr>
+        <tr><td>完全沒有聲音</td><td>還沒點過畫面，或裝置靜音</td><td>請在玩家第一次點擊畫面之後才開始播放音效。（也檢查一下電腦或手機有沒有靜音）</td></tr>
+        <tr><td>白色圖示看不到</td><td>背景也是淺色</td><td>這些圖示是白色的，請放在深色背景上。</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="box">
+    <h2>名詞小辭典</h2>
+    <ul>
+      <li><b>像素風</b>：用一格一格的小方塊畫成的圖，像早期的電視遊樂器。圖很小，放大時要保持方塊銳利。</li>
+      <li><b>透明底</b>：圖片的背景是透明的，可以直接疊在別的圖上面。</li>
+      <li><b>動畫合圖</b>：把動畫的每一格排在同一張大圖裡。遊戲每次只顯示其中一格，快速輪流就變成動畫。英文叫 sprite sheet。</li>
+      <li><b>九宮格縮放</b>：把一張小面板切成 3×3 九塊，四個角維持原樣，只拉伸邊和中間，這樣放大成任何尺寸邊框都不會變形。</li>
+      <li><b>磚塊</b>：拼地圖用的小方塊，一格接一格鋪滿畫面。英文叫 tile。</li>
+      <li><b>加亮混合</b>：疊圖時把顏色的亮度相加，黑色的部分等於沒有東西，白色的部分會發光。火焰、光暈常用這種畫法。</li>
+      <li><b>CC0</b>：作者把作品捐給公眾使用，任何人都可以自由使用與修改。</li>
+    </ul>
+  </section>
+</template>
+</body>
+</html>

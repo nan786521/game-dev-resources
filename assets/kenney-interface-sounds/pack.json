@@ -1,14 +1,18 @@
 {
   "name": "Kenney Interface Sounds",
+  "title": "介面音效（點按、確認、錯誤）",
   "category": "audio",
   "author": "Kenney（www.kenney.nl）",
   "source": "https://opengameart.org/content/interface-sounds",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "100 個介面音效，都是 1 秒內的短音。原始檔是 ogg，為了讓各瀏覽器（含 iPhone）都能播，這裡轉成 mp3。用 new Audio(網址).play() 就能播；瀏覽器規定要在使用者點擊之後才能出聲。",
+  "student": "100 個很短的音效：按按鈕、選取、確認、錯誤、開關視窗。點縮圖上的播放鍵可以先試聽。網頁規定要等玩家點過畫面之後才能出聲，所以遊戲一開始沒聲音是正常的。",
+  "hint": "mp3 格式，都是 1 秒內的短音。用 new Audio(網址).play() 播放；要在使用者第一次點擊之後才能出聲。同一個音效會連續觸發時，每次都新建 Audio 物件或先把 currentTime 設為 0。",
   "groups": [
     {
       "dir": "audio",
-      "about": "依檔名開頭分類：click 點按、select 選取、confirmation 確認成功、error 錯誤、back 返回、close 與 open 關閉開啟視窗、maximize 與 minimize 放大縮小、switch 與 toggle 切換開關、scroll 捲動、tick 滴答、drop 放下物品、question 提問、pluck 撥弦、bong 低音鐘、glass 玻璃輕敲、glitch 電子雜訊、scratch 刮擦。"
+      "about": "依檔名開頭分類：click 點按、select 選取、confirmation 確認成功、error 錯誤、back 返回、close 與 open 關閉開啟視窗、maximize 與 minimize 放大縮小、switch 與 toggle 切換開關、scroll 捲動、tick 滴答、drop 放下物品、question 提問、pluck 撥弦、bong 低音鐘、glass 玻璃輕敲、glitch 電子雜訊、scratch 刮擦。",
+      "label": "全部音效"
     }
   ]
 }

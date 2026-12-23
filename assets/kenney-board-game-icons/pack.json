@@ -1,14 +1,18 @@
 {
   "name": "Kenney Board Game Icons",
+  "title": "桌遊與卡牌操作符號",
   "category": "card",
   "author": "Kenney（www.kenney.nl）",
   "source": "https://opengameart.org/content/board-game-icons",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "255 個 64x64 的白色扁平圖示，透明底，非像素風，要放在深色背景上或用程式染色。是桌遊與卡牌遊戲的操作符號。",
+  "student": "翻牌、洗牌、抽牌、骰子、棋子、代幣、計時沙漏、花色這些符號，適合放在按鈕上。全部是白色的，要放在深色背景上才看得到。",
+  "hint": "每張 64x64 的白色圖示，透明底，非像素風，請放在深色背景上，或用 CSS filter 改色。",
   "groups": [
     {
       "dir": "png",
-      "about": "依檔名開頭分類：card 與 cards 卡牌動作（翻牌 flip、洗牌 shuffle、抽牌 take、棄牌 remove、牌堆 stack、手牌扇形 fan）；suit 四種花色；dice 與 d2 到 d20 各種骰子；chess 西洋棋子；pawn 棋子移動；token 代幣；hexagon、pentagon、rhombus 板塊形狀；tag 數字標籤（1 到 10）；tag_shield 盾牌數字；timer 與 hourglass 計時；resource 資源（apple、iron、lumber、planks、wheat、wood）；structure 建築；另有 sword、shield、skull、bow、fire、crown、award、dollar、lock、pouch 錢袋、flask 燒瓶、arrow 箭頭、direction 方位。"
+      "about": "依檔名開頭分類：card 與 cards 卡牌動作（翻牌 flip、洗牌 shuffle、抽牌 take、棄牌 remove、牌堆 stack、手牌扇形 fan）；suit 四種花色；dice 與 d2 到 d20 各種骰子；chess 西洋棋子；pawn 棋子移動；token 代幣；hexagon、pentagon、rhombus 板塊形狀；tag 數字標籤（1 到 10）；tag_shield 盾牌數字；timer 與 hourglass 計時；resource 資源（apple、iron、lumber、planks、wheat、wood）；structure 建築；另有 sword、shield、skull、bow、fire、crown、award、dollar、lock、pouch 錢袋、flask 燒瓶、arrow 箭頭、direction 方位。",
+      "label": "全部符號"
     }
   ]
 }

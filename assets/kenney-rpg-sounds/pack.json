@@ -1,14 +1,18 @@
 {
   "name": "Kenney RPG Sounds",
+  "title": "RPG 實物音效（腳步、開門、金幣、拔刀）",
   "category": "audio",
   "author": "Kenney（www.kenney.nl）",
   "source": "https://opengameart.org/content/50-rpg-sound-effects",
   "license": "CC0（公眾領域，可商用，不需署名）",
   "style": "51 個角色扮演遊戲的實物音效（擬音錄製，不是電子音）。原始檔是 ogg，這裡轉成 mp3。沒有魔法、怪物叫聲與背景音樂。",
+  "student": "51 個用真實物品錄的音效：腳步聲、開關門、金幣、拔刀、砍擊、翻書、布料。沒有魔法音效、怪物叫聲和背景音樂。點播放鍵可以試聽。",
+  "hint": "mp3 格式的短音效。用 new Audio(網址).play() 播放；要在使用者第一次點擊之後才能出聲。",
   "groups": [
     {
       "dir": "audio",
-      "about": "依檔名分類：footstep00 到 09 腳步聲、doorOpen 與 doorClose 開關門、creak 木頭嘎吱聲、handleCoins 金幣聲、drawKnife 拔刀、knifeSlice 刀砍、chop 劈砍、metalClick 與 metalLatch 金屬扣鎖、metalPot 金屬鍋碰撞、bookOpen、bookClose、bookFlip、bookPlace 翻書與放書、cloth 與 clothBelt 布料與穿裝備、beltHandle 皮帶、handleSmallLeather 與 dropLeather 皮袋。"
+      "about": "依檔名分類：footstep00 到 09 腳步聲、doorOpen 與 doorClose 開關門、creak 木頭嘎吱聲、handleCoins 金幣聲、drawKnife 拔刀、knifeSlice 刀砍、chop 劈砍、metalClick 與 metalLatch 金屬扣鎖、metalPot 金屬鍋碰撞、bookOpen、bookClose、bookFlip、bookPlace 翻書與放書、cloth 與 clothBelt 布料與穿裝備、beltHandle 皮帶、handleSmallLeather 與 dropLeather 皮袋。",
+      "label": "全部音效"
     }
   ]
 }
