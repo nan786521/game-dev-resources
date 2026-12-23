@@ -1,0 +1,13 @@
+{
+  "name": "Kenney UI Pack - Adventure",
+  "author": "Kenney（www.kenney.nl）",
+  "source": "https://opengameart.org/content/ui-pack-adventure",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "冒險與策略遊戲風格的平滑（非像素）介面，木質棕色與金屬灰藍兩種主題，多數面板為 64x64，可九宮格縮放。",
+  "groups": [
+    {
+      "dir": "png",
+      "about": "依檔名開頭分類。panel_brown＊＝木質面板，panel_grey＊＝金屬面板（_dark 深色、_bolts 帶螺栓、_blue／_green／_red 彩色邊、_damaged 破損、_corners 與 _arrows 帶裝飾角）；panel_border_＊＝只有外框中間透明；panel_grid_＊＝藍圖或方格紙底。button_＊＝小型長按鈕，_close 為帶叉號的關閉鈕。banner_＊＝標題橫幅。checkbox_＊＝勾選框（checked 勾、cross 叉、empty 空）。hexagon_＊ 與 round_＊＝六角形與圓形的框，可當頭像框或技能格。progress_＊＝進度條或血條（blue、green、red、white 填充，transparent 為底槽，_small 為圓點版，_border 帶邊框）。scrollbar_＊＝捲軸。minimap_＊＝小地圖用的圓環、方位字母 N E S W、箭頭與標記圖示（驚嘆號、寶石、星星）。pattern_＊＝可平鋪的斜紋與方格底紋。"
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # 變更紀錄
 
+## 0.3.0（2026-12-23）
+
+- 新增五個 CC0 素材包：Kenney Roguelike/RPG Pack（地圖磚塊，另切出 20 張常用單張）、Kenney UI Pack RPG、Kenney UI Pack Adventure、Puny Characters（八方向角色）、Nidhoggn 戰鬥背景 10 張
+- 對照表改為每組列一次網址開頭，縮短篇幅
+
 ## 0.2.0（2026-12-23）
 
 - 新增可直接用網址載入的素材與對照表 `assets.md`

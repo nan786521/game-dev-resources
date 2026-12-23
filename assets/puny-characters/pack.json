@@ -1,0 +1,17 @@
+{
+  "name": "Puny Characters",
+  "author": "Shade",
+  "source": "https://opengameart.org/content/puny-characters",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "復古 RPG 像素小人，八方向動畫。角色畫在 32x32 的格子裡，實際身體約佔 16x16。放大顯示時請用最近鄰縮放。",
+  "groups": [
+    {
+      "dir": "characters",
+      "about": "每個角色一張 768x256 的動畫合圖，24 欄 x 8 列，每格 32x32。每一列是一個面向（共八方向，第 1 列為面向正面），同一列由左到右依序是：待機、行走、揮劍、射箭、法杖攻擊、投擲、受傷（全白閃爍）、死亡（倒地）。各動畫佔幾格原作者沒有寫明，使用前請實際裁切確認；最保險的做法是先用每列最左邊一格當站立圖。職業與配色見檔名：Warrior 戰士、Soldier 士兵、Archer 弓箭手、Mage 法師，Character-Base 是沒穿裝備的基本體型。Slime.png 是史萊姆敵人，480x32，15 格橫排，每格 32x32，由左到右為待機彈跳、受傷、死亡碎裂。"
+    },
+    {
+      "dir": "environment",
+      "about": "四張 16x16 的俯視角地面磚塊：Grass1、Grass2 草地，Dirt 泥土，Tree 樹。"
+    }
+  ]
+}

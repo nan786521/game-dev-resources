@@ -1,0 +1,13 @@
+{
+  "name": "Nidhoggn Backgrounds（RPG 戰鬥背景）",
+  "author": "Nidhoggn",
+  "source": "https://opengameart.org/content/backgrounds-3",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "手繪風格的 RPG 戰鬥背景，每張 1104x621（約 16:9），前景留有大片空地可擺放角色與敵人。",
+  "groups": [
+    {
+      "dir": "",
+      "about": "檔名即場景：forest 森林、snow 雪地、desert 沙漠、desert_market 沙漠市集、cave 洞穴、autumn_yellow 黃色秋林、autumn_red 紅色秋林、dungeon 石磚地城（牆上有火把）、arena 競技場、meadow 草原。每張約 400 到 730 KB，建議只載入當下要用的那張。檔名為方便辨識重新命名過，原始檔名是 battleback1 到 battleback10。"
+    }
+  ]
+}

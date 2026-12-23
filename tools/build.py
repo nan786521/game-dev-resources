@@ -121,7 +121,8 @@ def build_assets_md():
         "這份清單裡的每個檔案都放在公開網址，可以在網頁遊戲中直接用網址載入，不需要另外下載。",
         "全部是允許再散布的授權（各包授權寫在該段開頭）。網址規則：",
         f"`{SITE}/assets/<素材包>/<路徑>`", "",
-        "使用方式：依每一組的說明挑檔案，把「網址」欄的完整網址當成圖片來源。跨網域載入已允許。", "",
+        "使用方式：依每一組的說明挑檔案，完整網址＝該組的「網址開頭」＋檔名。跨網域載入已允許。",
+        f"例如：`{SITE}/assets/kenney-pixel-ui-pack/9-slice/colored/blue.png`", "",
     ]
     total = 0
     for meta_path in sorted((ROOT / "assets").glob("*/pack.json")):
@@ -134,11 +135,12 @@ def build_assets_md():
             files = sorted(p for p in folder.glob("*.png"))
             if not files:
                 continue
-            out += [f"### {g['dir'] or '（根目錄）'}", "", g["about"], "", "| 檔名 | 尺寸 | 網址 |", "|---|---|---|"]
+            base_url = f"{SITE}/{folder.relative_to(ROOT).as_posix()}/"
+            out += [f"### {g['dir'] or '（根目錄）'}", "", g["about"], "",
+                    f"網址開頭：`{base_url}`（後面接檔名）", "", "| 檔名 | 尺寸 |", "|---|---|"]
             for p in files:
                 w, h = png_size(p)
-                rel = p.relative_to(ROOT).as_posix()
-                out.append(f"| {p.name} | {w}x{h} | {SITE}/{rel} |")
+                out.append(f"| {p.name} | {w}x{h} |")
                 total += 1
             out.append("")
     return "\n".join(out), total
