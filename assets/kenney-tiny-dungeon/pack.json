@@ -1,0 +1,26 @@
+{
+  "name": "Kenney Tiny Dungeon",
+  "category": "monster",
+  "author": "Kenney（www.kenney.nl）",
+  "source": "https://opengameart.org/content/tiny-dungeon",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "132 張 16x16 的可愛像素風地城素材，角色與物件有深褐色外框，色調是暖褐、沙色、灰藍。含地形、家具、角色、怪物、武器、藥水。放大請用整數倍（建議 3 到 4 倍）並關閉平滑。風格與 Dungeon Crawl 怪物圖差很多，不建議混用。",
+  "groups": [
+    {
+      "dir": "",
+      "about": "tilemap_packed.png 是全部 132 格的合圖，12 欄 11 列，每格 16x16、沒有間隔，第 n 格（從 0 起算）的座標是 x=(n % 12)*16、y=floor(n / 12)*16，編號與下面 terrain、rails 的檔名數字一致。"
+    },
+    {
+      "dir": "objects",
+      "about": "已改成有意義檔名的物件，檔名是我看圖後取的。char_ 開頭是人物（法師、村民、騎士、矮人、遊俠等 10 個）；monster_ 開頭是怪物（綠史萊姆、獨眼巨人、紅螃蟹、蝙蝠、幽靈、蜘蛛、兩種老鼠）；chest_ 寶箱（關、開、寶箱怪 mimic）；武器有 dagger、sword 系列、axe、axe_double、hammer、spear、staff_purple、staff_blue；shield_ 盾牌；potion_ 大瓶藥水與 vial_ 小瓶藥水各四色；家具有 table_wood、stool_wood、shelf_wood_a 與 b、barrel、anvil 鐵砧、fence_ 柵欄三段、gravestone 墓碑；ui_ 開頭是白色選取框與斜線格。"
+    },
+    {
+      "dir": "terrain",
+      "about": "地形磚塊，保留原始編號（對應合圖位置）。以下是看圖的大致判斷，細部接法請以合圖為準：0、12、24 深褐泥土地（12、24 有碎石）；1 到 6、13 到 18、25 到 27 是圍出房間用的石牆邊框與柱子；14、28、40、57 到 59 灰色石磚牆面（28 有鐵窗）；29 牆上紅色旗幟；7、8、19、20 牆上的出水口與獸頭（8、20 流出綠色液體）；9 到 11、21 到 23、33 到 35、45 到 47 拱門與木門的各種開關狀態；30、42、48 到 53 沙色地板（帶碎石或陰影邊）；31、32、43、44 石水槽（32、44 有綠色液體）；36 到 39 石階；41 牆上裂痕；54 到 56 石製容器與石塊。"
+    },
+    {
+      "dir": "rails",
+      "about": "礦車鐵軌的直線、轉彎與交叉，保留原始編號。69 到 71、81、83、93 到 95 組成一個環形軌道，67、68、79、80 是直線段。"
+    }
+  ]
+}

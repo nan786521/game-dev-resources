@@ -4,17 +4,17 @@
 
 - 網頁版：https://nan786521.github.io/game-dev-resources/
 - 純文字版：https://nan786521.github.io/game-dev-resources/resources.md
-- 可直接載入的素材對照表：https://nan786521.github.io/game-dev-resources/assets.md
+- 可直接載入的素材對照表（索引，各分類另有 `assets-<分類>.md`）：https://nan786521.github.io/game-dev-resources/assets.md
 
 授權以各資源原站最新說明為準，使用前請回原站確認。
 
-版本：0.4.0（變更紀錄見 [CHANGELOG.md](CHANGELOG.md)）
+版本：0.5.0（變更紀錄見 [CHANGELOG.md](CHANGELOG.md)）
 
 ## 檔案
 
 - `data/resources.json`：唯一的資料來源，要改內容只改這個檔
 - `assets/`：允許再散布的素材，每包附授權檔與 `pack.json` 說明
-- `tools/build.py`：由資料檔產生 `index.html`、`resources.md` 與 `assets.md`
+- `tools/build.py`：由資料檔產生 `index.html`、`resources.md`、`assets.md` 與各分類的 `assets-<分類>.md`
 - `tools/add_resource.py`：表單送出後抓網頁、整理欄位、寫回資料檔
 - `tools/check_links.py`：檢查所有連結
 

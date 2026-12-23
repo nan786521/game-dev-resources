@@ -2,7 +2,7 @@
 
 這是一份遊戲開發可用的免費資源清單，依分類列出名稱、網址、內容、授權與適用引擎。授權以各資源原站最新說明為準，使用前請回原站確認。「已試用」欄為「否」的項目只是候選，尚未實際驗證。「來源」欄為「自動」的項目由程式自動整理，內容未經人工確認。
 
-共 47 筆。
+共 55 筆。
 
 ## 特效
 
@@ -24,6 +24,7 @@
 | char-db-cn | https://sleepyzone.online/char-db-cn/ | 二次元角色設定參考庫：發型、服裝、姿勢分類，附標籤與姿勢線稿，適合當提示詞參考。 | 免費可商用可修改；禁止再散布圖片本體 | 不限 | 2026-12-23 | 否 | 人工 |
 | Character Sprites for Visual Novels（doublefree） | https://doublefree.itch.io/4-character-sprites-for-visual-novels | 4 個角色的立繪。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Compose Studio | https://kos5c23123.github.io/open-compose-studio/ | 把臉、衣服、姿勢組合成提示詞的網頁工具。 | 內建素材各自授權 | 不限 | 2026-12-23 | 否 | 人工 |
+| Dungeon Crawl 32x32 tiles | https://opengameart.org/content/dungeon-crawl-32x32-tiles | Dungeon Crawl Stone Soup 的 32x32 圖磚約 6000 張：怪物、地形、道具、法術圖示。本站只收錄怪物 1070 張。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | FREE 2D Sideview Halberd Warrior | https://engvee.itch.io/free-sideview | 單一側面視角戰士，含攻擊動畫。 | 免費，授權未標示 | 不限 | 2026-12-23 | 否 | 人工 |
 | Free Battlers（raharlpixel） | https://raharlpixel.itch.io/free-batt | 3 隻 32x32 怪物，含待機、強化、攻擊動畫。 | 可商用、禁止轉售（非標準授權） | 不限 | 2026-12-23 | 否 | 人工 |
 | itch.io CC0 sprites 合集 | https://itch.io/c/2702955/cc0-sprites | 別人整理的 CC0 sprite 清單。 | 各項需自行確認 | 不限 | 2026-12-23 | 否 | 人工 |
@@ -42,8 +43,12 @@
 
 | 名稱 | 網址 | 內容 | 授權 | 適用引擎 | 查證日期 | 已試用 | 來源 |
 |---|---|---|---|---|---|---|---|
+| 496 Pixel Art Icons for Medieval/Fantasy RPG | https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg | 496 張 34x34 像素風圖示：武器、技能、藥水、防具、飾品、食物與雜項道具。作者 Henrique Lazarini（7Soul1）。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | Fusion Pixel Font | https://github.com/TakWolf/fusion-pixel-font | 開源的中日韓像素點陣字型，有 8、10、12 像素三種尺寸，含繁體中文。 | 字型 OFL 1.1（程式 MIT） | 不限 | 2026-12-23 | 否 | 人工 |
+| Kenney Board Game Icons | https://opengameart.org/content/board-game-icons | 255 個白色扁平的桌遊與卡牌操作符號：翻牌、洗牌、骰子、棋子、代幣、計時。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
+| Kenney Game Icons | https://opengameart.org/content/game-icons | 105 個單色扁平的介面功能符號：設定、暫停、音量、方向、獎盃、手把按鍵，黑白兩色。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | Kenney Pixel UI Pack | https://www.kenney.nl/assets/pixel-ui-pack | 750 個像素風介面元件（面板、按鈕、箭頭、游標）。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 是 | 人工 |
+| Kenney Playing Cards Pack | https://opengameart.org/content/playing-cards-pack | 像素風撲克牌 52 張加鬼牌與牌背（64x64 與 32x32），另有四色數字牌與骰子。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | Kenney UI Pack | https://www.kenney.nl/assets/ui-pack | 約 430 個一般風格的介面元件（按鈕、滑桿、勾選框）。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney UI Pack - Adventure | https://opengameart.org/content/ui-pack-adventure | 冒險與策略風介面，木質與金屬兩種主題，含進度條與小地圖圖示。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney UI Pack: RPG Extension | https://opengameart.org/content/ui-pack-rpg-extension | 奇幻 RPG 風介面 87 張（面板、按鈕、血條、游標），非像素風。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
@@ -58,6 +63,7 @@
 | itch.io CC0 tilesets 合集 | https://itch.io/c/3621170/cc0-tilesets | 別人整理的 CC0 地圖磚塊清單，含野外與地城。 | 各項需自行確認 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney Roguelike/RPG Pack | https://opengameart.org/content/roguelikerpg-pack-1700-tiles | 16x16 俯視角磚塊 1700 多張，城鎮、野外、室內都有。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Kenney RPG Urban Pack | https://kenney.nl/assets/rpg-urban-pack | 16x16 的現代都市磚塊。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
+| Kenney Tiny Dungeon | https://opengameart.org/content/tiny-dungeon | 132 張 16x16 可愛像素風地城素材：地形、家具、角色、怪物、武器、藥水。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（2D 圖片） | 2026-12-23 | 否 | 人工 |
 | Kenney Tiny Town | https://kenney.nl/assets/tiny-town | 16x16 的城鎮與野外磚塊，約 130 張。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Town / Castle / Forest Tiles（surt） | https://opengameart.org/content/town-tiles | 復古 RPG 風的城鎮、城堡、森林磚塊，張數不多。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 
@@ -70,6 +76,13 @@
 | Parallax Forest Background（Slashdash） | https://slashdashgamesstudio.itch.io/forest-background | 多層捲動的森林遠景。 | CC BY 4.0，需署名 | 不限 | 2026-12-23 | 否 | 人工 |
 | Pixel-boy Battlebacks Pack | https://tale.itch.io/pixel-boy-battlebacks-pack | 12 張戰鬥背景各有夜晚版，共 24 張，提供 3 種尺寸。 | CC0 | 不限 | 2026-12-23 | 否 | 人工 |
 | Ragnapixel Parallax Backgrounds | https://ragnapixel.itch.io/parallax-backgrounds | 7 種場景（水晶洞、森林、雪山等）各 4 層，其中只有沙漠免費。 | 未標示 | 不限 | 2026-12-23 | 否 | 人工 |
+
+## 音效
+
+| 名稱 | 網址 | 內容 | 授權 | 適用引擎 | 查證日期 | 已試用 | 來源 |
+|---|---|---|---|---|---|---|---|
+| Kenney Interface Sounds | https://opengameart.org/content/interface-sounds | 100 個介面短音效：點按、選取、確認、錯誤、開關視窗、切換。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（音效） | 2026-12-23 | 否 | 人工 |
+| Kenney RPG Sounds | https://opengameart.org/content/50-rpg-sound-effects | 51 個角色扮演遊戲的實物音效：腳步、開關門、金幣、拔刀、翻書、布料。（本站已收錄，可直接用網址載入，見素材對照表） | CC0 | 不限（音效） | 2026-12-23 | 否 | 人工 |
 
 ## 工具
 

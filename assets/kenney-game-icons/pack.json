@@ -1,0 +1,18 @@
+{
+  "name": "Kenney Game Icons",
+  "category": "icon",
+  "author": "Kenney（www.kenney.nl）",
+  "source": "https://opengameart.org/content/game-icons",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "105 個 100x100 的單色扁平圖示，透明底，非像素風。這是介面功能符號（設定、暫停、音量、方向），不是道具圖。白色與黑色各一份，檔名相同。",
+  "groups": [
+    {
+      "dir": "white",
+      "about": "白色版，適合深色背景。內容：arrow 與 up、down、left、right 方向箭頭，audioOn、audioOff、musicOn、musicOff 聲音開關，pause、stop、next、previous、fastForward、rewind 播放控制，gear 設定、home 首頁、save 存檔、trashcan 刪除、locked 與 unlocked 鎖、star 星星、trophy 獎盃、medal 獎牌、leaderboards 排行榜、shoppingCart 購物車、checkmark 打勾、cross 叉、plus、minus、question、information、warning、exclamation，zoom 縮放，button 與 gamepad、joystick 手把按鍵，singleplayer、multiplayer 玩家人數。注意有一個檔名原作者拼成 siganl1.png。"
+    },
+    {
+      "dir": "black",
+      "about": "黑色版，適合淺色背景。檔名與白色版完全相同。"
+    }
+  ]
+}

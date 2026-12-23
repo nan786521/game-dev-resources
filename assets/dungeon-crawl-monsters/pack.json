@@ -1,0 +1,102 @@
+{
+  "name": "Dungeon Crawl Stone Soup 怪物圖",
+  "category": "monster",
+  "author": "Dungeon Crawl Stone Soup 開發團隊與 rltiles 專案（Chris Hamons 整理維護）",
+  "source": "https://opengameart.org/content/dungeon-crawl-32x32-tiles",
+  "license": "CC0（公眾領域，可商用，不需署名）；原作者希望使用時註明出處，非強制",
+  "style": "1070 張 32x32 的怪物與敵人圖，透明底，偏寫實的經典地城像素風，每隻都是面向畫面的單張靜態圖，沒有動畫。檔名就是怪物的英文名稱。原包另有地形、道具、法術圖示等約 5000 張沒有收進來。放大請用整數倍並關閉平滑。檔名帶 _old 與 _new 的是同一隻怪的舊版與新版畫法。",
+  "groups": [
+    {
+      "dir": "humanoid",
+      "about": "原包沒有分類的 215 張，以人形種族與職業為主：精靈、矮人、獸人、哥布林、狗頭人、食人魔、巨人、巨魔、半人馬、納迦、人類法師與騎士等，也混有少數其他種類的怪物，請依檔名挑選。"
+    },
+    {
+      "dir": "animals",
+      "about": "動物與野獸：蛇、蜘蛛、蝙蝠、老鼠、狼、熊、蠍子、甲蟲、蜂、青蛙、烏龜、大象等。"
+    },
+    {
+      "dir": "undead",
+      "about": "不死生物：幽靈、巫妖、木乃伊、吸血鬼、死神、怨靈等。"
+    },
+    {
+      "dir": "undead_skeletons",
+      "about": "各種生物的骷髏。"
+    },
+    {
+      "dir": "undead_zombies",
+      "about": "各種生物的殭屍。"
+    },
+    {
+      "dir": "undead_simulacra",
+      "about": "冰雕複製體（淺藍色半透明的各種生物）。"
+    },
+    {
+      "dir": "undead_spectrals",
+      "about": "幽魂形態的各種生物。"
+    },
+    {
+      "dir": "demons",
+      "about": "惡魔，從小惡魔到大型魔王。"
+    },
+    {
+      "dir": "demonspawn",
+      "about": "半人半魔的惡魔裔。"
+    },
+    {
+      "dir": "dragons",
+      "about": "各色的龍。"
+    },
+    {
+      "dir": "draconic",
+      "about": "龍人，依顏色與職業區分。"
+    },
+    {
+      "dir": "unique",
+      "about": "有名字的首領級角色，外觀各異，適合當頭目或特殊敵人。"
+    },
+    {
+      "dir": "nonliving",
+      "about": "無生命體：魔像、元素、漩渦、能量球、會動的武器等。"
+    },
+    {
+      "dir": "amorphous",
+      "about": "史萊姆、軟泥類。"
+    },
+    {
+      "dir": "aquatic",
+      "about": "水中生物。"
+    },
+    {
+      "dir": "eyes",
+      "about": "漂浮的眼球怪。"
+    },
+    {
+      "dir": "fungi_plants",
+      "about": "蘑菇與植物怪。"
+    },
+    {
+      "dir": "holy",
+      "about": "天使與神聖生物。"
+    },
+    {
+      "dir": "abyss",
+      "about": "深淵異形。"
+    },
+    {
+      "dir": "aberration",
+      "about": "畸變體。"
+    },
+    {
+      "dir": "spriggan",
+      "about": "小型妖精族 spriggan 的各職業。"
+    },
+    {
+      "dir": "statues",
+      "about": "雕像、水晶柱、圖騰等靜物，可當場景擺設或固定砲台型敵人。"
+    },
+    {
+      "dir": "vault",
+      "about": "特殊關卡專用的怪物：變形的精靈、人類與獸人，各種尺寸的蝙蝠，地獄法師，寶庫守衛與看守者。"
+    }
+  ]
+}

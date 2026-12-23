@@ -1,4 +1,4 @@
-"""由 data/resources.json 產生 index.html 與 resources.md。只用標準函式庫。"""
+"""由 data/resources.json 產生 index.html 與 resources.md，並由 assets/ 產生素材對照表。只用標準函式庫。"""
 import html
 import json
 import struct
@@ -15,6 +15,7 @@ CATEGORIES = {
     "ui": "介面",
     "map": "場景地圖",
     "battle-bg": "戰鬥背景與遠景",
+    "audio": "音效",
     "tool": "工具",
     "other": "其他",
 }
@@ -114,45 +115,99 @@ def png_size(path):
     return struct.unpack(">II", head[16:24]) if head[:8] == b"\x89PNG\r\n\x1a\n" else (0, 0)
 
 
-def build_assets_md():
-    """掃 assets/*/pack.json，產生可直接用網址載入的素材對照表。"""
-    out = [
-        "# 可直接載入的素材對照表", "",
-        "這份清單裡的每個檔案都放在公開網址，可以在網頁遊戲中直接用網址載入，不需要另外下載。",
-        "全部是允許再散布的授權（各包授權寫在該段開頭）。網址規則：",
-        f"`{SITE}/assets/<素材包>/<路徑>`", "",
-        "使用方式：依每一組的說明挑檔案，完整網址＝該組的「網址開頭」＋檔名。跨網域載入已允許。",
-        f"例如：`{SITE}/assets/kenney-pixel-ui-pack/9-slice/colored/blue.png`", "",
-    ]
-    total = 0
+# 素材分類代碼 → 顯示名稱（順序即索引頁順序）
+ASSET_CATEGORIES = {
+    "ui": "介面",
+    "icon": "圖示",
+    "character": "角色人物",
+    "monster": "怪物與地城",
+    "map": "場景地圖",
+    "battle-bg": "戰鬥背景與遠景",
+    "vfx": "特效",
+    "card": "撲克牌與桌遊",
+    "audio": "音效",
+}
+ASSET_EXTS = (".png", ".mp3")
+
+ASSET_HOWTO = [
+    "這份清單裡的每個檔案都放在公開網址，可以在網頁遊戲中直接用網址載入，不需要另外下載。",
+    "全部是允許再散布的授權（各包授權寫在該段開頭）。網址規則：",
+    f"`{SITE}/assets/<素材包>/<路徑>`", "",
+    "使用方式：依每一組的說明挑檔案，完整網址＝該組的「網址開頭」＋檔名。跨網域載入已允許。",
+    f"例如：`{SITE}/assets/kenney-pixel-ui-pack/9-slice/colored/blue.png`", "",
+]
+
+
+def pack_section(meta_path):
+    """單一素材包的段落；回傳（文字行, 檔案數）。"""
+    pack = json.loads(meta_path.read_text(encoding="utf-8"))
+    base = meta_path.parent
+    out = [f"## {pack['name']}", "", f"- 作者：{pack['author']}", f"- 授權：{pack['license']}",
+           f"- 原始出處：{pack['source']}", f"- 風格與用法：{pack['style']}", ""]
+    count = 0
+    for g in pack["groups"]:
+        folder = base / g["dir"] if g["dir"] else base
+        files = sorted(p for p in folder.iterdir() if p.suffix.lower() in ASSET_EXTS)
+        if not files:
+            continue
+        base_url = f"{SITE}/{folder.relative_to(ROOT).as_posix()}/"
+        out += [f"### {g['dir'] or '（根目錄）'}", "", g["about"], "",
+                f"網址開頭：`{base_url}`（後面接檔名）", ""]
+        sizes = {p: png_size(p) for p in files if p.suffix.lower() == ".png"}
+        if len(sizes) == len(files) and len(set(sizes.values())) > 1:
+            # 尺寸不一：逐檔列出尺寸
+            out += ["| 檔名 | 尺寸 |", "|---|---|"]
+            out += [f"| {p.name} | {w}x{h} |" for p, (w, h) in sizes.items()]
+        else:
+            # 尺寸相同或是音效：只列檔名，省篇幅
+            if sizes:
+                w, h = next(iter(sizes.values()))
+                out.append(f"共 {len(files)} 個檔案，尺寸全部是 {w}x{h}。檔名：")
+            else:
+                out.append(f"共 {len(files)} 個檔案。檔名：")
+            out += ["", "、".join(p.name for p in files)]
+        out.append("")
+        count += len(files)
+    return pack, out, count
+
+
+def build_assets():
+    """掃 assets/*/pack.json，產生索引 assets.md 與各分類的 assets-<分類>.md。"""
+    by_cat = {c: [] for c in ASSET_CATEGORIES}
     for meta_path in sorted((ROOT / "assets").glob("*/pack.json")):
-        pack = json.loads(meta_path.read_text(encoding="utf-8"))
-        base = meta_path.parent
-        out += [f"## {pack['name']}", "", f"- 作者：{pack['author']}", f"- 授權：{pack['license']}",
-                f"- 原始出處：{pack['source']}", f"- 風格與用法：{pack['style']}", ""]
-        for g in pack["groups"]:
-            folder = base / g["dir"] if g["dir"] else base
-            files = sorted(p for p in folder.glob("*.png"))
-            if not files:
-                continue
-            base_url = f"{SITE}/{folder.relative_to(ROOT).as_posix()}/"
-            out += [f"### {g['dir'] or '（根目錄）'}", "", g["about"], "",
-                    f"網址開頭：`{base_url}`（後面接檔名）", "", "| 檔名 | 尺寸 |", "|---|---|"]
-            for p in files:
-                w, h = png_size(p)
-                out.append(f"| {p.name} | {w}x{h} |")
-                total += 1
-            out.append("")
-    return "\n".join(out), total
+        pack, lines, count = pack_section(meta_path)
+        by_cat[pack["category"]].append((pack, lines, count))
+    index = ["# 可直接載入的素材對照表（索引）", ""] + ASSET_HOWTO + [
+        "素材依分類拆成多份對照表，每份都可以單獨使用。需要哪一類，就讀那一份：", "",
+        "| 分類 | 對照表網址 | 檔案數 | 收錄的素材包 |", "|---|---|---|---|"]
+    pages, total = {}, 0
+    for cat, label in ASSET_CATEGORIES.items():
+        packs = by_cat[cat]
+        if not packs:
+            continue
+        n = sum(c for _, _, c in packs)
+        total += n
+        name = f"assets-{cat}.md"
+        index.append(f"| {label} | {SITE}/{name} | {n} | {'、'.join(p['name'] for p, _, _ in packs)} |")
+        page = [f"# 可直接載入的素材對照表：{label}", ""] + ASSET_HOWTO + [f"其他分類見索引：{SITE}/assets.md", ""]
+        for _, lines, _ in packs:
+            page += lines
+        pages[name] = "\n".join(page)
+    index.append("")
+    return "\n".join(index), pages, total
 
 
 def main():
     items = load()
     (ROOT / "resources.md").write_text(build_md(items), encoding="utf-8", newline="\n")
     (ROOT / "index.html").write_text(build_html(items), encoding="utf-8", newline="\n")
-    assets_md, n = build_assets_md()
-    (ROOT / "assets.md").write_text(assets_md, encoding="utf-8", newline="\n")
-    print(f"已產生 index.html 與 resources.md，共 {len(items)} 筆；assets.md 共 {n} 個檔案")
+    index, pages, n = build_assets()
+    for old in ROOT.glob("assets-*.md"):
+        old.unlink()
+    (ROOT / "assets.md").write_text(index, encoding="utf-8", newline="\n")
+    for name, text in pages.items():
+        (ROOT / name).write_text(text, encoding="utf-8", newline="\n")
+    print(f"已產生 index.html 與 resources.md，共 {len(items)} 筆；素材對照表 {len(pages)} 份，共 {n} 個檔案")
 
 
 if __name__ == "__main__":

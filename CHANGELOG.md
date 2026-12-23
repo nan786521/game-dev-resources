@@ -1,5 +1,16 @@
 # 變更紀錄
 
+## 0.5.0（2026-12-23）
+
+- 新增八個 CC0 素材包，素材總數由 396 增為 2903 個檔案
+  - 音效：Kenney Interface Sounds（100 個）、Kenney RPG Sounds（51 個），由 ogg 轉成 mp3 讓各瀏覽器都能播
+  - 圖示：7Soul 的 496 張 RPG 道具與技能圖示、Kenney Game Icons（介面符號，黑白各 105 個）
+  - 怪物與地城：Dungeon Crawl Stone Soup 怪物圖 1070 張、Kenney Tiny Dungeon 132 張
+  - 撲克牌與桌遊：Kenney Playing Cards Pack、Kenney Board Game Icons
+- 素材對照表依分類拆成 9 份 `assets-<分類>.md`，`assets.md` 改為索引
+- 尺寸相同的一組檔案改為只列檔名，縮短篇幅
+- 資源清單新增「音效」分類與 8 筆對應項目，共 55 筆
+
 ## 0.4.0（2026-12-23）
 
 - 資源連結清單由 9 筆測試資料擴充為 47 筆（特效、介面、角色、地圖、戰鬥背景、工具）

@@ -515,5 +515,93 @@
     "checked": "2026-12-23",
     "tried": false,
     "source": "manual"
+  },
+  {
+    "name": "Kenney Interface Sounds",
+    "url": "https://opengameart.org/content/interface-sounds",
+    "category": "audio",
+    "summary": "100 個介面短音效：點按、選取、確認、錯誤、開關視窗、切換。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（音效）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney RPG Sounds",
+    "url": "https://opengameart.org/content/50-rpg-sound-effects",
+    "category": "audio",
+    "summary": "51 個角色扮演遊戲的實物音效：腳步、開關門、金幣、拔刀、翻書、布料。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（音效）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "496 Pixel Art Icons for Medieval/Fantasy RPG",
+    "url": "https://opengameart.org/content/496-pixel-art-icons-for-medievalfantasy-rpg",
+    "category": "ui",
+    "summary": "496 張 34x34 像素風圖示：武器、技能、藥水、防具、飾品、食物與雜項道具。作者 Henrique Lazarini（7Soul1）。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Game Icons",
+    "url": "https://opengameart.org/content/game-icons",
+    "category": "ui",
+    "summary": "105 個單色扁平的介面功能符號：設定、暫停、音量、方向、獎盃、手把按鍵，黑白兩色。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Board Game Icons",
+    "url": "https://opengameart.org/content/board-game-icons",
+    "category": "ui",
+    "summary": "255 個白色扁平的桌遊與卡牌操作符號：翻牌、洗牌、骰子、棋子、代幣、計時。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Playing Cards Pack",
+    "url": "https://opengameart.org/content/playing-cards-pack",
+    "category": "ui",
+    "summary": "像素風撲克牌 52 張加鬼牌與牌背（64x64 與 32x32），另有四色數字牌與骰子。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Dungeon Crawl 32x32 tiles",
+    "url": "https://opengameart.org/content/dungeon-crawl-32x32-tiles",
+    "category": "character",
+    "summary": "Dungeon Crawl Stone Soup 的 32x32 圖磚約 6000 張：怪物、地形、道具、法術圖示。本站只收錄怪物 1070 張。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
+  },
+  {
+    "name": "Kenney Tiny Dungeon",
+    "url": "https://opengameart.org/content/tiny-dungeon",
+    "category": "map",
+    "summary": "132 張 16x16 可愛像素風地城素材：地形、家具、角色、怪物、武器、藥水。（本站已收錄，可直接用網址載入，見素材對照表）",
+    "license": "CC0",
+    "engine": "不限（2D 圖片）",
+    "checked": "2026-12-23",
+    "tried": false,
+    "source": "manual"
   }
 ]
