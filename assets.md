@@ -7,6 +7,138 @@
 使用方式：依每一組的說明挑檔案，完整網址＝該組的「網址開頭」＋檔名。跨網域載入已允許。
 例如：`https://nan786521.github.io/game-dev-resources/assets/kenney-pixel-ui-pack/9-slice/colored/blue.png`
 
+## Free Pixel Effects Pack
+
+- 作者：CodeManu（與 Davit Masia），用 Pixel FX Designer 製作
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://opengameart.org/content/free-pixel-effects-pack
+- 風格與用法：20 組像素風魔法與火焰特效動畫，透明底。每格固定 100x100，由左到右、由上到下依序播放；最後一列可能沒排滿，所以要照下面寫的「共幾格」播放，不要播到空白格。建議每秒 20 到 30 格。
+
+### sheets
+
+各檔內容（「循環」表示適合重複播放，其餘適合播一次）：01_magicspell.png＝紫白色魔法彈命中，每列 9 格、共 75 格；02_magic8.png＝粉紫色 8 字形魔法環（循環），每列 8 格、共 61 格；03_bluefire.png＝藍色火焰斜向噴射（循環），每列 8 格、共 61 格；04_casting.png＝藍白色施法聚氣，每列 9 格、共 73 格；05_magickahit.png＝青白色魔法命中後上升消散，每列 7 格、共 41 格；06_flamelash.png＝橘色火焰環繞後散開，每列 7 格、共 46 格；07_firespin.png＝橘色火環旋轉（循環），每列 8 格、共 61 格；08_protectioncircle.png＝白綠粉色防護圈（循環），每列 8 格、共 61 格；09_brightfire.png＝小型明亮火把火焰（循環），每列 8 格、共 61 格；10_weaponhit.png＝白色圓形衝擊波擴散，適合武器命中，每列 6 格、共 31 格；11_fire.png＝橘色火焰（循環），每列 8 格、共 61 格；12_nebula.png＝藍白色冰晶星雲爆發（循環），每列 8 格、共 61 格；13_vortex.png＝紅色漩渦（循環），每列 8 格、共 61 格；14_phantom.png＝白色四芒旋轉幽影（循環），每列 8 格、共 61 格；15_loading.png＝綠色讀取圈（循環），每列 11 格、共 121 格；16_sunburn.png＝橘黃色太陽火球（循環），每列 8 格、共 61 格；17_felspell.png＝黃綠色邪能魔法陣（循環），每列 10 格、共 91 格；18_midnight.png＝藍紫色幽火（循環），每列 8 格、共 61 格；19_freezing.png＝青白色雪花冰凍漩渦（循環），每列 10 格、共 86 格；20_magicbubbles.png＝彩色魔法泡泡飄散，每列 8 格、共 61 格。標示循環與否、以及特效的中文描述是看圖判斷的。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/codemanu-pixel-effects/sheets/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| 01_magicspell.png | 900x900 |
+| 02_magic8.png | 800x800 |
+| 03_bluefire.png | 800x800 |
+| 04_casting.png | 900x900 |
+| 05_magickahit.png | 700x700 |
+| 06_flamelash.png | 700x700 |
+| 07_firespin.png | 800x800 |
+| 08_protectioncircle.png | 800x800 |
+| 09_brightfire.png | 800x800 |
+| 10_weaponhit.png | 600x600 |
+| 11_fire.png | 800x800 |
+| 12_nebula.png | 800x800 |
+| 13_vortex.png | 800x800 |
+| 14_phantom.png | 800x800 |
+| 15_loading.png | 1100x1100 |
+| 16_sunburn.png | 800x800 |
+| 17_felspell.png | 1000x1000 |
+| 18_midnight.png | 800x800 |
+| 19_freezing.png | 1000x1000 |
+| 20_magicbubbles.png | 800x800 |
+
+## Kenney Particle Pack
+
+- 作者：Kenney（www.kenney.nl）
+- 授權：CC0（公眾領域，可商用，不需署名）
+- 原始出處：https://opengameart.org/content/particle-pack-80-sprites
+- 風格與用法：80 張 512x512 的白色粒子貼圖，非像素風，給粒子系統當貼圖用。圖是黑底白圖（不透明），必須用加亮混合才不會看到黑底；用程式染色（tint）就能變成任何顏色，疊加時建議用加亮混合（additive，canvas 的 globalCompositeOperation = 'lighter'）。每張約 20 到 100 KB，只載入要用的。
+
+### png
+
+依檔名開頭分類：circle 圓環與光點、dirt 碎屑、fire 與 flame 火焰、flare 鏡頭光暈、light 柔光圓斑、magic 魔法陣與符文圈、muzzle 槍口火光、scorch 爆炸焦痕、scratch 與 slash 刀光爪痕、smoke 煙霧、spark 電光閃電、star 星芒閃光、symbol 愛心與星星圖案、trace 直線光軌、twirl 旋渦、window 窗格光影。
+
+網址開頭：`https://nan786521.github.io/game-dev-resources/assets/kenney-particle-pack/png/`（後面接檔名）
+
+| 檔名 | 尺寸 |
+|---|---|
+| circle_01.png | 512x512 |
+| circle_02.png | 512x512 |
+| circle_03.png | 512x512 |
+| circle_04.png | 512x512 |
+| circle_05.png | 512x512 |
+| dirt_01.png | 512x512 |
+| dirt_02.png | 512x512 |
+| dirt_03.png | 512x512 |
+| fire_01.png | 512x512 |
+| fire_02.png | 512x512 |
+| flame_01.png | 512x512 |
+| flame_02.png | 512x512 |
+| flame_03.png | 512x512 |
+| flame_04.png | 512x512 |
+| flame_05.png | 512x512 |
+| flame_06.png | 512x512 |
+| flare_01.png | 512x512 |
+| light_01.png | 512x512 |
+| light_02.png | 512x512 |
+| light_03.png | 512x512 |
+| magic_01.png | 512x512 |
+| magic_02.png | 512x512 |
+| magic_03.png | 512x512 |
+| magic_04.png | 512x512 |
+| magic_05.png | 512x512 |
+| muzzle_01.png | 512x512 |
+| muzzle_02.png | 512x512 |
+| muzzle_03.png | 512x512 |
+| muzzle_04.png | 512x512 |
+| muzzle_05.png | 512x512 |
+| scorch_01.png | 512x512 |
+| scorch_02.png | 512x512 |
+| scorch_03.png | 512x512 |
+| scratch_01.png | 512x512 |
+| slash_01.png | 512x512 |
+| slash_02.png | 512x512 |
+| slash_03.png | 512x512 |
+| slash_04.png | 512x512 |
+| smoke_01.png | 512x512 |
+| smoke_02.png | 512x512 |
+| smoke_03.png | 512x512 |
+| smoke_04.png | 512x512 |
+| smoke_05.png | 512x512 |
+| smoke_06.png | 512x512 |
+| smoke_07.png | 512x512 |
+| smoke_08.png | 512x512 |
+| smoke_09.png | 512x512 |
+| smoke_10.png | 512x512 |
+| spark_01.png | 512x512 |
+| spark_02.png | 512x512 |
+| spark_03.png | 512x512 |
+| spark_04.png | 512x512 |
+| spark_05.png | 512x512 |
+| spark_06.png | 512x512 |
+| spark_07.png | 512x512 |
+| star_01.png | 512x512 |
+| star_02.png | 512x512 |
+| star_03.png | 512x512 |
+| star_04.png | 512x512 |
+| star_05.png | 512x512 |
+| star_06.png | 512x512 |
+| star_07.png | 512x512 |
+| star_08.png | 512x512 |
+| star_09.png | 512x512 |
+| symbol_01.png | 512x512 |
+| symbol_02.png | 512x512 |
+| trace_01.png | 512x512 |
+| trace_02.png | 512x512 |
+| trace_03.png | 512x512 |
+| trace_04.png | 512x512 |
+| trace_05.png | 512x512 |
+| trace_06.png | 512x512 |
+| trace_07.png | 512x512 |
+| twirl_01.png | 512x512 |
+| twirl_02.png | 512x512 |
+| twirl_03.png | 512x512 |
+| window_01.png | 512x512 |
+| window_02.png | 512x512 |
+| window_03.png | 512x512 |
+| window_04.png | 512x512 |
+
 ## Kenney Pixel UI Pack
 
 - 作者：Kenney Vleugels（www.kenney.nl），協力 Lynn Evers

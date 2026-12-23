@@ -8,7 +8,7 @@
 
 授權以各資源原站最新說明為準，使用前請回原站確認。
 
-版本：0.3.0（變更紀錄見 [CHANGELOG.md](CHANGELOG.md)）
+版本：0.4.0（變更紀錄見 [CHANGELOG.md](CHANGELOG.md)）
 
 ## 檔案
 

@@ -1,0 +1,13 @@
+{
+  "name": "Free Pixel Effects Pack",
+  "author": "CodeManu（與 Davit Masia），用 Pixel FX Designer 製作",
+  "source": "https://opengameart.org/content/free-pixel-effects-pack",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "20 組像素風魔法與火焰特效動畫，透明底。每格固定 100x100，由左到右、由上到下依序播放；最後一列可能沒排滿，所以要照下面寫的「共幾格」播放，不要播到空白格。建議每秒 20 到 30 格。",
+  "groups": [
+    {
+      "dir": "sheets",
+      "about": "各檔內容（「循環」表示適合重複播放，其餘適合播一次）：01_magicspell.png＝紫白色魔法彈命中，每列 9 格、共 75 格；02_magic8.png＝粉紫色 8 字形魔法環（循環），每列 8 格、共 61 格；03_bluefire.png＝藍色火焰斜向噴射（循環），每列 8 格、共 61 格；04_casting.png＝藍白色施法聚氣，每列 9 格、共 73 格；05_magickahit.png＝青白色魔法命中後上升消散，每列 7 格、共 41 格；06_flamelash.png＝橘色火焰環繞後散開，每列 7 格、共 46 格；07_firespin.png＝橘色火環旋轉（循環），每列 8 格、共 61 格；08_protectioncircle.png＝白綠粉色防護圈（循環），每列 8 格、共 61 格；09_brightfire.png＝小型明亮火把火焰（循環），每列 8 格、共 61 格；10_weaponhit.png＝白色圓形衝擊波擴散，適合武器命中，每列 6 格、共 31 格；11_fire.png＝橘色火焰（循環），每列 8 格、共 61 格；12_nebula.png＝藍白色冰晶星雲爆發（循環），每列 8 格、共 61 格；13_vortex.png＝紅色漩渦（循環），每列 8 格、共 61 格；14_phantom.png＝白色四芒旋轉幽影（循環），每列 8 格、共 61 格；15_loading.png＝綠色讀取圈（循環），每列 11 格、共 121 格；16_sunburn.png＝橘黃色太陽火球（循環），每列 8 格、共 61 格；17_felspell.png＝黃綠色邪能魔法陣（循環），每列 10 格、共 91 格；18_midnight.png＝藍紫色幽火（循環），每列 8 格、共 61 格；19_freezing.png＝青白色雪花冰凍漩渦（循環），每列 10 格、共 86 格；20_magicbubbles.png＝彩色魔法泡泡飄散，每列 8 格、共 61 格。標示循環與否、以及特效的中文描述是看圖判斷的。"
+    }
+  ]
+}

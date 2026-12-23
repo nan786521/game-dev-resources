@@ -1,0 +1,13 @@
+{
+  "name": "Kenney Particle Pack",
+  "author": "Kenney（www.kenney.nl）",
+  "source": "https://opengameart.org/content/particle-pack-80-sprites",
+  "license": "CC0（公眾領域，可商用，不需署名）",
+  "style": "80 張 512x512 的白色粒子貼圖，非像素風，給粒子系統當貼圖用。圖是黑底白圖（不透明），必須用加亮混合才不會看到黑底；用程式染色（tint）就能變成任何顏色，疊加時建議用加亮混合（additive，canvas 的 globalCompositeOperation = 'lighter'）。每張約 20 到 100 KB，只載入要用的。",
+  "groups": [
+    {
+      "dir": "png",
+      "about": "依檔名開頭分類：circle 圓環與光點、dirt 碎屑、fire 與 flame 火焰、flare 鏡頭光暈、light 柔光圓斑、magic 魔法陣與符文圈、muzzle 槍口火光、scorch 爆炸焦痕、scratch 與 slash 刀光爪痕、smoke 煙霧、spark 電光閃電、star 星芒閃光、symbol 愛心與星星圖案、trace 直線光軌、twirl 旋渦、window 窗格光影。"
+    }
+  ]
+}

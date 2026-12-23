@@ -1,5 +1,10 @@
 # 變更紀錄
 
+## 0.4.0（2026-12-23）
+
+- 資源連結清單由 9 筆測試資料擴充為 47 筆（特效、介面、角色、地圖、戰鬥背景、工具）
+- 新增兩個 CC0 特效素材包：Free Pixel Effects Pack（20 組像素特效動畫）、Kenney Particle Pack（80 張粒子貼圖）
+
 ## 0.3.0（2026-12-23）
 
 - 新增五個 CC0 素材包：Kenney Roguelike/RPG Pack（地圖磚塊，另切出 20 張常用單張）、Kenney UI Pack RPG、Kenney UI Pack Adventure、Puny Characters（八方向角色）、Nidhoggn 戰鬥背景 10 張
